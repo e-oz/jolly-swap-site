@@ -1,0 +1,44 @@
+<p class="lead">Troque duas peças vizinhas para fazer uma combinação. Cada fase traz metas a cumprir e um número de jogadas para isso.</p>
+<section>
+<h2 id="swap">Trocar peças</h2>
+<p>Deslize uma peça em direção a uma vizinha ou toque em duas peças vizinhas, uma depois da outra. Uma peça só troca de lugar com a que está logo acima, abaixo, à esquerda ou à direita, nunca na diagonal.</p>
+<p>A troca só vale se formar uma combinação ou mover uma peça especial. Qualquer outra troca volta atrás, não gasta jogada, e o jogo lembra você de tentar uma troca que forme uma combinação.</p>
+<p>O tabuleiro tem 7 colunas e 8 linhas, menos os buracos. Toque em um obstáculo para ver o que o quebra.</p>
+<div class="example">[[board r p r r / m c o s]]<span class="arrow">→</span>[[board p r* r* r* / m c o s]]<span class="caption">Trocar a peça laranja pela vizinha vermelha alinha três peças vermelhas.</span></div>
+</section>
+<section>
+<h2 id="match">Combinações</h2>
+<p>Três ou mais peças iguais em linha ou em coluna se combinam e somem. Um quadrado de quatro também. As peças de cima caem nos espaços vazios e peças novas entram por cima.</p>
+<div class="example">[[board m* m* m* / c o s]] [[board p* c / p* c / p* s]] [[board s* s* r / s* s* c]]<span class="caption">Uma linha de três, uma coluna de três e um quadrado de quatro.</span></div>
+<p>Combinações maiores deixam uma peça especial: uma linha de quatro, duas linhas que se cruzam, um quadrado de quatro e uma linha de cinco criam, cada um, uma peça diferente. Veja <a href="specials.html">Peças especiais</a>.</p>
+</section>
+<section>
+<h2 id="cascades">Cascatas</h2>
+<p>Quando as peças que caem formam novas combinações, elas somem sozinhas, uma onda após a outra, até o tabuleiro parar. As cascatas são de graça: a corrente inteira conta como uma jogada, e tudo o que ela remove vale para as suas metas.</p>
+</section>
+<section>
+<h2 id="order">As metas e as jogadas</h2>
+<p>O painel acima do tabuleiro mostra as metas da fase e as jogadas que restam. As metas podem pedir para você:</p>
+<ul>
+<li><strong>coletar peças</strong>: uma quantidade de um ou dois tipos de peça, mostrados com suas imagens;</li>
+<li><strong>remover ladrilhos</strong>: os ladrilhos embaixo das peças (veja <a href="board.html#floor">Ladrilhos</a>);</li>
+<li><strong>remover obstáculos</strong>: caixas, cadeados, obstáculos em camadas ou um obstáculo grande (veja <a href="board.html#blockers">Obstáculos</a>).</li>
+</ul>
+<p>Toda peça removida conta, seja por uma combinação, uma peça especial, uma cascata ou um reforço. Uma peça especial conta como uma peça do seu tipo quando é removida.</p>
+<p>Cada jogada válida gasta uma jogada. Os reforços não gastam nenhuma. Os contadores só diminuem: quando uma meta chega a zero, ela está cumprida.</p>
+<p>A tela do jogo também mostra o número da fase e os botões Início, Reiniciar e som ligado ou desligado. Embaixo do tabuleiro, uma linha lembra como criar as peças especiais.</p>
+</section>
+<section>
+<h2 id="end">Vitória e derrota</h2>
+<p>Você vence assim que cumpre todas as metas, mesmo na última jogada. As jogadas que sobraram viram feixes de luz pelo tabuleiro. Não há pontuação nem estrelas: a fase simplesmente é vencida. O cartão seguinte diz “Fase concluída!”, com a comemoração própria do mundo, e oferece Próxima fase, Jogar de novo e Início. A próxima fase é preparada enquanto você olha.</p>
+<p>Você perde quando as jogadas acabam antes de cumprir as metas. O cartão oferece mais cinco jogadas por moedas, para você terminar (veja <a href="boosters.html#moves">Jogadas extras</a>), Tentar de novo e Início. Tentar de novo gasta uma vida (veja <a href="levels.html#lives">Vidas</a>).</p>
+<p>Muito raramente um tabuleiro termina de outro jeito: quando embaralhar não encontra uma disposição jogável ou quando uma jogada dispara uma corrente sem fim. Nesse caso, o jogo pede para você recomeçar do zero.</p>
+</section>
+<section>
+<h2 id="shuffle">Sem jogadas no tabuleiro</h2>
+<p>Se nenhuma troca puder formar uma combinação, o tabuleiro mostra “Nenhuma combinação possível” e embaralha as peças em uma disposição jogável. Embaralhar não gasta jogada e não coleta nada.</p>
+</section>
+<section>
+<h2 id="hints">Dicas</h2>
+<p>Se você ficar alguns segundos sem jogar, o jogo destaca uma combinação possível. Essas dicas são grátis e infinitas. Elas mostram uma combinação possível, não necessariamente a melhor. Para uma jogada que leva à vitória, use a <a href="boosters.html#smart-hint">Dica Esperta</a>.</p>
+</section>

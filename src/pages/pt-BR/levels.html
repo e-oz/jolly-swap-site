@@ -1,0 +1,48 @@
+<p class="lead">O Jolly Swap é uma única jornada de fases numeradas, igual para todos os jogadores. Você joga com vidas, que se recarregam com o tempo.</p>
+<section>
+<h2 id="journey">A jornada</h2>
+<p>A tela Início mostra o número da sua próxima fase no botão Jogar. Vença a fase e o próximo número aparece. Cada fase conta uma vez só: jogar de novo uma fase já vencida não faz você avançar.</p>
+<p>Toda fase é nova: o tabuleiro, o formato e as metas são criados para aquele número de fase, e todo jogador recebe a mesma. O mundo em que você joga muda só a aparência, nunca a fase.</p>
+<p>As fases 1 a 5 pedem só peças. Os ladrilhos aparecem a partir da fase 6, e os obstáculos grandes a partir da fase 15. Voadores e formatos de tabuleiro existem desde o começo.</p>
+<p>O botão Jogar mostra “Fase 7”, ou “Continuar fase 7” quando essa fase está em andamento. Enquanto um tabuleiro novo é criado, o botão Jogar mostra “Preparando” e um botão Cancelar.</p>
+</section>
+<section>
+<h2 id="kinds">Fases comuns, difíceis e super difíceis</h2>
+<p>As fases 1 a 10 são comuns. Depois disso, toda fase cujo número termina em 5 é difícil, e toda fase cujo número termina em 0 é super difícil. As chamas no botão Jogar avisam o que vem pela frente:</p>
+<ul>
+<li>[[flame]] uma chama: fase difícil;</li>
+<li>[[flames2]] duas chamas: fase super difícil.</li>
+</ul>
+<p>As fases mais difíceis pedem mais e trazem mais obstáculos. A partir da fase 100, toda fase tem uma jogada a menos; a partir da 200, duas a menos; e a partir da 300, três a menos.</p>
+</section>
+<section>
+<h2 id="orders">O que uma fase pede</h2>
+<p>As metas de cada fase são de um destes três tipos: coletar peças, remover os ladrilhos ou quebrar um obstáculo grande. Os tipos se revezam em um ritmo fixo, então o mesmo tipo nunca aparece três vezes seguidas. Os obstáculos grandes só aparecem em fases difíceis e super difíceis, e essas fases muitas vezes trazem também caixas, cadeados ou obstáculos em camadas que precisam ser todos removidos. Veja <a href="play.html#order">As metas e as jogadas</a> e <a href="board.html">O tabuleiro</a>.</p>
+<table>
+<tr><th>Metas</th><th>Comum</th><th>[[flame]] Difícil</th><th>[[flames2]] Super difícil</th></tr>
+<tr><td>Coletar peças</td><td>Dois tipos, 10–14 de cada, 17–19 jogadas</td><td>Dois tipos, 16–20 de cada, dois obstáculos, 22–24 jogadas</td><td>Dois tipos, 22–26 de cada, uma caixa, um cadeado e dois obstáculos em camadas, 26–28 jogadas</td></tr>
+<tr><td>Remover os ladrilhos</td><td>10–14 ladrilhos, 26–28 jogadas</td><td>14–18 ladrilhos e um tipo de peça, 24–26 jogadas</td><td>16–20 ladrilhos, um tipo de peça, uma caixa e um obstáculo em camadas, 25–27 jogadas</td></tr>
+<tr><td>Obstáculo grande</td><td>–</td><td>6–8 golpes e um tipo de peça, 19–21 jogadas</td><td>8–10 golpes, um tipo de peça e duas caixas, 22–24 jogadas</td></tr>
+</table>
+<p>Os ladrilhos ficam sempre dispostos do mesmo jeito nas metades esquerda e direita do tabuleiro. Uma peça presa em cadeado nunca é uma das peças que as metas pedem.</p>
+<p>Toda fase pode ser vencida desde o início: o jogo confere se cada tabuleiro tem um caminho para a vitória antes de você vê-lo. Mesmo assim, as jogadas seguintes podem deixar um tabuleiro sem como vencer.</p>
+</section>
+<section>
+<h2 id="lives">Vidas</h2>
+<p>[[heart]] Você tem até cinco vidas, mostradas no alto da tela Início e do jogo.</p>
+<ul>
+<li>Você gasta uma vida quando tenta de novo uma fase perdida ou quando reinicia uma fase depois de fazer uma jogada nela (uma troca, um reforço ou jogadas extras).</li>
+<li>Vencer não gasta vida, e jogar de novo uma fase vencida ou reiniciar um tabuleiro em que você não mexeu também não.</li>
+<li>Sair de uma fase para a tela Início, ou fechar o jogo, não gasta vida: a fase espera por você.</li>
+<li>Uma vida volta a cada 30 minutos, mesmo com o jogo fechado, até você ter cinco de novo. O contador mostra quando vem a próxima.</li>
+<li>Sem vidas, você não pode começar uma nova tentativa, mas pode terminar uma que já começou. O jogo mostra quanto falta para a próxima vida e oferece recarregar as cinco com moedas ou ir à loja.</li>
+<li>O pacote inicial e o pacote de reforços dão vidas infinitas por uma ou duas horas; esses períodos se somam. Enquanto as vidas infinitas valem, o contador mostra ∞ com o tempo restante, e uma tentativa começada nesse período não gasta vida.</li>
+</ul>
+<p>As vidas ficam em cada dispositivo. Um dispositivo novo começa com cinco. Atrasar o relógio do dispositivo reinicia a contagem para a próxima vida.</p>
+</section>
+<section>
+<h2 id="retry">Tentar de novo e sair de uma fase</h2>
+<p>Depois de uma derrota, Tentar de novo começa a mesma fase do primeiro tabuleiro, com as mesmas peças caindo na mesma ordem. Reiniciar faz o mesmo no meio de uma fase. Os dois gastam uma vida se você já tiver feito uma jogada.</p>
+<p>Você pode sair de uma fase para a tela Início a qualquer momento. O jogo salva a fase depois de cada jogada, exatamente como estava, com jogadas, metas, reforços usados e dicas, e o botão Jogar a continua na próxima vez, mesmo depois de fechar o app. Em outro dispositivo, essa fase começa do zero; se outro dispositivo seu já tiver vencido a fase, Jogar passa para a próxima.</p>
+<p>O número da sua fase acompanha o seu iCloud, então é o mesmo em todos os seus dispositivos. Quem venceu fases antes de existir a jornada numerada (antes da versão 1.3) começa uma fase depois das vitórias naquele dispositivo.</p>
+</section>

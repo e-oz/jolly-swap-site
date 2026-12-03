@@ -1,0 +1,43 @@
+<p class="lead">3개보다 많이 맞추면 특수 조각이 남아요. 맞추거나 바꾸면 터져요. 특수 조각 두 개를 서로 바꾸면 합쳐져서 더 큰 효과가 나요.</p>
+<section>
+<h2 id="make">특수 조각 만드는 법</h2>
+<table>
+<tr><th>매치</th><th>특수 조각</th><th>없애는 범위</th></tr>
+<tr><td>가로 4개</td><td>[[piece special-row]] 줄 특수 조각</td><td>그 행 전체</td></tr>
+<tr><td>세로 4개</td><td>[[piece special-column]] 줄 특수 조각</td><td>그 열 전체</td></tr>
+<tr><td>L자나 T자처럼 교차하는 두 줄</td><td>[[piece special-burst]] 폭발 조각</td><td>주변 3 × 3 영역</td></tr>
+<tr><td>네모 4개</td><td>[[piece special-flyer]] 플라이어</td><td>자기 자신과 이웃한 4칸, 그다음 다른 조각으로 날아가 맞힘</td></tr>
+<tr><td>가로나 세로 5개</td><td>[[piece special-colour]] 색 특수 조각</td><td>한 종류의 조각 전부</td></tr>
+</table>
+<p>한 번의 매치로 특수 조각이 여러 개 생길 수 있으면 더 큰 쪽이 이겨요. 한 줄 5개는 교차하는 두 줄을, 교차하는 두 줄은 한 줄 4개를 이기고, 4개 이상의 줄은 모두 네모를 이겨요.</p>
+<p>특수 조각은 조각을 옮긴 자리에 생겨요. 특수 조각도 원래 조각 종류에 속해요. 빨간 줄 특수 조각은 빨간 조각과 매치되고, 없어질 때 빨간 조각으로 세요.</p>
+<div class="example">[[board r r r* r / c m s p]]<span class="arrow">→</span>[[board . . R . / c m s p]]<span class="caption">가로 4개를 맞추면 그 행을 없애는 줄 특수 조각이 남아요.</span></div>
+<div class="example">[[board s s c / s s m]]<span class="arrow">→</span>[[board F . c / . . m]]<span class="caption">네모 4개를 맞추면 플라이어가 남아요.</span></div>
+</section>
+<section>
+<h2 id="fire">특수 조각 터뜨리기</h2>
+<p>특수 조각은 같은 종류의 조각과 매치될 때, 아무 이웃과 바꿀 때(매치 없어도 돼요), 다른 특수 조각의 폭발이 닿을 때 터져요. 특수 조각 하나가 다음 것을 터뜨려 연쇄가 이어지기도 해요.</p>
+<ul>
+<li><strong>줄 특수 조각</strong> [[piece special-row]] [[piece special-column]]: 그 행이나 열 전체를 없애요. 보드의 구멍 너머까지 닿아요.</li>
+<li><strong>폭발 조각</strong> [[piece special-burst]]: 주변 3 × 3 영역을 없애요.</li>
+<li><strong>플라이어</strong> [[piece special-flyer]]: 자기 칸과 이웃한 4칸을 없앤 뒤 날아가 한 칸을 더 맞혀요. 가장 도움이 되는 곳을 노려요. 먼저 바닥 타일, 그다음 목표에 필요한 장애물, 그다음 목표에 필요한 조각이에요.</li>
+<li><strong>색 특수 조각</strong> [[piece special-colour]]: 조각과 바꾸면 그 조각과 같은 종류를 전부 없애요. 매치나 다른 특수 조각으로 터지면 자기와 같은 종류를 전부 없애요.</li>
+</ul>
+<p>폭발 중에 새로 생긴 특수 조각은 그 폭발에 맞지 않아요. 보드에 남아 나중에 터뜨릴 수 있어요.</p>
+</section>
+<section>
+<h2 id="combos">조합</h2>
+<p>특수 조각 두 개를 서로 바꾸면 합쳐져요. 효과는 옮긴 칸을 중심으로 퍼져요.</p>
+<table>
+<tr><th>바꾸기</th><th>효과</th></tr>
+<tr><td>[[piece special-row]] + [[piece special-column]] 줄 특수 조각 두 개</td><td>한 행 전체와 한 열 전체</td></tr>
+<tr><td>[[piece special-row]] + [[piece special-burst]] 줄 + 폭발</td><td>세 행 전체와 세 열 전체</td></tr>
+<tr><td>[[piece special-burst]] + [[piece special-burst]] 폭발 조각 두 개</td><td>주변 5 × 5 영역</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-row]] 플라이어 + 줄 특수 조각이나 폭발 조각</td><td>플라이어가 다른 특수 조각을 데리고 날아가 내린 곳에서 터뜨려요</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-flyer]] 플라이어 두 개</td><td>만난 자리에 십자 모양, 그다음 플라이어 세 개가 서로 다른 세 칸으로</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-row]] 색 + 줄 특수 조각이나 폭발 조각</td><td>다른 특수 조각과 같은 종류의 조각이 전부 그 특수 조각으로 바뀌어 터져요</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-flyer]] 색 + 플라이어</td><td>플라이어와 같은 종류의 조각이 전부 플라이어가 되어 저마다 다른 칸에 내려요</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-colour]] 색 특수 조각 두 개</td><td>보드 전체</td></tr>
+</table>
+<p>고른 종류의 조각이 자물쇠에 잠겨 있으면 색 조합으로 풀려나지만, 특수 조각으로 바뀌지는 않아요.</p>
+</section>

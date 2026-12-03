@@ -1,0 +1,32 @@
+{
+ "name": "Nederlands",
+ "html_lang": "nl",
+ "folder": "nl",
+ "read_here": "Lees deze gids in het Nederlands",
+ "site_name": "Jolly Swap-gids",
+ "skip": "Naar de inhoud",
+ "language": "Taal",
+ "menu": "Pagina's van de gids",
+ "on_this_page": "Op deze pagina",
+ "previous": "Vorige",
+ "next": "Volgende",
+ "download": "Download Jolly Swap in de App Store",
+ "footer": "Jolly Swap is gratis te downloaden, met optionele in-app-aankopen. Geen advertenties, geen tracking, geen gegevens verzameld.",
+ "contact": "Contact",
+ "seasonal": "Seizoen",
+ "season_range": "{start} – {end}",
+ "date": "{d} {m}",
+ "months": ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"],
+ "pages": {
+  "index": {"nav": "Home", "title": "Jolly Swap-gids", "description": "Zo werkt Jolly Swap: matchen, speciale steentjes, boosters, blokkades, levels, levens, munten, de winkel en alle 39 werelden."},
+  "play": {"nav": "Zo speel je", "title": "Zo speel je", "description": "Wissel steentjes die naast elkaar liggen, match er drie of meer en voltooi de opdracht voordat je zetten op zijn."},
+  "specials": {"nav": "Speciale steentjes", "title": "Speciale steentjes", "description": "Lijnsteentjes, knalsteentjes, vliegers en kleursteentjes: hoe je ze maakt, wat ze opruimen en hoe je ze combineert."},
+  "boosters": {"nav": "Boosters & hints", "title": "Boosters en hints", "description": "De Hamer, de Vrije wissel, extra zetten, hints, Slimme Hint en de Slimme Hint-pas."},
+  "board": {"nav": "Bord & blokkades", "title": "Het bord en de blokkades", "description": "Vormen van het bord, gaten, vloertegels, kisten, sloten, gelaagde blokkades en grote blokkades."},
+  "levels": {"nav": "Levels & levens", "title": "Levels en levens", "description": "De genummerde reis, moeilijke en supermoeilijke levels, aantallen zetten, winnen, verliezen en levens."},
+  "shop": {"nav": "Munten & winkel", "title": "Munten, de winkel en opslaan", "description": "Munten, de winkel, bundels, de Slimme Hint-pas, kopen, opslaan in iCloud, herstellen en vrienden uitnodigen."},
+  "worlds": {"nav": "Werelden", "title": "De 39 werelden", "description": "Alle werelden van Jolly Swap, de seizoenswerelden met hun data en de Winterlichtjes-uitdaging."},
+  "help": {"nav": "Instellingen & hulp", "title": "Instellingen en hulp", "description": "Instellingen, toegankelijkheid, apparaten, veelgestelde vragen en hoe je ons bereikt."},
+  "privacy": {"nav": "Privacy", "title": "Privacybeleid", "description": "Jolly Swap verzamelt geen persoonsgegevens: geen accounts, advertenties, analyses of tracking."}
+ }
+}

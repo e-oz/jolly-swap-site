@@ -1,0 +1,44 @@
+<p class="lead">Scambia due tessere vicine per fare un abbinamento. Ogni livello ti dà degli obiettivi da completare e un numero di mosse per riuscirci.</p>
+<section>
+<h2 id="swap">Gli scambi</h2>
+<p>Trascina una tessera verso una vicina, oppure tocca due tessere vicine una dopo l’altra. Una tessera si scambia solo con quella subito sopra, sotto, a sinistra o a destra, mai in diagonale.</p>
+<p>Uno scambio vale solo se crea un abbinamento o sposta una tessera speciale. Ogni altro scambio torna indietro, non costa mosse, e il gioco ti ricorda di provare uno scambio che crei un abbinamento.</p>
+<p>Il tabellone ha 7 colonne e 8 righe, meno gli eventuali buchi. Tocca un ostacolo per sapere cosa lo rompe.</p>
+<div class="example">[[board r p r r / m c o s]]<span class="arrow">→</span>[[board p r* r* r* / m c o s]]<span class="caption">Scambiando la tessera arancione con la vicina rossa, si allineano tre tessere rosse.</span></div>
+</section>
+<section>
+<h2 id="match">Gli abbinamenti</h2>
+<p>Tre o più tessere uguali in una riga o in una colonna si abbinano e spariscono. Lo stesso vale per un quadrato di quattro. Le tessere sopra cadono nei vuoti e dall’alto ne arrivano di nuove.</p>
+<div class="example">[[board m* m* m* / c o s]] [[board p* c / p* c / p* s]] [[board s* s* r / s* s* c]]<span class="caption">Una riga di tre, una colonna di tre e un quadrato di quattro.</span></div>
+<p>Gli abbinamenti più grandi lasciano una tessera speciale: una linea di quattro, due linee che si incrociano, un quadrato di quattro e una linea di cinque ne creano ognuno una diversa. Vedi <a href="specials.html">Tessere speciali</a>.</p>
+</section>
+<section>
+<h2 id="cascades">Le cascate</h2>
+<p>Quando le tessere che cadono formano nuovi abbinamenti, questi si eliminano da soli, un’ondata dopo l’altra, finché il tabellone non si ferma. Le cascate sono gratis: tutta la catena vale una sola mossa, e tutto ciò che elimina conta per i tuoi obiettivi.</p>
+</section>
+<section>
+<h2 id="order">Gli obiettivi e le mosse</h2>
+<p>Il pannello sopra il tabellone mostra gli obiettivi del livello e le mosse rimaste. Un livello può chiederti di:</p>
+<ul>
+<li><strong>raccogliere tessere</strong>: un certo numero di uno o due tipi di tessere, mostrati con la loro immagine;</li>
+<li><strong>eliminare piastrelle</strong>: le piastrelle sotto le tessere (vedi <a href="board.html#floor">Le piastrelle</a>);</li>
+<li><strong>eliminare ostacoli</strong>: casse, lucchetti, ostacoli a strati o un grande ostacolo (vedi <a href="board.html#blockers">Gli ostacoli</a>).</li>
+</ul>
+<p>Ogni tessera eliminata conta, che sia stata tolta da un abbinamento, una tessera speciale, una cascata o un potenziamento. Una tessera speciale, quando viene eliminata, conta come una tessera del suo tipo.</p>
+<p>Ogni scambio che vale usa una mossa. I potenziamenti non ne usano. I contatori scendono soltanto: quando un obiettivo arriva a zero, è completato.</p>
+<p>La schermata di gioco mostra anche il numero del livello e i pulsanti per la Home, Ricomincia e l’audio. Sotto il tabellone, una riga ricorda come si creano le tessere speciali.</p>
+</section>
+<section>
+<h2 id="end">Vincere e perdere</h2>
+<p>Vinci appena completi tutti gli obiettivi, anche all’ultima mossa. Le mosse avanzate partono allora sul tabellone come raggi di luce. Non ci sono punteggi né stelle: un livello è semplicemente vinto. La scheda che segue dice «Livello completato!» con il grido di gioia del mondo, e offre Prossimo livello, Gioca ancora e Home. Intanto il gioco prepara il livello successivo.</p>
+<p>Perdi quando finisci le mosse prima di completare gli obiettivi. La scheda offre cinque mosse in più in cambio di monete, per finire il livello (vedi <a href="boosters.html#moves">Mosse extra</a>), oltre a Riprova e Home. Riprovare costa una vita (vedi <a href="levels.html#lives">Le vite</a>).</p>
+<p>Molto di rado un tabellone finisce in un altro modo: quando il rimescolamento non trova una disposizione giocabile, o quando una mossa avvia una catena infinita. Il gioco ti chiede allora di ripartire da capo.</p>
+</section>
+<section>
+<h2 id="shuffle">Nessuna mossa possibile</h2>
+<p>Se nessuno scambio può creare un abbinamento, il tabellone mostra «Nessun abbinamento possibile» e rimescola le tessere in una disposizione giocabile. Un rimescolamento non costa mosse e non raccoglie nulla.</p>
+</section>
+<section>
+<h2 id="hints">I suggerimenti</h2>
+<p>Se aspetti qualche secondo senza muovere, il gioco evidenzia un abbinamento che puoi fare. Questi suggerimenti sono gratis e infiniti. Mostrano un abbinamento possibile, non per forza il migliore. Per una mossa che porta alla vittoria, usa il <a href="boosters.html#smart-hint">Suggerimento Smart</a>.</p>
+</section>

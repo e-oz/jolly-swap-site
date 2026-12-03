@@ -1,0 +1,34 @@
+<p class="lead">Els taulers tenen moltes formes. Alguns tenen rajoles per treure sota les peces, i d'altres tenen obstacles que fan nosa.</p>
+<section>
+<h2 id="shapes">Formes del tauler i forats</h2>
+<p>Un tauler pot tenir forats: espais on no hi pot haver cap peça. Donen a cada tauler la seva forma. Una combinació no pot travessar un forat i les peces no hi poden caure a través: sota un forat, les peces noves entren per la seva vora inferior.</p>
+<div class="example">[[board r m # c s / o p c m r / # s o p #]]<span class="caption">Un tauler amb forats a les vores.</span></div>
+<p>Les peces de línia continuen eliminant tota la seva fila o columna, més enllà de qualsevol forat.</p>
+</section>
+<section>
+<h2 id="floor">Rajoles</h2>
+<div class="row">[[tile floor | Rajola]]</div>
+<p>Alguns nivells posen rajoles sota les peces. Els objectius mostren quantes en queden, i el nivell només es guanya quan les has tretes totes.</p>
+<p>Una rajola es treu quan s'elimina la peça que té a sobre: amb una combinació, una peça especial, una cascada o un potenciador. També es treu quan s'hi crea una peça especial a sobre i quan es trenca un obstacle que hi ha a sobre. Una rajola sota un obstacle està protegida fins que l'obstacle desapareix.</p>
+<div class="example">[[board _c _c* _c* _c* / _r m s o]]<span class="caption">Si combines les tres peces, treus les tres rajoles que tenen a sota.</span></div>
+<p>Els voladors apunten primer a les rajoles, així que són molt útils en aquests nivells.</p>
+</section>
+<section>
+<h2 id="blockers">Obstacles</h2>
+<p>Els obstacles ocupen una casella del tauler. No es poden intercanviar, i les peces de dalt no cauen més enllà d'ells. Quan els objectius demanen obstacles, cal treure'ls tots.</p>
+<p>Un obstacle rep com a màxim un cop per onada, per moltes combinacions o esclats que l'abastin alhora.</p>
+<h3 id="crate">Caixa</h3>
+<div class="row">[[tile blocker-crate | Caixa]]</div>
+<p>Fes una combinació al seu costat o colpeja-la amb una peça especial o el Mall. Un cop la trenca.</p>
+<h3 id="layers">Obstacle de capes</h3>
+<div class="row">[[tile blocker-wafer-3 | Tres capes]][[tile blocker-wafer-2 | Dues]][[tile blocker-wafer-1 | Una]]</div>
+<p>Té fins a tres capes. Cada combinació al seu costat, o cada cop d'una peça especial o del Mall, li treu una capa. Desapareix quan es trenca l'última.</p>
+<h3 id="lock">Cadenat</h3>
+<div class="row">[[tile blocker-lock | Cadenat]]</div>
+<p>Tanca una peça a dins. La peça tancada no es pot intercanviar ni cau, però continua combinant-se amb peces del seu tipus. Combina-la, o colpeja-la amb una peça especial o el Mall, per obrir el cadenat. La peça alliberada es queda al tauler; obrir un cadenat no compta com a recollir-la.</p>
+<h3 id="big">Obstacle gran</h3>
+<div class="row">[[tile blocker-big-1 | Obstacle gran]][[tile blocker-big-2 | Gastat]][[tile blocker-big-3 | Gairebé trencat]]</div>
+<p>Ocupa quatre caselles, dues per dues, i mostra un número: els cops que encara necessita. Cada combinació al costat de qualsevol de les seves caselles, i cada cop d'una peça especial o del Mall, li resta u, com a màxim una vegada per onada. Quan arriba a zero, s'obren les quatre caselles. Els nivells amb un obstacle gran et demanen que el treguis.</p>
+<div class="example">[[board r m c s / o G g p / s g g m / c r o s]]<span class="caption">Un obstacle gran al mig del tauler.</span></div>
+<p>Cada món dibuixa els obstacles al seu estil: Dolços té caixes de llaminadures i una pila de núvols de sucre, i els altres mons tenen els seus. Funcionen igual a tot arreu.</p>
+</section>

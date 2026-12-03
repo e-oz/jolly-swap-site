@@ -1,0 +1,43 @@
+<p class="lead">一次消除超過三個，就會留下特殊元素。消除它或交換它就能引爆。把兩個特殊元素互相交換，就會組合成更強的效果。</p>
+<section>
+<h2 id="make">怎麼做出各種特殊元素</h2>
+<table>
+<tr><th>消除方式</th><th>特殊元素</th><th>清除範圍</th></tr>
+<tr><td>橫排四個</td><td>[[piece special-row]] 直線特殊元素</td><td>它所在的整個橫排</td></tr>
+<tr><td>直行四個</td><td>[[piece special-column]] 直線特殊元素</td><td>它所在的整個直行</td></tr>
+<tr><td>兩條交叉的線，像 L 或 T</td><td>[[piece special-burst]] 爆炸元素</td><td>周圍 3 × 3 的範圍</td></tr>
+<tr><td>四個排成方塊</td><td>[[piece special-flyer]] 飛行元素</td><td>自己和上下左右四格，接著飛向另一個元素擊中它</td></tr>
+<tr><td>橫排或直行五個</td><td>[[piece special-colour]] 顏色特殊元素</td><td>同一種的所有元素</td></tr>
+</table>
+<p>一次消除可能做出不只一種特殊元素時，較強的那種優先：一線五個勝過交叉的兩條線，交叉的兩條線勝過一線四個，而四個以上的一線都勝過方塊。</p>
+<p>特殊元素會出現在你把元素移過去的那一格。每個特殊元素仍屬於原本那種元素：紅色的直線特殊元素會和紅色元素一起消除，被清除時也算作紅色元素。</p>
+<div class="example">[[board r r r* r / c m s p]]<span class="arrow">→</span>[[board . . R . / c m s p]]<span class="caption">橫排四個會留下能清除整排的直線特殊元素。</span></div>
+<div class="example">[[board s s c / s s m]]<span class="arrow">→</span>[[board F . c / . . m]]<span class="caption">四個排成方塊會留下飛行元素。</span></div>
+</section>
+<section>
+<h2 id="fire">引爆特殊元素</h2>
+<p>特殊元素會在這些時候引爆：和同種元素一起消除時、和任何相鄰元素交換時（不用消除），或被其他特殊元素的爆炸波及時。一個特殊元素可以引爆下一個，形成連鎖。</p>
+<ul>
+<li><strong>直線特殊元素</strong> [[piece special-row]] [[piece special-column]]：清除整個橫排或直行，連棋盤空洞的另一邊也會清除。</li>
+<li><strong>爆炸元素</strong> [[piece special-burst]]：清除周圍 3 × 3 的範圍。</li>
+<li><strong>飛行元素</strong> [[piece special-flyer]]：清除自己這格和相鄰的四格，然後飛出去再擊中一格。它會瞄準最有幫助的地方：先是地磚，再來是目標需要的障礙，最後是目標需要的元素。</li>
+<li><strong>顏色特殊元素</strong> [[piece special-colour]]：和某個元素交換時，會清除所有同種的元素。被消除或被其他特殊元素引爆時，會清除所有和它自己同種的元素。</li>
+</ul>
+<p>爆炸過程中新做出的特殊元素不會被這次爆炸擊中，會留在棋盤上，之後再引爆。</p>
+</section>
+<section>
+<h2 id="combos">組合</h2>
+<p>把兩個特殊元素互相交換，就會組合起來。效果以你移過去的那一格為中心。</p>
+<table>
+<tr><th>交換</th><th>效果</th></tr>
+<tr><td>[[piece special-row]] + [[piece special-column]] 兩個直線特殊元素</td><td>一整個橫排和一整個直行</td></tr>
+<tr><td>[[piece special-row]] + [[piece special-burst]] 直線 + 爆炸</td><td>三整個橫排和三整個直行</td></tr>
+<tr><td>[[piece special-burst]] + [[piece special-burst]] 兩個爆炸元素</td><td>周圍 5 × 5 的範圍</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-row]] 飛行 + 直線特殊元素或爆炸元素</td><td>飛行元素帶著另一個特殊元素飛走，在落點引爆它</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-flyer]] 兩個飛行元素</td><td>在相遇處清出十字，再派三個飛行元素飛往三個不同的格子</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-row]] 顏色 + 直線特殊元素或爆炸元素</td><td>和另一個特殊元素同種的元素全部變成那種特殊元素並引爆</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-flyer]] 顏色 + 飛行</td><td>和飛行元素同種的元素全部變成飛行元素，各自落在不同的格子</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-colour]] 兩個顏色特殊元素</td><td>整個棋盤</td></tr>
+</table>
+<p>被選中那種元素若被鎖住，顏色組合會把鎖打開，但它們不會變成特殊元素。</p>
+</section>

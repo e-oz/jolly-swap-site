@@ -1,0 +1,44 @@
+<p class="lead">Zamień dwa sąsiednie elementy, aby ułożyć dopasowanie. Każdy poziom daje ci zadanie i liczbę ruchów na jego wykonanie.</p>
+<section>
+<h2 id="swap">Zamiana</h2>
+<p>Przesuń element w stronę sąsiada albo stuknij po kolei dwa sąsiednie elementy. Elementy zamieniają się tylko z tym bezpośrednio nad, pod, z lewej lub z prawej, nigdy po skosie.</p>
+<p>Zamiana liczy się tylko wtedy, gdy coś ułoży albo przesunie element specjalny. Każda inna zamiana wraca na miejsce, nie kosztuje ruchu, a gra przypomina, by spróbować zamiany, która coś ułoży.</p>
+<p>Plansza ma 7 kolumn i 8 rzędów, minus ewentualne dziury. Stuknij przeszkodę, aby przeczytać, co ją niszczy.</p>
+<div class="example">[[board r p r r / m c o s]]<span class="arrow">→</span>[[board p r* r* r* / m c o s]]<span class="caption">Zamiana pomarańczowego elementu z czerwonym sąsiadem ustawia w linii trzy czerwone.</span></div>
+</section>
+<section>
+<h2 id="match">Dopasowania</h2>
+<p>Trzy lub więcej takich samych elementów w rzędzie albo kolumnie dopasowuje się i znika. Kwadrat z czterech też. Elementy z góry spadają w puste miejsca, a od góry wpadają nowe.</p>
+<div class="example">[[board m* m* m* / c o s]] [[board p* c / p* c / p* s]] [[board s* s* r / s* s* c]]<span class="caption">Trzy w rzędzie, trzy w kolumnie i kwadrat z czterech.</span></div>
+<p>Większe dopasowania zostawiają element specjalny: cztery w linii, krzyżujące się linie, kwadrat z czterech i pięć w linii dają każde inny. Zobacz <a href="specials.html">Elementy specjalne</a>.</p>
+</section>
+<section>
+<h2 id="cascades">Reakcje łańcuchowe</h2>
+<p>Gdy spadające elementy tworzą nowe dopasowania, znikają one same, fala po fali, aż plansza się uspokoi. Reakcje łańcuchowe są za darmo: cały łańcuch to jeden ruch, a wszystko, co usunie, liczy się do zadania.</p>
+</section>
+<section>
+<h2 id="order">Zadanie i ruchy</h2>
+<p>Panel nad planszą pokazuje zadanie poziomu i pozostałe ruchy. Zadanie może wymagać:</p>
+<ul>
+<li><strong>zebrania elementów</strong>: określonej liczby jednego lub dwóch rodzajów, pokazanych na obrazkach;</li>
+<li><strong>usunięcia płytek</strong>: płytek pod elementami (zobacz <a href="board.html#floor">Płytki</a>);</li>
+<li><strong>usunięcia przeszkód</strong>: skrzynek, kłódek, przeszkód warstwowych albo dużej przeszkody (zobacz <a href="board.html#blockers">Przeszkody</a>).</li>
+</ul>
+<p>Liczy się każdy usunięty element, niezależnie od tego, czy usunęło go dopasowanie, element specjalny, reakcja łańcuchowa czy wzmacniacz. Element specjalny po usunięciu liczy się jako element swojego rodzaju.</p>
+<p>Każdy ruch, który się liczy, zużywa jeden ruch. Wzmacniacze nie zużywają żadnego. Liczniki idą tylko w dół: gdy cel spadnie do zera, jest wykonany.</p>
+<p>Ekran gry pokazuje też numer poziomu i przyciski Menu, Zacznij od nowa oraz włączania i wyłączania dźwięku. Pod planszą jest przypomnienie, jak tworzy się elementy specjalne.</p>
+</section>
+<section>
+<h2 id="end">Wygrana i przegrana</h2>
+<p>Wygrywasz, gdy tylko całe zadanie jest wykonane, nawet ostatnim ruchem. Pozostałe ruchy przelatują wtedy po planszy jako promienie światła. Nie ma punktów ani gwiazdek: poziom jest po prostu wygrany. Na karcie, która się pojawia, widać „Poziom ukończony!” z okrzykiem danego świata oraz przyciski „Następny poziom”, „Zagraj znowu” i „Menu”. Następny poziom szykuje się, gdy patrzysz.</p>
+<p>Przegrywasz, gdy ruchy skończą się przed wykonaniem zadania. Karta proponuje pięć dodatkowych ruchów za monety, żebyś mógł dokończyć (zobacz <a href="boosters.html#moves">Dodatkowe ruchy</a>), a także „Spróbuj ponownie” i „Menu”. Ponowna próba kosztuje życie (zobacz <a href="levels.html#lives">Życia</a>).</p>
+<p>Bardzo rzadko plansza kończy się inaczej: gdy tasowanie nie znajdzie grywalnego układu albo gdy jeden ruch uruchomi niekończący się łańcuch. Gra prosi wtedy o nowy początek.</p>
+</section>
+<section>
+<h2 id="shuffle">Brak ruchów na planszy</h2>
+<p>Jeśli żadna zamiana nie może nic ułożyć, plansza pokazuje „Brak możliwych układów” i tasuje elementy w grywalny układ. Tasowanie nie kosztuje ruchu i niczego nie zbiera.</p>
+</section>
+<section>
+<h2 id="hints">Podpowiedzi</h2>
+<p>Gdy przez kilka sekund nie wykonasz ruchu, gra podświetli dopasowanie, które możesz ułożyć. Te podpowiedzi są darmowe i nielimitowane. Pokazują możliwe dopasowanie, niekoniecznie najlepsze. Po ruch prowadzący do wygranej sięgnij po <a href="boosters.html#smart-hint">Sprytną Podpowiedź</a>.</p>
+</section>

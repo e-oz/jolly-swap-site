@@ -1,0 +1,43 @@
+<p class="lead">Matches van meer dan drie laten een speciaal steentje achter. Match of wissel het om het af te laten gaan. Wissel twee speciale steentjes met elkaar en ze combineren tot iets groters.</p>
+<section>
+<h2 id="make">Zo maak je elk speciaal steentje</h2>
+<table>
+<tr><th>Match</th><th>Speciaal steentje</th><th>Wat het opruimt</th></tr>
+<tr><td>Vier in een rij</td><td>[[piece special-row]] Lijnsteentje</td><td>Zijn hele rij</td></tr>
+<tr><td>Vier in een kolom</td><td>[[piece special-column]] Lijnsteentje</td><td>Zijn hele kolom</td></tr>
+<tr><td>Twee lijnen die elkaar kruisen, zoals een L of T</td><td>[[piece special-burst]] Knalsteentje</td><td>Het gebied van 3 × 3 eromheen</td></tr>
+<tr><td>Een vierkant van vier</td><td>[[piece special-flyer]] Vlieger</td><td>Zichzelf en zijn vier buren, daarna vliegt hij naar een ander steentje en raakt dat</td></tr>
+<tr><td>Vijf in een rij of kolom</td><td>[[piece special-colour]] Kleursteentje</td><td>Alle steentjes van één soort</td></tr>
+</table>
+<p>Kan een match meer dan één speciaal steentje maken, dan wint het grootste: vijf op een lijn wint van kruisende lijnen, kruisende lijnen winnen van vier op een lijn, en elke lijn van vier of meer wint van een vierkant.</p>
+<p>Het speciale steentje verschijnt waar je het steentje naartoe schoof. Elk speciaal steentje hoort nog bij zijn soort: een rood lijnsteentje matcht met rode steentjes en telt als rood steentje wanneer het wordt opgeruimd.</p>
+<div class="example">[[board r r r* r / c m s p]]<span class="arrow">→</span>[[board . . R . / c m s p]]<span class="caption">Vier in een rij laten een lijnsteentje achter dat zijn rij opruimt.</span></div>
+<div class="example">[[board s s c / s s m]]<span class="arrow">→</span>[[board F . c / . . m]]<span class="caption">Een vierkant van vier laat een vlieger achter.</span></div>
+</section>
+<section>
+<h2 id="fire">Een speciaal steentje laten afgaan</h2>
+<p>Een speciaal steentje gaat af als het matcht met steentjes van zijn soort, als je het met een willekeurige buur wisselt (geen match nodig) of als de knal van een ander speciaal steentje het raakt. Het ene speciale steentje kan het volgende laten afgaan, in een ketting.</p>
+<ul>
+<li><strong>Lijnsteentje</strong> [[piece special-row]] [[piece special-column]]: ruimt zijn hele rij of kolom op, ook voorbij gaten in het bord.</li>
+<li><strong>Knalsteentje</strong> [[piece special-burst]]: ruimt het gebied van 3 × 3 eromheen op.</li>
+<li><strong>Vlieger</strong> [[piece special-flyer]]: ruimt zijn eigen vakje en de vier vakjes ernaast op, vliegt dan weg en raakt nog één vakje. Hij mikt waar hij het meest helpt: eerst op vloertegels, dan op blokkades die de opdracht vraagt, dan op steentjes die de opdracht vraagt.</li>
+<li><strong>Kleursteentje</strong> [[piece special-colour]]: gewisseld met een steentje ruimt het alle steentjes van die soort op. Gaat het af door een match of een ander speciaal steentje, dan ruimt het alle steentjes van zijn eigen soort op.</li>
+</ul>
+<p>Nieuwe speciale steentjes die tijdens een knal ontstaan, worden er niet door geraakt. Ze blijven op het bord en kunnen later afgaan.</p>
+</section>
+<section>
+<h2 id="combos">Combinaties</h2>
+<p>Wissel twee speciale steentjes met elkaar en ze combineren. Het effect draait om het vakje waar je naartoe schoof.</p>
+<table>
+<tr><th>Wissel</th><th>Effect</th></tr>
+<tr><td>[[piece special-row]] + [[piece special-column]] Twee lijnsteentjes</td><td>Eén hele rij en één hele kolom</td></tr>
+<tr><td>[[piece special-row]] + [[piece special-burst]] Lijn + knal</td><td>Drie hele rijen en drie hele kolommen</td></tr>
+<tr><td>[[piece special-burst]] + [[piece special-burst]] Twee knalsteentjes</td><td>Het gebied van 5 × 5 eromheen</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-row]] Vlieger + lijnsteentje of knalsteentje</td><td>De vlieger neemt het andere speciale steentje mee en laat het afgaan waar hij landt</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-flyer]] Twee vliegers</td><td>Een kruis waar ze elkaar raken, daarna drie vliegers naar drie verschillende vakjes</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-row]] Kleur + lijnsteentje of knalsteentje</td><td>Alle steentjes van de soort van het andere speciale steentje worden dat speciale steentje en gaan af</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-flyer]] Kleur + vlieger</td><td>Alle steentjes van de soort van de vlieger worden een vlieger; elke vlieger landt op een ander vakje</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-colour]] Twee kleursteentjes</td><td>Het hele bord</td></tr>
+</table>
+<p>Opgesloten steentjes van de gekozen soort worden door een kleurcombinatie bevrijd, maar ze worden geen speciale steentjes.</p>
+</section>

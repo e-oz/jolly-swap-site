@@ -1,0 +1,43 @@
+<p class="lead">4つ以上そろえると、特殊ピースが残ります。そろえるか入れ替えると発動します。特殊ピースどうしを入れ替えると、組み合わさってもっと大きな効果になります。</p>
+<section>
+<h2 id="make">特殊ピースの作り方</h2>
+<table>
+<tr><th>そろえ方</th><th>特殊ピース</th><th>消える範囲</th></tr>
+<tr><td>横に4つ</td><td>[[piece special-row]] ライン特殊ピース</td><td>その行全体</td></tr>
+<tr><td>縦に4つ</td><td>[[piece special-column]] ライン特殊ピース</td><td>その列全体</td></tr>
+<tr><td>L字やT字のように交差する2列</td><td>[[piece special-burst]] バースト</td><td>周りの3×3マス</td></tr>
+<tr><td>四角に4つ</td><td>[[piece special-flyer]] フライヤー</td><td>自分と上下左右の4マス。そのあと別のピースへ飛んで当たる</td></tr>
+<tr><td>縦か横に5つ</td><td>[[piece special-colour]] カラー特殊ピース</td><td>同じ種類のピースすべて</td></tr>
+</table>
+<p>1回のそろえで複数の特殊ピースができそうなときは、大きいほうが優先されます。一列に5つは交差する2列より強く、交差する2列は一列に4つより強く、4つ以上の列はどれも四角より強くなります。</p>
+<p>特殊ピースは、ピースを動かした先のマスにできます。特殊ピースも元のピースの種類のままです。赤いライン特殊ピースは赤いピースとそろい、消えたときは赤いピースとして数えられます。</p>
+<div class="example">[[board r r r* r / c m s p]]<span class="arrow">→</span>[[board . . R . / c m s p]]<span class="caption">横に4つそろえると、その行を消すライン特殊ピースが残ります。</span></div>
+<div class="example">[[board s s c / s s m]]<span class="arrow">→</span>[[board F . c / . . m]]<span class="caption">四角に4つそろえると、フライヤーが残ります。</span></div>
+</section>
+<section>
+<h2 id="fire">特殊ピースの発動</h2>
+<p>特殊ピースが発動するのは、同じ種類のピースとそろったとき、となりのピースと入れ替えたとき（そろわなくてもOK）、ほかの特殊ピースの爆発が届いたときです。特殊ピースが次々と発動して、連鎖することもあります。</p>
+<ul>
+<li><strong>ライン特殊ピース</strong> [[piece special-row]] [[piece special-column]]：その行か列を丸ごと消します。盤面の穴の先まで届きます。</li>
+<li><strong>バースト</strong> [[piece special-burst]]：周りの3×3マスを消します。</li>
+<li><strong>フライヤー</strong> [[piece special-flyer]]：自分のマスと上下左右の4マスを消し、それから飛んでいってもう1マスに当たります。いちばん役立つ場所をねらいます。まず床タイル、次に目標に必要な障害物、その次に目標に必要なピースです。</li>
+<li><strong>カラー特殊ピース</strong> [[piece special-colour]]：ピースと入れ替えると、そのピースと同じ種類をすべて消します。そろえたときやほかの特殊ピースで発動したときは、自分と同じ種類をすべて消します。</li>
+</ul>
+<p>爆発の途中でできた新しい特殊ピースは、その爆発では消えません。盤面に残り、あとで発動できます。</p>
+</section>
+<section>
+<h2 id="combos">組み合わせ</h2>
+<p>特殊ピースどうしを入れ替えると、組み合わさります。効果は動かした先のマスを中心に広がります。</p>
+<table>
+<tr><th>入れ替え</th><th>効果</th></tr>
+<tr><td>[[piece special-row]] + [[piece special-column]] ライン特殊ピース2つ</td><td>1行と1列を丸ごと</td></tr>
+<tr><td>[[piece special-row]] + [[piece special-burst]] ライン + バースト</td><td>3行と3列を丸ごと</td></tr>
+<tr><td>[[piece special-burst]] + [[piece special-burst]] バースト2つ</td><td>周りの5×5マス</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-row]] フライヤー + ライン特殊ピースかバースト</td><td>フライヤーがもう一方の特殊ピースを運び、着いた場所で発動させる</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-flyer]] フライヤー2つ</td><td>出会った場所で十字に消し、さらに3つのフライヤーが別々の3マスへ</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-row]] カラー + ライン特殊ピースかバースト</td><td>もう一方の特殊ピースと同じ種類のピースがすべてその特殊ピースに変わり、発動する</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-flyer]] カラー + フライヤー</td><td>フライヤーと同じ種類のピースがすべてフライヤーに変わり、それぞれ別のマスへ</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-colour]] カラー特殊ピース2つ</td><td>盤面すべて</td></tr>
+</table>
+<p>選ばれた種類のピースがロックされているときは、カラーの組み合わせでロックが外れますが、特殊ピースには変わりません。</p>
+</section>

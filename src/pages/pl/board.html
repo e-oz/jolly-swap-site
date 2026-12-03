@@ -1,0 +1,34 @@
+<p class="lead">Plansze mają różne kształty. Na niektórych pod elementami leżą płytki do usunięcia, a na niektórych stoją przeszkody.</p>
+<section>
+<h2 id="shapes">Kształty planszy i dziury</h2>
+<p>Plansza może mieć dziury: miejsca, w których nie może być żadnego elementu. To one nadają planszy kształt. Dopasowanie nie sięga przez dziurę, a elementy przez nią nie spadają: pod dziurą nowe elementy wpadają od jej dolnej krawędzi.</p>
+<div class="example">[[board r m # c s / o p c m r / # s o p #]]<span class="caption">Plansza z dziurami na brzegach.</span></div>
+<p>Elementy liniowe i tak usuwają cały swój rząd albo kolumnę, ponad każdą dziurą.</p>
+</section>
+<section>
+<h2 id="floor">Płytki</h2>
+<div class="row">[[tile floor | Płytka]]</div>
+<p>Na niektórych poziomach pod elementami leżą płytki. Zadanie pokazuje wtedy, ile ich zostało, a poziom wygrywasz dopiero, gdy usuniesz każdą.</p>
+<p>Płytka znika, gdy zniknie stojący na niej element: przez dopasowanie, element specjalny, reakcję łańcuchową albo wzmacniacz. Znika też, gdy powstanie na niej element specjalny i gdy pęknie stojąca na niej przeszkoda. Płytka pod przeszkodą jest bezpieczna, dopóki przeszkoda nie zniknie.</p>
+<div class="example">[[board _c _c* _c* _c* / _r m s o]]<span class="caption">Dopasowanie trzech elementów usuwa trzy płytki pod nimi.</span></div>
+<p>Lotniki celują najpierw w płytki, więc na tych poziomach bardzo się przydają.</p>
+</section>
+<section>
+<h2 id="blockers">Przeszkody</h2>
+<p>Przeszkody zajmują pole planszy. Nie da się ich zamienić, a elementy nad nimi nie spadają obok nich. Jeśli zadanie wymienia przeszkody, wszystkie muszą zniknąć.</p>
+<p>Przeszkoda dostaje najwyżej jedno uderzenie na falę usuwania, niezależnie od tego, ile dopasowań czy wybuchów dosięgnie jej naraz.</p>
+<h3 id="crate">Skrzynka</h3>
+<div class="row">[[tile blocker-crate | Skrzynka]]</div>
+<p>Ułóż dopasowanie obok niej albo traf ją elementem specjalnym lub Młotkiem. Jedno uderzenie ją rozbija.</p>
+<h3 id="layers">Przeszkoda warstwowa</h3>
+<div class="row">[[tile blocker-wafer-3 | Trzy warstwy]][[tile blocker-wafer-2 | Dwie]][[tile blocker-wafer-1 | Jedna]]</div>
+<p>Ma do trzech warstw. Każde dopasowanie obok niej i każde uderzenie elementu specjalnego lub Młotka zdejmuje jedną warstwę. Znika, gdy pęknie jej ostatnia warstwa.</p>
+<h3 id="lock">Kłódka</h3>
+<div class="row">[[tile blocker-lock | Kłódka]]</div>
+<p>Trzyma w środku element. Zamkniętego elementu nie da się zamienić i nie spada, ale nadal dopasowuje się z elementami swojego rodzaju. Dopasuj go albo traf elementem specjalnym lub Młotkiem, aby otworzyć kłódkę. Uwolniony element zostaje na planszy; otwarcie kłódki nie liczy się jako zebranie go.</p>
+<h3 id="big">Duża przeszkoda</h3>
+<div class="row">[[tile blocker-big-1 | Duża przeszkoda]][[tile blocker-big-2 | Nadszarpnięta]][[tile blocker-big-3 | Prawie zniszczona]]</div>
+<p>Zajmuje cztery pola, dwa na dwa, i pokazuje liczbę: ile uderzeń jeszcze potrzebuje. Każde dopasowanie obok któregoś z jej pól i każde trafienie elementem specjalnym lub Młotkiem zmniejsza ją o jeden, najwyżej raz na falę. Gdy dojdzie do zera, wszystkie cztery pola się otwierają. Poziomy z dużą przeszkodą wymagają jej usunięcia.</p>
+<div class="example">[[board r m c s / o G g p / s g g m / c r o s]]<span class="caption">Duża przeszkoda na środku planszy.</span></div>
+<p>Każdy świat rysuje swoje przeszkody we własnym stylu: Słodycze mają skrzynki cukierków i stos pianek, inne światy mają własne. Wszędzie działają tak samo.</p>
+</section>

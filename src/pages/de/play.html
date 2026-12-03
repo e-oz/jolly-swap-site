@@ -1,0 +1,44 @@
+<p class="lead">Tausche zwei benachbarte Steine, um eine Reihe zu bilden. Jedes Level gibt dir einen Auftrag und eine Anzahl Züge dafür.</p>
+<section>
+<h2 id="swap">Tauschen</h2>
+<p>Wische einen Stein zu einem Nachbarn oder tippe nacheinander auf zwei benachbarte Steine. Steine tauschen nur mit dem Stein direkt darüber, darunter, links oder rechts, nie diagonal.</p>
+<p>Ein Tausch zählt nur, wenn er eine Reihe bildet oder einen Spezialstein bewegt. Jeder andere Tausch rutscht zurück, kostet keinen Zug, und das Spiel erinnert dich, einen Tausch zu versuchen, der eine Reihe bildet.</p>
+<p>Das Spielfeld hat 7 Spalten und 8 Zeilen, abzüglich der Löcher. Tippe auf einen Blocker, um zu lesen, was ihn zerstört.</p>
+<div class="example">[[board r p r r / m c o s]]<span class="arrow">→</span>[[board p r* r* r* / m c o s]]<span class="caption">Tauscht man den orangen Stein mit seinem roten Nachbarn, stehen drei rote Steine in einer Reihe.</span></div>
+</section>
+<section>
+<h2 id="match">Reihen</h2>
+<p>Drei oder mehr gleiche Steine in einer Zeile oder Spalte bilden eine Reihe und verschwinden. Ein Quadrat aus vier ebenso. Die Steine darüber fallen in die Lücken, und von oben kommen neue nach.</p>
+<div class="example">[[board m* m* m* / c o s]] [[board p* c / p* c / p* s]] [[board s* s* r / s* s* c]]<span class="caption">Drei in einer Zeile, drei in einer Spalte und ein Quadrat aus vier.</span></div>
+<p>Größere Reihen hinterlassen einen Spezialstein: Vier in einer Linie, sich kreuzende Linien, ein Quadrat aus vier und fünf in einer Linie ergeben jeweils einen anderen. Siehe <a href="specials.html">Spezialsteine</a>.</p>
+</section>
+<section>
+<h2 id="cascades">Kettenreaktionen</h2>
+<p>Bilden fallende Steine neue Reihen, räumen diese sich von selbst, Welle um Welle, bis das Spielfeld zur Ruhe kommt. Kettenreaktionen sind gratis: Die ganze Kette ist ein Zug, und alles, was sie räumt, zählt für deinen Auftrag.</p>
+</section>
+<section>
+<h2 id="order">Der Auftrag und die Züge</h2>
+<p>Die Leiste über dem Spielfeld zeigt den Auftrag des Levels und die übrigen Züge. Ein Auftrag kann verlangen:</p>
+<ul>
+<li><strong>Steine sammeln</strong>: eine Anzahl von einer oder zwei Steinsorten, mit ihren Bildern gezeigt;</li>
+<li><strong>Bodenfliesen räumen</strong>: die Fliesen unter den Steinen (siehe <a href="board.html#floor">Bodenfliesen</a>);</li>
+<li><strong>Blocker räumen</strong>: Kisten, Schlösser, Schichtblocker oder einen großen Blocker (siehe <a href="board.html#blockers">Blocker</a>).</li>
+</ul>
+<p>Jeder geräumte Stein zählt, ob ihn eine Reihe, ein Spezialstein, eine Kettenreaktion oder ein Booster entfernt hat. Ein Spezialstein zählt beim Räumen als Stein seiner eigenen Sorte.</p>
+<p>Jeder Zug, der zählt, verbraucht einen Zug. Booster verbrauchen keinen. Die Zähler gehen nur nach unten: Steht ein Ziel auf null, ist es erledigt.</p>
+<p>Auf dem Spielbildschirm siehst du außerdem die Levelnummer und Buttons für Menü, Neu starten und Ton an oder aus. Unter dem Spielfeld steht, wie man Spezialsteine bildet.</p>
+</section>
+<section>
+<h2 id="end">Gewinnen und Verlieren</h2>
+<p>Du gewinnst, sobald der ganze Auftrag erfüllt ist, auch mit deinem letzten Zug. Deine übrigen Züge schießen dann als Lichtstrahlen über das Spielfeld. Es gibt keine Punkte und keine Sterne: Ein Level ist einfach geschafft. Die Karte danach sagt „Level geschafft!“ mit dem eigenen Jubel der Welt und bietet „Nächstes Level“, „Neue Runde“ und „Menü“ an. Das nächste Level wird vorbereitet, während du schaust.</p>
+<p>Du verlierst, wenn die Züge ausgehen, bevor der Auftrag erfüllt ist. Die Karte bietet fünf weitere Züge für Münzen an, damit du fertig spielen kannst (siehe <a href="boosters.html#moves">Extrazüge</a>), dazu „Nochmal“ und „Menü“. Nochmal spielen kostet ein Leben (siehe <a href="levels.html#lives">Leben</a>).</p>
+<p>Sehr selten endet ein Spielfeld anders: wenn Mischen keine spielbare Anordnung findet oder wenn ein Zug eine endlose Kette auslöst. Das Spiel bittet dich dann um einen Neuanfang.</p>
+</section>
+<section>
+<h2 id="shuffle">Keine Züge mehr auf dem Spielfeld</h2>
+<p>Kann kein Tausch mehr eine Reihe bilden, zeigt das Spielfeld „Keine Kombination möglich“ und mischt seine Steine in eine spielbare Anordnung. Mischen kostet keinen Zug und sammelt nichts.</p>
+</section>
+<section>
+<h2 id="hints">Tipps</h2>
+<p>Wartest du ein paar Sekunden ohne Zug, hebt das Spiel eine mögliche Reihe hervor. Diese Tipps sind gratis und unbegrenzt. Sie zeigen eine mögliche Reihe, nicht unbedingt die beste. Für einen Zug, der zum Sieg führt, nimm den <a href="boosters.html#smart-hint">Smart-Tipp</a>.</p>
+</section>

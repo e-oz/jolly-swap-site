@@ -1,0 +1,48 @@
+<p class="lead">Jolly Swap to jedna ponumerowana droga przez poziomy, taka sama dla każdego gracza. Grasz z życiami, które z czasem się odnawiają.</p>
+<section>
+<h2 id="journey">Droga</h2>
+<p>W menu przycisk „Graj” pokazuje numer twojego następnego poziomu. Wygraj go, a pojawi się kolejny numer. Poziom liczy się raz: ponowne granie w wygrany poziom nie przesuwa cię dalej.</p>
+<p>Każdy poziom jest nowy: plansza, kształt i zadanie powstają dla tego numeru poziomu, a każdy gracz dostaje to samo. Świat, w którym grasz, zmienia tylko wygląd, nigdy poziom.</p>
+<p>Poziomy od 1 do 5 wymagają tylko elementów. Płytki do usunięcia pojawiają się od poziomu 6, duże przeszkody od poziomu 15. Lotniki i kształty planszy są od początku.</p>
+<p>Na przycisku widać „Poziom 7” albo „Kontynuuj poziom 7”, gdy ten poziom jest w toku. Gdy powstaje nowa plansza, przycisk pokazuje „Szykuję” i przycisk „Anuluj”.</p>
+</section>
+<section>
+<h2 id="kinds">Poziomy zwykłe, trudne i bardzo trudne</h2>
+<p>Poziomy od 1 do 10 są zwykłe. Potem każdy poziom z numerem kończącym się na 5 jest trudny, a każdy z numerem kończącym się na 0 bardzo trudny. Płomienie na przycisku „Graj” mówią, co nadchodzi:</p>
+<ul>
+<li>[[flame]] jeden płomień: poziom trudny;</li>
+<li>[[flames2]] dwa płomienie: poziom bardzo trudny.</li>
+</ul>
+<p>Trudniejsze poziomy wymagają więcej i mają więcej przeszkód. Od poziomu 100 każdy poziom ma o jeden ruch mniej, od poziomu 200 o dwa mniej, a od poziomu 300 o trzy mniej.</p>
+</section>
+<section>
+<h2 id="orders">Czego wymaga poziom</h2>
+<p>Zadanie każdego poziomu jest jednego z trzech rodzajów: zebrać elementy, usunąć płytki albo rozbić dużą przeszkodę. Rodzaje zmieniają się w stałym rytmie, więc ten sam nigdy nie wypada trzy razy z rzędu. Duże przeszkody są tylko na poziomach trudnych i bardzo trudnych, a te poziomy często dodają skrzynki, kłódki lub przeszkody warstwowe, które trzeba usunąć. Zobacz <a href="play.html#order">Zadanie i ruchy</a> oraz <a href="board.html">Plansza</a>.</p>
+<table>
+<tr><th>Zadanie</th><th>Zwykły</th><th>[[flame]] Trudny</th><th>[[flames2]] Bardzo trudny</th></tr>
+<tr><td>Zbierz elementy</td><td>Dwa rodzaje, po 10–14, 17–19 ruchów</td><td>Dwa rodzaje, po 16–20, dwie przeszkody, 22–24 ruchy</td><td>Dwa rodzaje, po 22–26, skrzynka, kłódka i dwie przeszkody warstwowe, 26–28 ruchów</td></tr>
+<tr><td>Usuń płytki</td><td>10–14 płytek, 26–28 ruchów</td><td>14–18 płytek i jeden rodzaj elementu, 24–26 ruchów</td><td>16–20 płytek, jeden rodzaj elementu, skrzynka i przeszkoda warstwowa, 25–27 ruchów</td></tr>
+<tr><td>Duża przeszkoda</td><td>–</td><td>6–8 uderzeń i jeden rodzaj elementu, 19–21 ruchów</td><td>8–10 uderzeń, jeden rodzaj elementu i dwie skrzynki, 22–24 ruchy</td></tr>
+</table>
+<p>Płytki zawsze leżą symetrycznie na lewej i prawej połowie planszy. Element w kłódce nigdy nie jest tym, którego wymaga zadanie.</p>
+<p>Każdy poziom da się wygrać od startu: gra sprawdza każdą planszę pod kątem zwycięskiej drogi, zanim ją zobaczysz. Późniejsze ruchy mogą jednak zostawić planszę, której nie da się wygrać.</p>
+</section>
+<section>
+<h2 id="lives">Życia</h2>
+<p>[[heart]] Masz do pięciu żyć, widocznych na górze menu i ekranu gry.</p>
+<ul>
+<li>Życie zużywa się, gdy ponownie próbujesz przegranego poziomu albo zaczynasz poziom od nowa po wykonaniu w nim ruchu (zamiany, wzmacniacza albo dodatkowych ruchów).</li>
+<li>Wygrana nie kosztuje życia, podobnie jak ponowna gra w wygrany poziom czy rozpoczęcie od nowa planszy, której nie ruszałeś.</li>
+<li>Wyjście z poziomu do menu albo zamknięcie gry nie kosztuje życia: poziom na ciebie czeka.</li>
+<li>Co 30 minut wraca jedno życie, także gdy gra jest zamknięta, aż znów masz pięć. Licznik pokazuje, kiedy wróci następne.</li>
+<li>Bez żyć nie zaczniesz nowej próby, ale dokończysz już rozpoczętą. Gra pokazuje, ile zostało do następnego życia, i proponuje uzupełnić wszystkie pięć za monety albo zajrzeć do sklepu.</li>
+<li>Pakiet startowy i Zestaw wzmacniaczy dają nieograniczone życia na godzinę lub dwie; te okresy się sumują. Gdy działają nieograniczone życia, licznik pokazuje ∞ z pozostałym czasem, a próba rozpoczęta w tym czasie nie kosztuje życia.</li>
+</ul>
+<p>Życia są zapisywane na każdym urządzeniu osobno. Nowe urządzenie zaczyna z pięcioma. Cofnięcie zegara urządzenia zaczyna odliczanie do następnego życia od nowa.</p>
+</section>
+<section>
+<h2 id="retry">Ponowna próba i wychodzenie z poziomu</h2>
+<p>Po przegranej „Spróbuj ponownie” zaczyna ten sam poziom od pierwszej planszy, z tymi samymi elementami spadającymi w tej samej kolejności. „Zacznij od nowa” robi to samo w trakcie poziomu. Każde z nich kosztuje życie, jeśli wykonałeś już ruch.</p>
+<p>Z poziomu możesz w każdej chwili wyjść do menu. Gra zapisuje go po każdym ruchu dokładnie takim, jaki był, z ruchami, zadaniem, użytymi wzmacniaczami i podpowiedziami, a „Graj” wznawia go następnym razem, nawet po zamknięciu aplikacji. Inne urządzenie zaczyna ten poziom od nowa; jeśli inne twoje urządzenie już go wygrało, „Graj” przechodzi do następnego.</p>
+<p>Twój numer poziomu podąża za twoim iCloud, więc jest taki sam na wszystkich twoich urządzeniach. Gracze, którzy wygrywali poziomy, zanim powstała ponumerowana droga (przed wersją 1.3), zaczynają jeden poziom za liczbą wygranych na tym urządzeniu.</p>
+</section>

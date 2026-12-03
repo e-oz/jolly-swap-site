@@ -18,7 +18,7 @@ language keeps as they are:
                           #  .              hole, empty cell
                           a trailing * marks a cell, a leading _ puts a floor tile under it
   [[coin]] [[heart]] [[flame]] [[flames2]]  the game's coin, life and level badges
-  [[seasons]]             the seasonal worlds with their dates
+  [[seasons]]             the seasonal worlds with their dates ("date_first" in i18n: the 1st of a month, e.g. "1er {m}")
   [[worlds]]              every world with its picture and six pieces
 """
 import html
@@ -107,7 +107,8 @@ def board(spec: str, prefix: str) -> str:
 
 def month_day(text: str, words: dict) -> str:
     month, day = (int(part) for part in text.split("-"))
-    return words["date"].format(d=day, m=words["months"][month - 1])
+    pattern = words.get("date_first", words["date"]) if day == 1 else words["date"]
+    return pattern.format(d=day, m=words["months"][month - 1])
 
 
 def seasons(worlds: list, code: str, words: dict, prefix: str) -> str:

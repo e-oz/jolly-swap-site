@@ -1,0 +1,43 @@
+<p class="lead">Cocokan lebih dari tiga keping meninggalkan keping spesial. Cocokkan atau tukar keping itu untuk mengaktifkannya. Tukar dua keping spesial satu sama lain, dan keduanya bergabung menjadi sesuatu yang lebih besar.</p>
+<section>
+<h2 id="make">Cara membuat setiap keping spesial</h2>
+<table>
+<tr><th>Cocokan</th><th>Keping spesial</th><th>Yang dihapus</th></tr>
+<tr><td>Empat dalam satu baris</td><td>[[piece special-row]] Keping spesial garis</td><td>Seluruh barisnya</td></tr>
+<tr><td>Empat dalam satu kolom</td><td>[[piece special-column]] Keping spesial garis</td><td>Seluruh kolomnya</td></tr>
+<tr><td>Dua garis yang bersilangan, seperti huruf L atau T</td><td>[[piece special-burst]] Peledak</td><td>Area 3 × 3 di sekitarnya</td></tr>
+<tr><td>Kotak berisi empat</td><td>[[piece special-flyer]] Penerbang</td><td>Dirinya dan empat keping di sebelahnya, lalu terbang ke keping lain dan mengenainya</td></tr>
+<tr><td>Lima dalam satu baris atau kolom</td><td>[[piece special-colour]] Keping spesial warna</td><td>Semua keping dari satu jenis</td></tr>
+</table>
+<p>Jika satu cocokan bisa menghasilkan lebih dari satu keping spesial, yang lebih besar menang: lima dalam satu garis mengalahkan garis bersilangan, garis bersilangan mengalahkan empat dalam satu garis, dan garis berisi empat atau lebih mengalahkan kotak.</p>
+<p>Keping spesial muncul di tempat tujuan keping yang kamu pindahkan. Setiap keping spesial tetap termasuk jenis kepingnya: keping spesial garis merah cocok dengan keping merah dan dihitung sebagai keping merah saat terhapus.</p>
+<div class="example">[[board r r r* r / c m s p]]<span class="arrow">→</span>[[board . . R . / c m s p]]<span class="caption">Empat dalam satu baris meninggalkan keping spesial garis yang menghapus barisnya.</span></div>
+<div class="example">[[board s s c / s s m]]<span class="arrow">→</span>[[board F . c / . . m]]<span class="caption">Kotak berisi empat meninggalkan penerbang.</span></div>
+</section>
+<section>
+<h2 id="fire">Mengaktifkan keping spesial</h2>
+<p>Keping spesial aktif saat dicocokkan dengan keping sejenisnya, saat kamu menukarnya dengan keping mana pun di sebelahnya (tanpa perlu cocok), atau saat terkena ledakan keping spesial lain. Satu keping spesial bisa mengaktifkan yang berikutnya, berantai.</p>
+<ul>
+<li><strong>Keping spesial garis</strong> [[piece special-row]] [[piece special-column]]: menghapus seluruh baris atau kolomnya, juga melewati lubang di papan.</li>
+<li><strong>Peledak</strong> [[piece special-burst]]: menghapus area 3 × 3 di sekitarnya.</li>
+<li><strong>Penerbang</strong> [[piece special-flyer]]: menghapus selnya sendiri dan empat sel di sebelahnya, lalu terbang dan mengenai satu sel lagi. Penerbang membidik tempat yang paling membantu: pertama ubin lantai, lalu penghalang yang dibutuhkan target, lalu keping yang dibutuhkan target.</li>
+<li><strong>Keping spesial warna</strong> [[piece special-colour]]: jika ditukar dengan sebuah keping, ia menghapus semua keping yang sejenis dengan keping itu. Jika diaktifkan oleh cocokan atau keping spesial lain, ia menghapus semua keping sejenisnya sendiri.</li>
+</ul>
+<p>Keping spesial baru yang terbentuk selama ledakan tidak terkena ledakan itu. Keping tersebut tetap di papan dan bisa aktif nanti.</p>
+</section>
+<section>
+<h2 id="combos">Kombinasi</h2>
+<p>Tukar dua keping spesial satu sama lain, dan keduanya bergabung. Efeknya berpusat di sel tujuan tukaranmu.</p>
+<table>
+<tr><th>Tukaran</th><th>Efek</th></tr>
+<tr><td>[[piece special-row]] + [[piece special-column]] Dua keping spesial garis</td><td>Satu baris penuh dan satu kolom penuh</td></tr>
+<tr><td>[[piece special-row]] + [[piece special-burst]] Garis + peledak</td><td>Tiga baris penuh dan tiga kolom penuh</td></tr>
+<tr><td>[[piece special-burst]] + [[piece special-burst]] Dua peledak</td><td>Area 5 × 5 di sekitarnya</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-row]] Penerbang + keping spesial garis atau peledak</td><td>Penerbang membawa keping spesial lainnya dan mengaktifkannya di tempat ia mendarat</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-flyer]] Dua penerbang</td><td>Tanda silang di tempat keduanya bertemu, lalu tiga penerbang ke tiga sel berbeda</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-row]] Warna + keping spesial garis atau peledak</td><td>Semua keping yang sejenis dengan keping spesial lainnya berubah menjadi keping spesial itu dan aktif</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-flyer]] Warna + penerbang</td><td>Semua keping yang sejenis dengan penerbang berubah menjadi penerbang; masing-masing mendarat di sel berbeda</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-colour]] Dua keping spesial warna</td><td>Seluruh papan</td></tr>
+</table>
+<p>Keping terkunci dari jenis yang dipilih dibebaskan oleh kombinasi warna, tetapi tidak berubah menjadi keping spesial.</p>
+</section>

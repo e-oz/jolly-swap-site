@@ -1,0 +1,43 @@
+<p class="lead">Gli abbinamenti di più di tre tessere lasciano una tessera speciale. Abbinala o scambiala per attivarla. Scambia due speciali tra loro e si combinano in qualcosa di più potente.</p>
+<section>
+<h2 id="make">Come si crea ogni tessera speciale</h2>
+<table>
+<tr><th>Abbinamento</th><th>Tessera speciale</th><th>Cosa elimina</th></tr>
+<tr><td>Quattro in riga</td><td>[[piece special-row]] Speciale a linea</td><td>Tutta la sua riga</td></tr>
+<tr><td>Quattro in colonna</td><td>[[piece special-column]] Speciale a linea</td><td>Tutta la sua colonna</td></tr>
+<tr><td>Due linee che si incrociano, a L o a T</td><td>[[piece special-burst]] Bomba</td><td>L’area 3 × 3 intorno a sé</td></tr>
+<tr><td>Un quadrato di quattro</td><td>[[piece special-flyer]] Aliante</td><td>Sé stesso e le quattro tessere vicine, poi vola su un’altra tessera e la colpisce</td></tr>
+<tr><td>Cinque in riga o in colonna</td><td>[[piece special-colour]] Speciale a colore</td><td>Tutte le tessere di un tipo</td></tr>
+</table>
+<p>Quando un abbinamento potrebbe creare più di una speciale, vince la più potente: cinque in linea battono due linee incrociate, due linee incrociate battono quattro in linea, e qualsiasi linea di quattro o più batte un quadrato.</p>
+<p>La speciale compare dove hai spostato la tessera. Ogni speciale resta del suo tipo di tessera: una speciale a linea rossa si abbina con le tessere rosse e, quando viene eliminata, conta come una tessera rossa.</p>
+<div class="example">[[board r r r* r / c m s p]]<span class="arrow">→</span>[[board . . R . / c m s p]]<span class="caption">Quattro in riga lasciano una speciale a linea che elimina la sua riga.</span></div>
+<div class="example">[[board s s c / s s m]]<span class="arrow">→</span>[[board F . c / . . m]]<span class="caption">Un quadrato di quattro lascia un aliante.</span></div>
+</section>
+<section>
+<h2 id="fire">Attivare una tessera speciale</h2>
+<p>Una speciale si attiva quando viene abbinata con tessere del suo tipo, quando la scambi con una vicina qualsiasi (senza bisogno di abbinamento) o quando la raggiunge l’esplosione di un’altra speciale. Una speciale può attivarne un’altra, a catena.</p>
+<ul>
+<li><strong>Speciale a linea</strong> [[piece special-row]] [[piece special-column]]: elimina tutta la sua riga o colonna, anche oltre i buchi del tabellone.</li>
+<li><strong>Bomba</strong> [[piece special-burst]]: elimina l’area 3 × 3 intorno a sé.</li>
+<li><strong>Aliante</strong> [[piece special-flyer]]: elimina la sua casella e le quattro caselle vicine, poi vola via e colpisce un’altra casella. Mira dove serve di più: prima le piastrelle, poi gli ostacoli richiesti, poi le tessere richieste.</li>
+<li><strong>Speciale a colore</strong> [[piece special-colour]]: scambiata con una tessera, elimina tutte le tessere del tipo di quella tessera. Attivata da un abbinamento o da un’altra speciale, elimina tutte le tessere del proprio tipo.</li>
+</ul>
+<p>Le nuove speciali create durante un’esplosione non vengono colpite da essa. Restano sul tabellone e possono attivarsi più tardi.</p>
+</section>
+<section>
+<h2 id="combos">Le combinazioni</h2>
+<p>Scambia due tessere speciali tra loro e si combinano. L’effetto parte dalla casella in cui hai spostato la tessera.</p>
+<table>
+<tr><th>Scambio</th><th>Effetto</th></tr>
+<tr><td>[[piece special-row]] + [[piece special-column]] Due speciali a linea</td><td>Una riga intera e una colonna intera</td></tr>
+<tr><td>[[piece special-row]] + [[piece special-burst]] Linea + bomba</td><td>Tre righe intere e tre colonne intere</td></tr>
+<tr><td>[[piece special-burst]] + [[piece special-burst]] Due bombe</td><td>L’area 5 × 5 intorno</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-row]] Aliante + speciale a linea o bomba</td><td>L’aliante porta con sé l’altra speciale e la attiva dove atterra</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-flyer]] Due alianti</td><td>Una croce dove si incontrano, poi tre alianti verso tre caselle diverse</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-row]] Colore + speciale a linea o bomba</td><td>Tutte le tessere del tipo dell’altra speciale diventano quella speciale e si attivano</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-flyer]] Colore + aliante</td><td>Tutte le tessere del tipo dell’aliante diventano alianti; ognuno atterra su una casella diversa</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-colour]] Due speciali a colore</td><td>Tutto il tabellone</td></tr>
+</table>
+<p>Una combinazione con la speciale a colore libera le tessere chiuse nei lucchetti del tipo scelto, ma non le trasforma in speciali.</p>
+</section>

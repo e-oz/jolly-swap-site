@@ -1,0 +1,34 @@
+<p class="lead">Os tabuleiros têm muitas formas. Alguns têm ladrilhos para eliminar debaixo das peças, e outros têm obstáculos pelo caminho.</p>
+<section>
+<h2 id="shapes">Formas do tabuleiro e buracos</h2>
+<p>Um tabuleiro pode ter buracos: espaços onde não pode estar nenhuma peça. São eles que dão forma a cada tabuleiro. Uma combinação não passa por cima de um buraco, e as peças não caem através dele: por baixo de um buraco, as peças novas entram pela aresta inferior do buraco.</p>
+<div class="example">[[board r m # c s / o p c m r / # s o p #]]<span class="caption">Um tabuleiro com buracos nas margens.</span></div>
+<p>Os especiais de linha continuam a limpar a linha ou a coluna inteira, passando por qualquer buraco.</p>
+</section>
+<section>
+<h2 id="floor">Ladrilhos</h2>
+<div class="row">[[tile floor | Ladrilho]]</div>
+<p>Alguns níveis têm ladrilhos debaixo das peças. As metas mostram então quantos faltam, e o nível só fica ganho quando todos forem eliminados.</p>
+<p>Um ladrilho desaparece quando a peça que está em cima dele é eliminada: por uma combinação, uma peça especial, uma cascata ou um reforço. Também desaparece quando se cria uma peça especial em cima dele e quando um obstáculo por cima dele se parte. Um ladrilho debaixo de um obstáculo está protegido até o obstáculo desaparecer.</p>
+<div class="example">[[board _c _c* _c* _c* / _r m s o]]<span class="caption">Combinar as três peças elimina os três ladrilhos debaixo delas.</span></div>
+<p>Os voadores apontam primeiro aos ladrilhos, o que dá muito jeito nestes níveis.</p>
+</section>
+<section>
+<h2 id="blockers">Obstáculos</h2>
+<p>Os obstáculos ocupam uma casa do tabuleiro. Não podem ser trocados, e as peças de cima não passam por eles ao cair. Quando as metas pedem obstáculos, têm de desaparecer todos.</p>
+<p>Um obstáculo leva no máximo um golpe por vaga de eliminação, por muitas combinações ou explosões que o atinjam ao mesmo tempo.</p>
+<h3 id="crate">Caixa</h3>
+<div class="row">[[tile blocker-crate | Caixa]]</div>
+<p>Faz uma combinação ao lado dela ou atinge-a com uma peça especial ou com o Martelo. Um golpe parte-a.</p>
+<h3 id="layers">Obstáculo em camadas</h3>
+<div class="row">[[tile blocker-wafer-3 | Três camadas]][[tile blocker-wafer-2 | Duas]][[tile blocker-wafer-1 | Uma]]</div>
+<p>Tem até três camadas. Cada combinação ao lado dele, ou cada golpe de uma peça especial ou do Martelo, tira-lhe uma camada. Desaparece quando a última camada se parte.</p>
+<h3 id="lock">Cadeado</h3>
+<div class="row">[[tile blocker-lock | Cadeado]]</div>
+<p>Prende uma peça lá dentro. A peça presa não pode ser trocada e não cai, mas continua a combinar com peças do seu tipo. Combina-a, ou atinge-a com uma peça especial ou com o Martelo, para abrir o cadeado. A peça libertada fica no tabuleiro; abrir um cadeado não conta como recolhê-la.</p>
+<h3 id="big">Obstáculo grande</h3>
+<div class="row">[[tile blocker-big-1 | Obstáculo grande]][[tile blocker-big-2 | Gasto]][[tile blocker-big-3 | Quase a desaparecer]]</div>
+<p>Ocupa quatro casas, dois por dois, e mostra um número: os golpes que ainda faltam. Cada combinação ao lado de qualquer uma das suas casas, e cada golpe de uma peça especial ou do Martelo, desconta um, no máximo uma vez por vaga. Quando chega a zero, as quatro casas ficam livres. Os níveis com um obstáculo grande pedem-te que o elimines.</p>
+<div class="example">[[board r m c s / o G g p / s g g m / c r o s]]<span class="caption">Um obstáculo grande no meio do tabuleiro.</span></div>
+<p>Cada mundo desenha os seus obstáculos ao seu estilo: Doces tem caixas de guloseimas e uma pilha de marshmallows, e os outros mundos têm os seus. Funcionam da mesma forma em todos.</p>
+</section>

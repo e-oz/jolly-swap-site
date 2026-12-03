@@ -1,0 +1,34 @@
+<p class="lead">I tabelloni hanno tante forme. Alcuni hanno piastrelle da eliminare sotto le tessere, altri hanno ostacoli che sbarrano la strada.</p>
+<section>
+<h2 id="shapes">Forme del tabellone e buchi</h2>
+<p>Un tabellone può avere dei buchi: spazi dove non può stare nessuna tessera. Sono loro a dare la forma a ogni tabellone. Un abbinamento non può superare un buco e le tessere non ci cadono attraverso: sotto un buco, le nuove tessere arrivano dal bordo inferiore del buco.</p>
+<div class="example">[[board r m # c s / o p c m r / # s o p #]]<span class="caption">Un tabellone con buchi sui bordi.</span></div>
+<p>Le speciali a linea eliminano comunque tutta la riga o colonna, oltre qualsiasi buco.</p>
+</section>
+<section>
+<h2 id="floor">Le piastrelle</h2>
+<div class="row">[[tile floor | Piastrella]]</div>
+<p>Alcuni livelli mettono delle piastrelle sotto le tessere. Gli obiettivi mostrano allora quante ne restano, e il livello è vinto solo quando sono state eliminate tutte.</p>
+<p>Una piastrella si elimina quando viene eliminata la tessera che ci sta sopra: con un abbinamento, una speciale, una cascata o un potenziamento. Si elimina anche quando ci si crea sopra una tessera speciale e quando si rompe un ostacolo che ci sta sopra. Una piastrella sotto un ostacolo è al sicuro finché l’ostacolo resta.</p>
+<div class="example">[[board _c _c* _c* _c* / _r m s o]]<span class="caption">Abbinare le tre tessere elimina le tre piastrelle sotto di loro.</span></div>
+<p>Gli alianti mirano prima alle piastrelle, e per questo sono utilissimi in questi livelli.</p>
+</section>
+<section>
+<h2 id="blockers">Gli ostacoli</h2>
+<p>Gli ostacoli occupano una casella del tabellone. Non si possono scambiare e le tessere sopra di loro non scendono oltre. Quando gli obiettivi elencano degli ostacoli, vanno eliminati tutti.</p>
+<p>Un ostacolo subisce al massimo un colpo per ogni ondata di eliminazioni, per quanti abbinamenti o esplosioni lo raggiungano insieme.</p>
+<h3 id="crate">La cassa</h3>
+<div class="row">[[tile blocker-crate | Cassa]]</div>
+<p>Fai un abbinamento lì accanto, oppure colpiscila con una speciale o con il Martello. Basta un colpo per romperla.</p>
+<h3 id="layers">L’ostacolo a strati</h3>
+<div class="row">[[tile blocker-wafer-3 | Tre strati]][[tile blocker-wafer-2 | Due]][[tile blocker-wafer-1 | Uno]]</div>
+<p>Ha fino a tre strati. Ogni abbinamento lì accanto, o ogni colpo di una speciale o del Martello, toglie uno strato. Sparisce quando si rompe l’ultimo strato.</p>
+<h3 id="lock">Il lucchetto</h3>
+<div class="row">[[tile blocker-lock | Lucchetto]]</div>
+<p>Tiene chiusa una tessera. La tessera nel lucchetto non si può scambiare e non cade, ma si abbina comunque con le tessere del suo tipo. Abbinala, oppure colpiscila con una speciale o con il Martello, per aprire il lucchetto. La tessera liberata resta sul tabellone; aprire un lucchetto non conta come raccoglierla.</p>
+<h3 id="big">Il grande ostacolo</h3>
+<div class="row">[[tile blocker-big-1 | Grande ostacolo]][[tile blocker-big-2 | Rovinato]][[tile blocker-big-3 | Quasi distrutto]]</div>
+<p>Copre quattro caselle, due per due, e mostra un numero: i colpi che gli servono ancora. Ogni abbinamento accanto a una delle sue caselle, e ogni colpo di una speciale o del Martello su di lui, abbassa il numero di uno, al massimo una volta per ondata. Quando arriva a zero, si liberano tutte e quattro le caselle. I livelli con un grande ostacolo ti chiedono di eliminarlo.</p>
+<div class="example">[[board r m c s / o G g p / s g g m / c r o s]]<span class="caption">Un grande ostacolo al centro del tabellone.</span></div>
+<p>Ogni mondo disegna i suoi ostacoli nel proprio stile: Dolcetti ha casse di caramelle e una pila di marshmallow, gli altri mondi hanno i loro. Funzionano allo stesso modo ovunque.</p>
+</section>

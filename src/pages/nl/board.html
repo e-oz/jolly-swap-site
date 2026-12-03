@@ -1,0 +1,34 @@
+<p class="lead">Borden zijn er in allerlei vormen. Sommige hebben vloertegels onder de steentjes die je moet opruimen, en sommige hebben blokkades die in de weg staan.</p>
+<section>
+<h2 id="shapes">Vormen van het bord en gaten</h2>
+<p>Een bord kan gaten hebben: plekken waar geen steentje kan liggen. Ze geven elk bord zijn vorm. Een match reikt niet over een gat, en steentjes vallen er niet doorheen: onder een gat vallen nieuwe steentjes in vanaf de onderrand van het gat.</p>
+<div class="example">[[board r m # c s / o p c m r / # s o p #]]<span class="caption">Een bord met gaten aan de randen.</span></div>
+<p>Lijnsteentjes ruimen toch hun hele rij of kolom op, over elk gat heen.</p>
+</section>
+<section>
+<h2 id="floor">Vloertegels</h2>
+<div class="row">[[tile floor | Vloertegel]]</div>
+<p>In sommige levels liggen vloertegels onder de steentjes. De opdracht toont dan hoeveel er nog over zijn, en je wint het level pas als elke tegel is opgeruimd.</p>
+<p>Een tegel verdwijnt als het steentje erop wordt opgeruimd: door een match, een speciaal steentje, een kettingreactie of een booster. Hij verdwijnt ook als er een speciaal steentje op ontstaat en als een blokkade erop breekt. Een tegel onder een blokkade is veilig tot de blokkade weg is.</p>
+<div class="example">[[board _c _c* _c* _c* / _r m s o]]<span class="caption">De match van drie steentjes ruimt de drie vloertegels eronder op.</span></div>
+<p>Vliegers mikken eerst op vloertegels en zijn in deze levels dus extra handig.</p>
+</section>
+<section>
+<h2 id="blockers">Blokkades</h2>
+<p>Blokkades vullen een vakje van het bord. Je kunt ze niet wisselen, en de steentjes erboven vallen er niet langs. Vraagt de opdracht om blokkades, dan moeten ze allemaal weg.</p>
+<p>Een blokkade krijgt hooguit één klap per opruimgolf, hoeveel matches of knallen haar ook tegelijk raken.</p>
+<h3 id="crate">Kist</h3>
+<div class="row">[[tile blocker-crate | Kist]]</div>
+<p>Maak er een match naast, of raak hem met een speciaal steentje of de Hamer. Eén klap breekt hem.</p>
+<h3 id="layers">Gelaagde blokkade</h3>
+<div class="row">[[tile blocker-wafer-3 | Drie lagen]][[tile blocker-wafer-2 | Twee]][[tile blocker-wafer-1 | Eén]]</div>
+<p>Heeft tot drie lagen. Elke match ernaast, en elke klap van een speciaal steentje of de Hamer, haalt er één laag af. Ze is weg als haar laatste laag breekt.</p>
+<h3 id="lock">Slot</h3>
+<div class="row">[[tile blocker-lock | Slot]]</div>
+<p>Houdt een steentje vast. Het opgesloten steentje kun je niet wisselen en het valt niet, maar het matcht nog wel met steentjes van zijn soort. Match het, of raak het met een speciaal steentje of de Hamer, om het slot te openen. Het bevrijde steentje blijft op het bord; een slot openen telt niet als het steentje verzamelen.</p>
+<h3 id="big">Grote blokkade</h3>
+<div class="row">[[tile blocker-big-1 | Grote blokkade]][[tile blocker-big-2 | Beschadigd]][[tile blocker-big-3 | Bijna weg]]</div>
+<p>Bedekt vier vakjes, twee bij twee, en toont een getal: de klappen die ze nog nodig heeft. Elke match naast een van haar vakjes, en elke klap van een speciaal steentje of de Hamer, telt haar één af, hooguit één keer per golf. Bij nul komen alle vier de vakjes vrij. Levels met een grote blokkade vragen je haar op te ruimen.</p>
+<div class="example">[[board r m c s / o G g p / s g g m / c r o s]]<span class="caption">Een grote blokkade midden op het bord.</span></div>
+<p>Elke wereld tekent zijn blokkades in een eigen stijl: Zoetigheden heeft snoepkisten en een stapel marshmallows, andere werelden hebben hun eigen. Ze werken overal hetzelfde.</p>
+</section>

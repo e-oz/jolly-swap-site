@@ -1,0 +1,44 @@
+<p class="lead">Tukar dua keping bersebelahan untuk membuat cocokan. Setiap level memberimu target yang harus diselesaikan dan sejumlah langkah untuk menyelesaikannya.</p>
+<section>
+<h2 id="swap">Menukar</h2>
+<p>Geser keping ke arah keping di sebelahnya, atau ketuk dua keping bersebelahan satu per satu. Keping hanya bisa ditukar dengan keping tepat di atas, bawah, kiri, atau kanannya, tidak pernah secara diagonal.</p>
+<p>Tukaran hanya dihitung jika menghasilkan cocokan atau menggerakkan keping spesial. Tukaran lain akan kembali ke tempatnya, tidak memakai langkah, dan game mengingatkanmu untuk mencoba tukaran yang menghasilkan cocokan.</p>
+<p>Papan punya 7 kolom dan 8 baris, dikurangi lubang yang ada. Ketuk penghalang untuk membaca cara menghancurkannya.</p>
+<div class="example">[[board r p r r / m c o s]]<span class="arrow">→</span>[[board p r* r* r* / m c o s]]<span class="caption">Menukar keping oranye dengan keping merah di sebelahnya menjajarkan tiga keping merah.</span></div>
+</section>
+<section>
+<h2 id="match">Cocokan</h2>
+<p>Tiga keping yang sama atau lebih dalam satu baris atau kolom akan cocok dan hilang. Begitu juga kotak berisi empat keping. Keping di atasnya jatuh mengisi celah, dan keping baru turun dari atas.</p>
+<div class="example">[[board m* m* m* / c o s]] [[board p* c / p* c / p* s]] [[board s* s* r / s* s* c]]<span class="caption">Baris berisi tiga, kolom berisi tiga, dan kotak berisi empat.</span></div>
+<p>Cocokan yang lebih besar meninggalkan keping spesial: garis berisi empat, garis yang bersilangan, kotak berisi empat, dan garis berisi lima masing-masing menghasilkan keping yang berbeda. Lihat <a href="specials.html">Keping spesial</a>.</p>
+</section>
+<section>
+<h2 id="cascades">Kaskade</h2>
+<p>Saat keping yang jatuh membentuk cocokan baru, cocokan itu hilang dengan sendirinya, gelombang demi gelombang, sampai papan tenang. Kaskade itu gratis: seluruh rantainya dihitung satu langkah, dan semua yang dihapusnya dihitung untuk targetmu.</p>
+</section>
+<section>
+<h2 id="order">Target dan langkah</h2>
+<p>Panel di atas papan menunjukkan target level dan sisa langkah. Target bisa memintamu untuk:</p>
+<ul>
+<li><strong>mengumpulkan keping</strong>: sejumlah keping dari satu atau dua jenis, ditampilkan dengan gambarnya;</li>
+<li><strong>menghapus ubin lantai</strong>: ubin di bawah keping (lihat <a href="board.html#floor">Ubin lantai</a>);</li>
+<li><strong>menghancurkan penghalang</strong>: peti, gembok, penghalang berlapis, atau penghalang besar (lihat <a href="board.html#blockers">Penghalang</a>).</li>
+</ul>
+<p>Setiap keping yang terhapus dihitung, entah dihapus oleh cocokan, keping spesial, kaskade, atau booster. Keping spesial dihitung sebagai jenis kepingnya sendiri saat terhapus.</p>
+<p>Setiap tukaran yang dihitung memakai satu langkah. Booster tidak memakai langkah. Penghitungnya hanya berkurang: begitu sebuah target mencapai nol, target itu selesai.</p>
+<p>Layar game juga menunjukkan nomor level, serta tombol Beranda, Mulai ulang, dan tombol untuk menyalakan atau mematikan suara. Di bawah papan, ada baris yang mengingatkan cara membuat keping spesial.</p>
+</section>
+<section>
+<h2 id="end">Menang dan kalah</h2>
+<p>Kamu menang begitu seluruh target selesai, bahkan di langkah terakhir. Sisa langkahmu lalu melesat ke seluruh papan sebagai berkas cahaya. Tidak ada skor dan tidak ada bintang: level cukup dimenangkan. Kartu berikutnya bertuliskan “Level selesai!” dengan sorakan khas dunianya, dan menawarkan Level berikutnya, Main lagi, dan Beranda. Level berikutnya disiapkan selagi kamu melihat.</p>
+<p>Kamu kalah jika langkah habis sebelum target selesai. Kartunya menawarkan lima langkah tambahan dengan koin agar kamu bisa menyelesaikannya (lihat <a href="boosters.html#moves">Langkah tambahan</a>), Coba lagi, dan Beranda. Mencoba lagi memakai satu nyawa (lihat <a href="levels.html#lives">Nyawa</a>).</p>
+<p>Sangat jarang papan berakhir dengan cara lain: saat pengacakan tidak menemukan susunan yang bisa dimainkan, atau saat satu langkah memicu rantai tanpa akhir. Game lalu memintamu memulai dari awal.</p>
+</section>
+<section>
+<h2 id="shuffle">Tidak ada langkah di papan</h2>
+<p>Jika tidak ada tukaran yang bisa menghasilkan cocokan, papan menampilkan “Tidak ada pasangan yang bisa dibuat” dan mengacak kepingnya menjadi susunan yang bisa dimainkan. Pengacakan tidak memakai langkah dan tidak mengumpulkan apa pun.</p>
+</section>
+<section>
+<h2 id="hints">Petunjuk</h2>
+<p>Jika kamu menunggu beberapa detik tanpa bergerak, game menyorot cocokan yang bisa kamu buat. Petunjuk ini gratis dan tak terbatas. Yang ditunjukkan adalah cocokan yang mungkin, belum tentu yang terbaik. Untuk langkah yang membawa ke kemenangan, pakai <a href="boosters.html#smart-hint">Petunjuk Pintar</a>.</p>
+</section>

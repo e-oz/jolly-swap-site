@@ -1,0 +1,48 @@
+<p class="lead">Jolly Swap es un único recorrido de niveles numerados, igual para todos. Juegas con vidas, que se recargan con el tiempo.</p>
+<section>
+<h2 id="journey">El recorrido</h2>
+<p>La pantalla de Inicio muestra el número de tu siguiente nivel en el botón Jugar. Supéralo y aparece el número siguiente. Cada nivel cuenta una sola vez: volver a jugar un nivel ya superado no te hace avanzar.</p>
+<p>Cada nivel es nuevo: su tablero, su forma y sus metas se crean para ese número de nivel, y todos los jugadores reciben el mismo. El mundo en el que juegas solo cambia el aspecto, nunca el nivel.</p>
+<p>Los niveles 1 a 5 solo piden piezas. Las baldosas aparecen a partir del nivel 6 y los obstáculos grandes, a partir del 15. Los voladores y las formas del tablero están desde el principio.</p>
+<p>El botón Jugar dice “Nivel 7”, o “Continuar nivel 7” si ese nivel está a medias. Mientras se crea un tablero nuevo, Jugar muestra “Preparando” con un botón Cancelar.</p>
+</section>
+<section>
+<h2 id="kinds">Niveles normales, difíciles y muy difíciles</h2>
+<p>Los niveles 1 a 10 son normales. A partir de ahí, cada nivel cuyo número acaba en 5 es difícil y cada nivel cuyo número acaba en 0 es muy difícil. Las llamas del botón Jugar te avisan de lo que viene:</p>
+<ul>
+<li>[[flame]] una llama: un nivel difícil;</li>
+<li>[[flames2]] dos llamas: un nivel muy difícil.</li>
+</ul>
+<p>Los niveles más difíciles piden más y traen más obstáculos. Desde el nivel 100 cada nivel tiene un movimiento menos, desde el 200 dos menos y desde el 300 tres menos.</p>
+</section>
+<section>
+<h2 id="orders">Qué pide un nivel</h2>
+<p>Las metas de cada nivel son de uno de estos tres tipos: recoger piezas, quitar las baldosas o romper un obstáculo grande. Los tipos se turnan con un ritmo fijo, así que el mismo tipo nunca sale tres veces seguidas. Los obstáculos grandes solo aparecen en niveles difíciles y muy difíciles, y estos niveles suelen agregar cajas, candados u obstáculos de capas que hay que quitar todos. Consulta <a href="play.html#order">Las metas y los movimientos</a> y <a href="board.html">El tablero</a>.</p>
+<table>
+<tr><th>Metas</th><th>Normal</th><th>[[flame]] Difícil</th><th>[[flames2]] Muy difícil</th></tr>
+<tr><td>Recoger piezas</td><td>Dos tipos, 10–14 de cada uno, 17–19 movimientos</td><td>Dos tipos, 16–20 de cada uno, dos obstáculos, 22–24 movimientos</td><td>Dos tipos, 22–26 de cada uno, una caja, un candado y dos obstáculos de capas, 26–28 movimientos</td></tr>
+<tr><td>Quitar las baldosas</td><td>10–14 baldosas, 26–28 movimientos</td><td>14–18 baldosas y un tipo de pieza, 24–26 movimientos</td><td>16–20 baldosas, un tipo de pieza, una caja y un obstáculo de capas, 25–27 movimientos</td></tr>
+<tr><td>Obstáculo grande</td><td>–</td><td>6–8 golpes y un tipo de pieza, 19–21 movimientos</td><td>8–10 golpes, un tipo de pieza y dos cajas, 22–24 movimientos</td></tr>
+</table>
+<p>Las baldosas siempre se colocan igual en la mitad izquierda y en la derecha del tablero. Una pieza encerrada nunca es de las que piden las metas.</p>
+<p>Todos los niveles se pueden ganar desde el principio: el juego verifica que cada tablero tenga un camino a la victoria antes de que lo veas. Aun así, tus movimientos pueden dejar un tablero sin solución.</p>
+</section>
+<section>
+<h2 id="lives">Vidas</h2>
+<p>[[heart]] Tienes hasta cinco vidas, que se ven arriba en la pantalla de Inicio y en la de juego.</p>
+<ul>
+<li>Se gasta una vida al reintentar un nivel perdido o al reiniciar un nivel después de haber hecho algún movimiento (un intercambio, un potenciador o movimientos extra).</li>
+<li>Ganar no gasta vidas, ni tampoco volver a jugar un nivel superado o reiniciar un tablero que no has tocado.</li>
+<li>Salir de un nivel a Inicio, o cerrar el juego, no gasta vidas: el nivel te espera.</li>
+<li>Recuperas una vida cada 30 minutos, también con el juego cerrado, hasta volver a tener cinco. El contador indica cuándo llega la siguiente.</li>
+<li>Sin vidas no puedes empezar un intento nuevo, pero sí terminar uno ya empezado. El juego te dice cuánto falta para la siguiente vida y te ofrece recargar las cinco con monedas o ir a la tienda.</li>
+<li>El Paquete de inicio y el Paquete de potenciadores dan vidas ilimitadas durante una o dos horas; estos periodos se suman. Mientras duran, el contador muestra ∞ con el tiempo que queda, y un intento empezado en ese tiempo no gasta vida.</li>
+</ul>
+<p>Las vidas se guardan en cada dispositivo. Un dispositivo nuevo empieza con cinco. Si atrasas el reloj del dispositivo, la cuenta atrás para la siguiente vida vuelve a empezar.</p>
+</section>
+<section>
+<h2 id="retry">Reintentar y salir de un nivel</h2>
+<p>Tras perder, Reintentar empieza el mismo nivel desde su primer tablero, con las mismas piezas cayendo en el mismo orden. Reiniciar hace lo mismo a mitad de un nivel. Los dos gastan una vida si ya habías hecho algún movimiento.</p>
+<p>Puedes salir de un nivel a Inicio cuando quieras. El juego lo guarda tras cada movimiento, tal cual estaba, con sus movimientos, metas, potenciadores usados y pistas, y Jugar lo continúa la próxima vez, incluso después de cerrar la app. En otro dispositivo ese nivel empieza de cero; si otro de tus dispositivos ya lo superó, Jugar pasa al siguiente.</p>
+<p>Tu número de nivel te sigue a través de iCloud, así que es el mismo en todos tus dispositivos. Quien superó niveles antes de que empezara el recorrido numerado (antes de la versión 1.3) empieza un nivel por delante de las victorias de ese dispositivo.</p>
+</section>
