@@ -1,0 +1,43 @@
+<p class="lead">Matches of more than three leave a special piece behind. Match it or swap it to set it off. Swap two specials together and they combine into something bigger.</p>
+<section>
+<h2 id="make">How to make each special</h2>
+<table>
+<tr><th>Match</th><th>Special piece</th><th>What it clears</th></tr>
+<tr><td>Four in a row</td><td>[[piece special-row]] Line special</td><td>Its whole row</td></tr>
+<tr><td>Four in a column</td><td>[[piece special-column]] Line special</td><td>Its whole column</td></tr>
+<tr><td>Two lines that cross, like an L or a T</td><td>[[piece special-burst]] Burst</td><td>The 3 × 3 area around it</td></tr>
+<tr><td>A square of four</td><td>[[piece special-flyer]] Flyer</td><td>Itself and its four neighbours, then flies to another piece and hits it</td></tr>
+<tr><td>Five in a row or column</td><td>[[piece special-colour]] Colour special</td><td>Every piece of one kind</td></tr>
+</table>
+<p>When a match could make more than one special, the bigger one wins: five in a line beats crossing lines, crossing lines beat four in a line, and any line of four or more beats a square.</p>
+<p>The special appears where you moved the piece to. Each special still belongs to its kind of piece: a red line special matches with red pieces and counts as a red piece when it is cleared.</p>
+<div class="example">[[board r r r* r / c m s p]]<span class="arrow">→</span>[[board . . R . / c m s p]]<span class="caption">Four in a row leave a line special that clears its row.</span></div>
+<div class="example">[[board s s c / s s m]]<span class="arrow">→</span>[[board F . c / . . m]]<span class="caption">A square of four leaves a flyer.</span></div>
+</section>
+<section>
+<h2 id="fire">Setting a special off</h2>
+<p>A special goes off when it is matched with pieces of its kind, when you swap it with any neighbour (no match needed), or when another special's blast reaches it. One special can set off the next, in a chain.</p>
+<ul>
+<li><strong>Line special</strong> [[piece special-row]] [[piece special-column]]: clears its whole row or column, also past holes in the board.</li>
+<li><strong>Burst</strong> [[piece special-burst]]: clears the 3 × 3 area around it.</li>
+<li><strong>Flyer</strong> [[piece special-flyer]]: clears its own cell and the four cells next to it, then flies off and hits one more cell. It aims where it helps most: first floor tiles, then blockers the order needs, then pieces the order needs.</li>
+<li><strong>Colour special</strong> [[piece special-colour]]: swapped with a piece, it clears every piece of that piece's kind. Set off by a match or another special, it clears every piece of its own kind.</li>
+</ul>
+<p>New specials made during a blast are not hit by it. They stay on the board and can go off later.</p>
+</section>
+<section>
+<h2 id="combos">Combinations</h2>
+<p>Swap two special pieces with each other and they combine. The effect centres on the cell you moved to.</p>
+<table>
+<tr><th>Swap</th><th>Effect</th></tr>
+<tr><td>[[piece special-row]] + [[piece special-column]] Two line specials</td><td>One full row and one full column</td></tr>
+<tr><td>[[piece special-row]] + [[piece special-burst]] Line + burst</td><td>Three full rows and three full columns</td></tr>
+<tr><td>[[piece special-burst]] + [[piece special-burst]] Two bursts</td><td>The 5 × 5 area around it</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-row]] Flyer + line special or burst</td><td>The flyer takes the other special with it and sets it off where it lands</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-flyer]] Two flyers</td><td>A cross where they meet, then three flyers to three different cells</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-row]] Colour + line special or burst</td><td>Every piece of the other special's kind becomes that special and goes off</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-flyer]] Colour + flyer</td><td>Every piece of the flyer's kind becomes a flyer; each lands on a different cell</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-colour]] Two colour specials</td><td>The whole board</td></tr>
+</table>
+<p>Locked pieces of the chosen kind are freed by a colour combination, but they do not turn into specials.</p>
+</section>

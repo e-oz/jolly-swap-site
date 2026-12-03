@@ -1,0 +1,34 @@
+<p class="lead">Boards come in many shapes. Some have floor tiles to clear under the pieces, and some have blockers that stand in the way.</p>
+<section>
+<h2 id="shapes">Board shapes and holes</h2>
+<p>A board can have holes: gaps where no piece can be. They give each board its shape. A match cannot reach across a hole, and pieces cannot fall through one: below a hole, new pieces drop in from the hole's lower edge.</p>
+<div class="example">[[board r m # c s / o p c m r / # s o p #]]<span class="caption">A board with holes on its edges.</span></div>
+<p>Line specials still clear their whole row or column, past any hole.</p>
+</section>
+<section>
+<h2 id="floor">Floor tiles</h2>
+<div class="row">[[tile floor | Floor tile]]</div>
+<p>Some levels lay floor tiles under the pieces. The order then shows how many are left, and the level is won only when every tile is cleared.</p>
+<p>A tile clears when the piece standing on it is cleared: by a match, a special, a cascade or a booster. It also clears when a special piece is made on it, and when a blocker on it breaks. A tile under a blocker is safe until the blocker goes.</p>
+<div class="example">[[board _c _c* _c* _c* / _r m s o]]<span class="caption">Matching the three pieces clears the three floor tiles under them.</span></div>
+<p>Flyers aim for floor tiles first, which makes them handy on these levels.</p>
+</section>
+<section>
+<h2 id="blockers">Blockers</h2>
+<p>Blockers fill a cell of the board. They cannot be swapped, and the pieces above them do not fall past them. When the order lists blockers, every one must go.</p>
+<p>A blocker takes at most one hit per wave of clearing, however many matches or blasts reach it at once.</p>
+<h3 id="crate">Crate</h3>
+<div class="row">[[tile blocker-crate | Crate]]</div>
+<p>Make a match next to it, or hit it with a special or the Hammer. One hit breaks it.</p>
+<h3 id="layers">Layered blocker</h3>
+<div class="row">[[tile blocker-wafer-3 | Three layers]][[tile blocker-wafer-2 | Two]][[tile blocker-wafer-1 | One]]</div>
+<p>Has up to three layers. Each match next to it, or each hit from a special or the Hammer, removes one layer. It is gone when its last layer breaks.</p>
+<h3 id="lock">Lock</h3>
+<div class="row">[[tile blocker-lock | Lock]]</div>
+<p>Holds a piece inside. The locked piece cannot be swapped and does not fall, but it still matches with pieces of its kind. Match it, or hit it with a special or the Hammer, to open the lock. The freed piece stays on the board; opening a lock does not count as collecting it.</p>
+<h3 id="big">Big blocker</h3>
+<div class="row">[[tile blocker-big-1 | Big blocker]][[tile blocker-big-2 | Worn]][[tile blocker-big-3 | Nearly gone]]</div>
+<p>Covers four cells, two by two, and shows a number: the hits it still needs. Every match next to any of its cells, and every special or Hammer hit on it, counts it down by one, at most once per wave. When it reaches zero, all four cells open up. Levels with a big blocker ask you to clear it.</p>
+<div class="example">[[board r m c s / o G g p / s g g m / c r o s]]<span class="caption">A big blocker in the middle of the board.</span></div>
+<p>Every world draws its blockers in its own style: Sweets has candy crates and a marshmallow stack, other worlds have their own. They work the same everywhere.</p>
+</section>

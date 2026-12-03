@@ -1,0 +1,32 @@
+{
+ "name": "English",
+ "html_lang": "en",
+ "folder": "",
+ "read_here": "Read this guide in English",
+ "site_name": "Jolly Swap guide",
+ "skip": "Skip to content",
+ "language": "Language",
+ "menu": "Guide pages",
+ "on_this_page": "On this page",
+ "previous": "Previous",
+ "next": "Next",
+ "download": "Get Jolly Swap on the App Store",
+ "footer": "Jolly Swap is free to download, with optional in-app purchases. No ads, no tracking, no data collected.",
+ "contact": "Contact",
+ "seasonal": "Seasonal",
+ "season_range": "{start} – {end}",
+ "date": "{m} {d}",
+ "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+ "pages": {
+  "index": {"nav": "Home", "title": "Jolly Swap guide", "description": "How Jolly Swap works: matching, special pieces, boosters, blockers, levels, lives, coins, the shop and all 39 worlds."},
+  "play": {"nav": "How to play", "title": "How to play", "description": "Swap neighbouring pieces, match three or more, finish the level's order before the moves run out."},
+  "specials": {"nav": "Special pieces", "title": "Special pieces", "description": "Line specials, bursts, flyers and colour specials: how to make them, what they clear and how they combine."},
+  "boosters": {"nav": "Boosters & hints", "title": "Boosters and hints", "description": "The Hammer, the Free swap, extra moves, hints, Smart Hint and the Smart Hint pass."},
+  "board": {"nav": "Board & blockers", "title": "The board and its blockers", "description": "Board shapes, holes, floor tiles, crates, locks, layered blockers and big blockers."},
+  "levels": {"nav": "Levels & lives", "title": "Levels and lives", "description": "The numbered journey, hard and super hard levels, move budgets, winning, losing and lives."},
+  "shop": {"nav": "Coins & shop", "title": "Coins, the shop and saving", "description": "Coins, the shop, bundles, the Smart Hint pass, buying, iCloud saving, restoring and friend invites."},
+  "worlds": {"nav": "Worlds", "title": "The 39 worlds", "description": "Every world of Jolly Swap, the seasonal worlds and their dates, and the Winter Lights Challenge."},
+  "help": {"nav": "Settings & help", "title": "Settings and help", "description": "Settings, accessibility, devices, common questions and how to contact us."},
+  "privacy": {"nav": "Privacy", "title": "Privacy Policy", "description": "Jolly Swap collects no personal data: no accounts, ads, analytics or tracking."}
+ }
+}
