@@ -1,0 +1,44 @@
+<p class="lead">Intercanvia dues peces veïnes per fer una combinació. Cada nivell et dona uns objectius per completar i un nombre de moviments per fer-ho.</p>
+<section>
+<h2 id="swap">Intercanviar</h2>
+<p>Llisca una peça cap a una veïna, o toca dues peces veïnes una darrere l'altra. Les peces només s'intercanvien amb la de just a dalt, a baix, a l'esquerra o a la dreta, mai en diagonal.</p>
+<p>Un intercanvi només compta si fa una combinació o mou una peça especial. Qualsevol altre torna enrere, no gasta cap moviment i el joc et recorda que provis un intercanvi que faci combinació.</p>
+<p>El tauler té 7 columnes i 8 files, menys els forats que tingui. Toca un obstacle per llegir què el trenca.</p>
+<div class="example">[[board r p r r / m c o s]]<span class="arrow">→</span>[[board p r* r* r* / m c o s]]<span class="caption">Si intercanvies la peça taronja amb la veïna vermella, s'alineen tres peces vermelles.</span></div>
+</section>
+<section>
+<h2 id="match">Combinacions</h2>
+<p>Tres o més peces iguals en fila o en columna es combinen i desapareixen. Un quadrat de quatre, també. Les peces de dalt cauen als buits i n'entren de noves per dalt.</p>
+<div class="example">[[board m* m* m* / c o s]] [[board p* c / p* c / p* s]] [[board s* s* r / s* s* c]]<span class="caption">Una fila de tres, una columna de tres i un quadrat de quatre.</span></div>
+<p>Les combinacions més grans deixen una peça especial: una línia de quatre, dues línies que es creuen, un quadrat de quatre i una línia de cinc en fan cadascuna una de diferent. Consulta <a href="specials.html">Peces especials</a>.</p>
+</section>
+<section>
+<h2 id="cascades">Cascades</h2>
+<p>Quan les peces que cauen formen noves combinacions, s'eliminen soles, onada rere onada, fins que el tauler s'atura. Les cascades són gratuïtes: tota la cadena és un sol moviment, i tot el que elimina compta per als objectius.</p>
+</section>
+<section>
+<h2 id="order">Els objectius i els moviments</h2>
+<p>El panell de sobre el tauler mostra els objectius del nivell i els moviments que queden. Els objectius et poden demanar:</p>
+<ul>
+<li><strong>recollir peces</strong>: una quantitat d'un o dos tipus de peça, amb els seus dibuixos;</li>
+<li><strong>treure rajoles</strong>: les rajoles que hi ha sota les peces (consulta <a href="board.html#floor">Rajoles</a>);</li>
+<li><strong>eliminar obstacles</strong>: caixes, cadenats, obstacles de capes o un obstacle gran (consulta <a href="board.html#blockers">Obstacles</a>).</li>
+</ul>
+<p>Compta cada peça eliminada, tant si l'ha eliminada una combinació, una peça especial, una cascada com un potenciador. Una peça especial compta com una peça del seu tipus quan s'elimina.</p>
+<p>Cada moviment vàlid gasta un moviment. Els potenciadors no en gasten cap. Els comptadors només baixen: quan un objectiu arriba a zero, està complet.</p>
+<p>A la pantalla de joc també hi ha el número del nivell i els botons d'Inici, Reinicia i so. Sota el tauler, una línia et recorda com es fan les peces especials.</p>
+</section>
+<section>
+<h2 id="end">Guanyar i perdre</h2>
+<p>Guanyes tan bon punt completes tots els objectius, encara que sigui amb l'últim moviment. Els moviments que et sobren surten disparats pel tauler com a raigs de llum. No hi ha puntuació ni estrelles: el nivell, simplement, està superat. La targeta que apareix diu «Nivell superat!» amb la celebració pròpia del món i ofereix Nivell següent, Torna a jugar i Inici. Mentre la mires, es prepara el nivell següent.</p>
+<p>Perds si s'acaben els moviments abans de completar els objectius. La targeta ofereix cinc moviments més a canvi de monedes perquè puguis acabar (consulta <a href="boosters.html#moves">Moviments extra</a>), Torna-ho a provar i Inici. Tornar-ho a provar gasta una vida (consulta <a href="levels.html#lives">Vides</a>).</p>
+<p>Molt de tant en tant un tauler acaba d'una altra manera: quan en barrejar no es troba cap ordre jugable o quan un moviment desferma una cadena sense fi. Llavors el joc et demana començar de nou.</p>
+</section>
+<section>
+<h2 id="shuffle">Sense moviments al tauler</h2>
+<p>Si cap intercanvi no pot fer una combinació, el tauler mostra «Cap combinació possible» i barreja les peces fins a deixar-les en un ordre jugable. Barrejar no gasta cap moviment i no recull res.</p>
+</section>
+<section>
+<h2 id="hints">Pistes</h2>
+<p>Si esperes uns segons sense moure, el joc ressalta una combinació que pots fer. Aquestes pistes són gratuïtes i il·limitades. Mostren una combinació possible, no necessàriament la millor. Per a un moviment que porti a la victòria, fes servir la <a href="boosters.html#smart-hint">Pista Intel·ligent</a>.</p>
+</section>

@@ -1,0 +1,43 @@
+<p class="lead">As combinações de mais de três peças deixam uma peça especial. Combina-a ou troca-a para a ativar. Troca duas peças especiais uma com a outra e juntam-se em algo maior.</p>
+<section>
+<h2 id="make">Como criar cada peça especial</h2>
+<table>
+<tr><th>Combinação</th><th>Peça especial</th><th>O que elimina</th></tr>
+<tr><td>Quatro numa linha</td><td>[[piece special-row]] Especial de linha</td><td>A linha inteira</td></tr>
+<tr><td>Quatro numa coluna</td><td>[[piece special-column]] Especial de linha</td><td>A coluna inteira</td></tr>
+<tr><td>Duas linhas cruzadas, em L ou em T</td><td>[[piece special-burst]] Explosão</td><td>A área de 3 × 3 à sua volta</td></tr>
+<tr><td>Um quadrado de quatro</td><td>[[piece special-flyer]] Voador</td><td>A própria casa e as quatro vizinhas; depois voa até outra peça e atinge-a</td></tr>
+<tr><td>Cinco numa linha ou coluna</td><td>[[piece special-colour]] Especial de cor</td><td>Todas as peças de um tipo</td></tr>
+</table>
+<p>Quando uma combinação pode criar mais de uma peça especial, ganha a maior: cinco em linha vence linhas cruzadas, linhas cruzadas vencem quatro em linha, e qualquer linha de quatro ou mais vence um quadrado.</p>
+<p>A peça especial aparece no sítio para onde moveste a peça. Cada peça especial continua a pertencer ao seu tipo de peça: um especial de linha vermelho combina com peças vermelhas e conta como peça vermelha quando é eliminado.</p>
+<div class="example">[[board r r r* r / c m s p]]<span class="arrow">→</span>[[board . . R . / c m s p]]<span class="caption">Quatro em linha deixam um especial de linha que limpa a sua linha.</span></div>
+<div class="example">[[board s s c / s s m]]<span class="arrow">→</span>[[board F . c / . . m]]<span class="caption">Um quadrado de quatro deixa um voador.</span></div>
+</section>
+<section>
+<h2 id="fire">Ativar uma peça especial</h2>
+<p>Uma peça especial dispara quando é combinada com peças do seu tipo, quando a trocas com qualquer vizinha (não é preciso combinar) ou quando a explosão de outra peça especial a atinge. Uma pode disparar a seguinte, em cadeia.</p>
+<ul>
+<li><strong>Especial de linha</strong> [[piece special-row]] [[piece special-column]]: limpa a linha ou a coluna inteira, passando também pelos buracos do tabuleiro.</li>
+<li><strong>Explosão</strong> [[piece special-burst]]: limpa a área de 3 × 3 à sua volta.</li>
+<li><strong>Voador</strong> [[piece special-flyer]]: limpa a própria casa e as quatro casas ao lado, depois levanta voo e acerta em mais uma casa. Aponta para onde mais ajuda: primeiro os ladrilhos, depois os obstáculos que as metas pedem, depois as peças que as metas pedem.</li>
+<li><strong>Especial de cor</strong> [[piece special-colour]]: trocado com uma peça, elimina todas as peças do tipo dessa peça. Disparado por uma combinação ou por outra peça especial, elimina todas as peças do seu próprio tipo.</li>
+</ul>
+<p>As peças especiais novas criadas durante uma explosão não são atingidas por ela. Ficam no tabuleiro e podem disparar mais tarde.</p>
+</section>
+<section>
+<h2 id="combos">Combinações de especiais</h2>
+<p>Troca duas peças especiais uma com a outra e elas combinam-se. O efeito fica centrado na casa para onde moveste a peça.</p>
+<table>
+<tr><th>Troca</th><th>Efeito</th></tr>
+<tr><td>[[piece special-row]] + [[piece special-column]] Dois especiais de linha</td><td>Uma linha inteira e uma coluna inteira</td></tr>
+<tr><td>[[piece special-row]] + [[piece special-burst]] Linha + explosão</td><td>Três linhas inteiras e três colunas inteiras</td></tr>
+<tr><td>[[piece special-burst]] + [[piece special-burst]] Duas explosões</td><td>A área de 5 × 5 à volta</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-row]] Voador + especial de linha ou explosão</td><td>O voador leva a outra peça especial consigo e dispara-a onde aterrar</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-flyer]] Dois voadores</td><td>Uma cruz onde se encontram, depois três voadores para três casas diferentes</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-row]] Cor + especial de linha ou explosão</td><td>Todas as peças do tipo da outra peça especial passam a ser essa peça especial e disparam</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-flyer]] Cor + voador</td><td>Todas as peças do tipo do voador passam a ser voadores; cada um aterra numa casa diferente</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-colour]] Dois especiais de cor</td><td>O tabuleiro inteiro</td></tr>
+</table>
+<p>As peças presas em cadeados do tipo escolhido são libertadas por uma combinação com especial de cor, mas não se transformam em peças especiais.</p>
+</section>

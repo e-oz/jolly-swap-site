@@ -1,0 +1,44 @@
+<p class="lead">Swap two neighbouring pieces to make a match. Each level gives you an order to finish and a number of moves to do it in.</p>
+<section>
+<h2 id="swap">Swapping</h2>
+<p>Swipe a piece toward a neighbour, or tap two neighbouring pieces one after the other. Pieces swap only with the piece directly above, below, left or right of them, never diagonally.</p>
+<p>A swap counts only when it makes a match or moves a special piece. Any other swap slides back, costs no move, and the game reminds you to try a swap that makes a match.</p>
+<p>The board has 7 columns and 8 rows, less any holes. Tap a blocker to read what breaks it.</p>
+<div class="example">[[board r p r r / m c o s]]<span class="arrow">→</span>[[board p r* r* r* / m c o s]]<span class="caption">Swapping the orange piece with its red neighbour lines up three red pieces.</span></div>
+</section>
+<section>
+<h2 id="match">Matches</h2>
+<p>Three or more of the same piece in a row or a column match and disappear. So does a square of four. The pieces above fall into the gaps, and new pieces drop in from the top.</p>
+<div class="example">[[board m* m* m* / c o s]] [[board p* c / p* c / p* s]] [[board s* s* r / s* s* c]]<span class="caption">A row of three, a column of three and a square of four.</span></div>
+<p>Larger matches leave a special piece behind: a line of four, crossing lines, a square of four and a line of five each make a different one. See <a href="specials.html">Special pieces</a>.</p>
+</section>
+<section>
+<h2 id="cascades">Cascades</h2>
+<p>When falling pieces form new matches, these clear by themselves, one wave after another, until the board settles. Cascades are free: the whole chain is one move, and everything it clears counts toward your order.</p>
+</section>
+<section>
+<h2 id="order">The order and the moves</h2>
+<p>The panel above the board shows the level's order and the moves left. An order can ask you to:</p>
+<ul>
+<li><strong>collect pieces</strong>: a number of one or two kinds of piece, shown with their pictures;</li>
+<li><strong>clear floor tiles</strong>: the tiles under the pieces (see <a href="board.html#floor">Floor tiles</a>);</li>
+<li><strong>clear blockers</strong>: crates, locks, layered blockers or a big blocker (see <a href="board.html#blockers">Blockers</a>).</li>
+</ul>
+<p>Every piece cleared counts, whether a match, a special piece, a cascade or a booster removed it. A special piece counts as its own kind of piece when it is cleared.</p>
+<p>Each move that counts uses one move. Boosters use none. The counters only go down: once a goal reaches zero, it is done.</p>
+<p>The game screen also shows the level number, and buttons for Home, Restart and sound on or off. Under the board, a line reminds you how specials are made.</p>
+</section>
+<section>
+<h2 id="end">Winning and losing</h2>
+<p>You win as soon as the whole order is done, even on your last move. The moves you have left then fire across the board as beams of light. There is no score and there are no stars: a level is simply won. The card that follows says "Level complete!" with the world's own cheer, and offers Next level, Play again and Home. The next level is prepared while you look.</p>
+<p>You lose when the moves run out before the order is done. The card offers five more moves for coins, so you can finish (see <a href="boosters.html#moves">Extra moves</a>), Try again and Home. Trying again uses a life (see <a href="levels.html#lives">Lives</a>).</p>
+<p>Very rarely a board ends in another way: when shuffling cannot find a playable order, or when one move sets off an endless chain. The game then asks you for a fresh start.</p>
+</section>
+<section>
+<h2 id="shuffle">No moves left on the board</h2>
+<p>If no swap can make a match, the board shows "No matches possible" and shuffles its pieces into a playable order. A shuffle costs no move and collects nothing.</p>
+</section>
+<section>
+<h2 id="hints">Hints</h2>
+<p>If you wait a few seconds without moving, the game highlights a match you can make. These hints are free and endless. They show a possible match, not necessarily the best one. For a move that leads to a win, use <a href="boosters.html#smart-hint">Smart Hint</a>.</p>
+</section>

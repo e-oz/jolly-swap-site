@@ -1,0 +1,44 @@
+<p class="lead">Troca duas peças vizinhas para fazer uma combinação. Cada nível tem metas para cumprir e um número de jogadas para o conseguir.</p>
+<section>
+<h2 id="swap">Trocar peças</h2>
+<p>Desliza uma peça na direção de uma vizinha ou toca em duas peças vizinhas, uma a seguir à outra. Uma peça só troca de lugar com a que está imediatamente acima, abaixo, à esquerda ou à direita, nunca na diagonal.</p>
+<p>Uma troca só conta se formar uma combinação ou mover uma peça especial. Qualquer outra troca volta para trás, não gasta jogadas, e o jogo lembra-te de tentar uma troca que forme uma combinação.</p>
+<p>O tabuleiro tem 7 colunas e 8 linhas, tirando os buracos. Toca num obstáculo para saber o que o parte.</p>
+<div class="example">[[board r p r r / m c o s]]<span class="arrow">→</span>[[board p r* r* r* / m c o s]]<span class="caption">Trocar a peça cor de laranja com a vizinha vermelha alinha três peças vermelhas.</span></div>
+</section>
+<section>
+<h2 id="match">Combinações</h2>
+<p>Três ou mais peças iguais numa linha ou numa coluna combinam e desaparecem. Um quadrado de quatro também. As peças de cima caem para os espaços vazios e entram peças novas por cima.</p>
+<div class="example">[[board m* m* m* / c o s]] [[board p* c / p* c / p* s]] [[board s* s* r / s* s* c]]<span class="caption">Uma linha de três, uma coluna de três e um quadrado de quatro.</span></div>
+<p>As combinações maiores deixam uma peça especial: uma linha de quatro, duas linhas cruzadas, um quadrado de quatro e uma linha de cinco criam, cada uma, uma peça diferente. Vê <a href="specials.html">Peças especiais</a>.</p>
+</section>
+<section>
+<h2 id="cascades">Cascatas</h2>
+<p>Quando as peças que caem formam novas combinações, estas desaparecem sozinhas, vaga após vaga, até o tabuleiro estabilizar. As cascatas são grátis: a cadeia inteira conta como uma jogada, e tudo o que ela elimina conta para as tuas metas.</p>
+</section>
+<section>
+<h2 id="order">As metas e as jogadas</h2>
+<p>O painel por cima do tabuleiro mostra as metas do nível e as jogadas que restam. As metas podem pedir-te para:</p>
+<ul>
+<li><strong>recolher peças</strong>: uma quantidade de um ou dois tipos de peça, mostrados com as respetivas imagens;</li>
+<li><strong>remover ladrilhos</strong>: os ladrilhos debaixo das peças (vê <a href="board.html#floor">Ladrilhos</a>);</li>
+<li><strong>remover obstáculos</strong>: caixas, cadeados, obstáculos em camadas ou um obstáculo grande (vê <a href="board.html#blockers">Obstáculos</a>).</li>
+</ul>
+<p>Todas as peças eliminadas contam, quer tenha sido uma combinação, uma peça especial, uma cascata ou um reforço a eliminá-las. Uma peça especial conta como uma peça do seu tipo quando é eliminada.</p>
+<p>Cada jogada válida gasta uma jogada. Os reforços não gastam nenhuma. Os contadores só descem: quando uma meta chega a zero, está cumprida.</p>
+<p>O ecrã de jogo mostra também o número do nível e os botões Início, Recomeçar e som ligado ou desligado. Por baixo do tabuleiro, uma linha lembra como se criam as peças especiais.</p>
+</section>
+<section>
+<h2 id="end">Ganhar e perder</h2>
+<p>Ganhas assim que cumpres todas as metas, mesmo na última jogada. As jogadas que te sobram disparam então pelo tabuleiro como feixes de luz. Não há pontuação nem estrelas: o nível fica simplesmente ganho. O cartão seguinte diz «Nível concluído!», com a celebração própria do mundo, e oferece Próximo nível, Jogar de novo e Início. O próximo nível é preparado enquanto olhas.</p>
+<p>Perdes quando as jogadas acabam antes de cumprires as metas. O cartão oferece mais cinco jogadas a troco de moedas, para poderes terminar (vê <a href="boosters.html#moves">Jogadas extra</a>), Tentar de novo e Início. Tentar de novo gasta uma vida (vê <a href="levels.html#lives">Vidas</a>).</p>
+<p>Muito raramente, um tabuleiro termina de outra forma: quando baralhar não encontra uma disposição jogável ou quando uma jogada desencadeia uma cadeia sem fim. Nesse caso, o jogo pede-te para recomeçar do zero.</p>
+</section>
+<section>
+<h2 id="shuffle">Sem jogadas no tabuleiro</h2>
+<p>Se nenhuma troca puder formar uma combinação, o tabuleiro mostra «Nenhuma combinação possível» e baralha as peças numa disposição jogável. Baralhar não gasta jogadas e não recolhe nada.</p>
+</section>
+<section>
+<h2 id="hints">Dicas</h2>
+<p>Se esperares alguns segundos sem jogar, o jogo destaca uma combinação que podes fazer. Estas dicas são grátis e ilimitadas. Mostram uma combinação possível, não necessariamente a melhor. Para uma jogada que leva à vitória, usa a <a href="boosters.html#smart-hint">Dica Esperta</a>.</p>
+</section>

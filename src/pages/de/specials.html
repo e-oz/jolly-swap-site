@@ -1,0 +1,43 @@
+<p class="lead">Reihen aus mehr als drei Steinen hinterlassen einen Spezialstein. Bilde eine Reihe mit ihm oder tausche ihn, um ihn zu zünden. Tauschst du zwei Spezialsteine miteinander, verbinden sie sich zu etwas Größerem.</p>
+<section>
+<h2 id="make">So entsteht jeder Spezialstein</h2>
+<table>
+<tr><th>Reihe</th><th>Spezialstein</th><th>Was er räumt</th></tr>
+<tr><td>Vier in einer Zeile</td><td>[[piece special-row]] Linien-Spezialstein</td><td>Seine ganze Zeile</td></tr>
+<tr><td>Vier in einer Spalte</td><td>[[piece special-column]] Linien-Spezialstein</td><td>Seine ganze Spalte</td></tr>
+<tr><td>Zwei sich kreuzende Linien, wie ein L oder T</td><td>[[piece special-burst]] Explosionsstein</td><td>Den 3 × 3 großen Bereich um ihn</td></tr>
+<tr><td>Ein Quadrat aus vier</td><td>[[piece special-flyer]] Flieger</td><td>Sich selbst und seine vier Nachbarn, dann fliegt er zu einem anderen Stein und trifft ihn</td></tr>
+<tr><td>Fünf in einer Zeile oder Spalte</td><td>[[piece special-colour]] Farb-Spezialstein</td><td>Alle Steine einer Sorte</td></tr>
+</table>
+<p>Könnte eine Reihe mehr als einen Spezialstein ergeben, gewinnt der größere: Fünf in einer Linie schlagen kreuzende Linien, kreuzende Linien schlagen vier in einer Linie, und jede Linie aus vier oder mehr schlägt ein Quadrat.</p>
+<p>Der Spezialstein entsteht dort, wohin du den Stein gezogen hast. Jeder Spezialstein gehört weiter zu seiner Steinsorte: Ein roter Linien-Spezialstein bildet Reihen mit roten Steinen und zählt beim Räumen als roter Stein.</p>
+<div class="example">[[board r r r* r / c m s p]]<span class="arrow">→</span>[[board . . R . / c m s p]]<span class="caption">Vier in einer Zeile hinterlassen einen Linien-Spezialstein, der seine Zeile räumt.</span></div>
+<div class="example">[[board s s c / s s m]]<span class="arrow">→</span>[[board F . c / . . m]]<span class="caption">Ein Quadrat aus vier hinterlässt einen Flieger.</span></div>
+</section>
+<section>
+<h2 id="fire">Einen Spezialstein zünden</h2>
+<p>Ein Spezialstein geht los, wenn er mit Steinen seiner Sorte eine Reihe bildet, wenn du ihn mit einem beliebigen Nachbarn tauschst (ohne Reihe) oder wenn ihn die Explosion eines anderen Spezialsteins erreicht. Ein Spezialstein kann den nächsten zünden, als Kette.</p>
+<ul>
+<li><strong>Linien-Spezialstein</strong> [[piece special-row]] [[piece special-column]]: räumt seine ganze Zeile oder Spalte, auch über Löcher im Spielfeld hinweg.</li>
+<li><strong>Explosionsstein</strong> [[piece special-burst]]: räumt den 3 × 3 großen Bereich um ihn.</li>
+<li><strong>Flieger</strong> [[piece special-flyer]]: räumt sein eigenes Feld und die vier Felder daneben, fliegt dann los und trifft noch ein Feld. Er zielt dorthin, wo er am meisten hilft: zuerst auf Bodenfliesen, dann auf Blocker, die der Auftrag verlangt, dann auf Steine, die der Auftrag verlangt.</li>
+<li><strong>Farb-Spezialstein</strong> [[piece special-colour]]: Mit einem Stein getauscht, räumt er alle Steine von dessen Sorte. Von einer Reihe oder einem anderen Spezialstein gezündet, räumt er alle Steine seiner eigenen Sorte.</li>
+</ul>
+<p>Neue Spezialsteine, die während einer Explosion entstehen, werden von ihr nicht getroffen. Sie bleiben auf dem Spielfeld und können später losgehen.</p>
+</section>
+<section>
+<h2 id="combos">Kombinationen</h2>
+<p>Tausche zwei Spezialsteine miteinander, und sie verbinden sich. Die Wirkung geht von dem Feld aus, auf das du gezogen hast.</p>
+<table>
+<tr><th>Tausch</th><th>Wirkung</th></tr>
+<tr><td>[[piece special-row]] + [[piece special-column]] Zwei Linien-Spezialsteine</td><td>Eine ganze Zeile und eine ganze Spalte</td></tr>
+<tr><td>[[piece special-row]] + [[piece special-burst]] Linie + Explosion</td><td>Drei ganze Zeilen und drei ganze Spalten</td></tr>
+<tr><td>[[piece special-burst]] + [[piece special-burst]] Zwei Explosionssteine</td><td>Der 5 × 5 große Bereich darum</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-row]] Flieger + Linien-Spezialstein oder Explosionsstein</td><td>Der Flieger nimmt den anderen Spezialstein mit und zündet ihn dort, wo er landet</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-flyer]] Zwei Flieger</td><td>Ein Kreuz, wo sie sich treffen, dann drei Flieger zu drei verschiedenen Feldern</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-row]] Farbe + Linien-Spezialstein oder Explosionsstein</td><td>Alle Steine von der Sorte des anderen Spezialsteins werden zu diesem Spezialstein und gehen los</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-flyer]] Farbe + Flieger</td><td>Alle Steine von der Sorte des Fliegers werden zu Fliegern; jeder landet auf einem anderen Feld</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-colour]] Zwei Farb-Spezialsteine</td><td>Das ganze Spielfeld</td></tr>
+</table>
+<p>Eingeschlossene Steine der gewählten Sorte werden durch eine Farb-Kombination befreit, aber nicht zu Spezialsteinen.</p>
+</section>

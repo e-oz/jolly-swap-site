@@ -1,0 +1,34 @@
+<p class="lead">Spielfelder gibt es in vielen Formen. Manche haben Bodenfliesen unter den Steinen, die du räumen musst, und manche haben Blocker, die im Weg stehen.</p>
+<section>
+<h2 id="shapes">Spielfeldformen und Löcher</h2>
+<p>Ein Spielfeld kann Löcher haben: Lücken, in denen kein Stein sein kann. Sie geben jedem Spielfeld seine Form. Eine Reihe reicht nicht über ein Loch, und Steine fallen nicht durch eines hindurch: Unter einem Loch kommen neue Steine von seiner Unterkante nach.</p>
+<div class="example">[[board r m # c s / o p c m r / # s o p #]]<span class="caption">Ein Spielfeld mit Löchern am Rand.</span></div>
+<p>Linien-Spezialsteine räumen trotzdem ihre ganze Zeile oder Spalte, über jedes Loch hinweg.</p>
+</section>
+<section>
+<h2 id="floor">Bodenfliesen</h2>
+<div class="row">[[tile floor | Bodenfliese]]</div>
+<p>In manchen Leveln liegen Bodenfliesen unter den Steinen. Der Auftrag zeigt dann, wie viele noch übrig sind, und das Level ist erst gewonnen, wenn jede Fliese geräumt ist.</p>
+<p>Eine Fliese wird geräumt, wenn der Stein darauf geräumt wird: durch eine Reihe, einen Spezialstein, eine Kettenreaktion oder einen Booster. Sie wird auch geräumt, wenn auf ihr ein Spezialstein entsteht oder ein Blocker auf ihr zerbricht. Eine Fliese unter einem Blocker ist sicher, bis der Blocker weg ist.</p>
+<div class="example">[[board _c _c* _c* _c* / _r m s o]]<span class="caption">Die Reihe aus drei Steinen räumt die drei Bodenfliesen darunter.</span></div>
+<p>Flieger zielen zuerst auf Bodenfliesen und sind in diesen Leveln deshalb besonders nützlich.</p>
+</section>
+<section>
+<h2 id="blockers">Blocker</h2>
+<p>Blocker füllen ein Feld des Spielfelds. Sie lassen sich nicht tauschen, und die Steine darüber fallen nicht an ihnen vorbei. Verlangt der Auftrag Blocker, müssen alle weg.</p>
+<p>Ein Blocker nimmt pro Räumwelle höchstens einen Treffer, egal wie viele Reihen oder Explosionen ihn gleichzeitig erreichen.</p>
+<h3 id="crate">Kiste</h3>
+<div class="row">[[tile blocker-crate | Kiste]]</div>
+<p>Bilde daneben eine Reihe oder triff sie mit einem Spezialstein oder dem Hammer. Ein Treffer zerbricht sie.</p>
+<h3 id="layers">Schichtblocker</h3>
+<div class="row">[[tile blocker-wafer-3 | Drei Schichten]][[tile blocker-wafer-2 | Zwei]][[tile blocker-wafer-1 | Eine]]</div>
+<p>Hat bis zu drei Schichten. Jede Reihe daneben und jeder Treffer eines Spezialsteins oder des Hammers entfernt eine Schicht. Er ist weg, wenn seine letzte Schicht bricht.</p>
+<h3 id="lock">Schloss</h3>
+<div class="row">[[tile blocker-lock | Schloss]]</div>
+<p>Hält einen Stein fest. Der eingeschlossene Stein lässt sich nicht tauschen und fällt nicht, bildet aber weiter Reihen mit Steinen seiner Sorte. Bilde mit ihm eine Reihe oder triff ihn mit einem Spezialstein oder dem Hammer, um das Schloss zu öffnen. Der befreite Stein bleibt auf dem Spielfeld; ein Schloss zu öffnen zählt nicht als Sammeln des Steins.</p>
+<h3 id="big">Großer Blocker</h3>
+<div class="row">[[tile blocker-big-1 | Großer Blocker]][[tile blocker-big-2 | Angeschlagen]][[tile blocker-big-3 | Fast weg]]</div>
+<p>Bedeckt vier Felder, zwei mal zwei, und zeigt eine Zahl: die Treffer, die er noch braucht. Jede Reihe neben einem seiner Felder und jeder Treffer eines Spezialsteins oder des Hammers zählt ihn um eins herunter, höchstens einmal pro Welle. Bei null werden alle vier Felder frei. Level mit einem großen Blocker verlangen, dass du ihn räumst.</p>
+<div class="example">[[board r m c s / o G g p / s g g m / c r o s]]<span class="caption">Ein großer Blocker mitten auf dem Spielfeld.</span></div>
+<p>Jede Welt zeichnet ihre Blocker in ihrem eigenen Stil: Süßes hat Bonbonkisten und einen Marshmallow-Stapel, andere Welten haben ihre eigenen. Sie wirken überall gleich.</p>
+</section>

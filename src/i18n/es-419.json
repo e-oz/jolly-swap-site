@@ -1,0 +1,32 @@
+{
+ "name": "Español (México)",
+ "html_lang": "es-MX",
+ "folder": "es-mx",
+ "read_here": "Lee esta guía en español",
+ "site_name": "Guía de Jolly Swap",
+ "skip": "Saltar al contenido",
+ "language": "Idioma",
+ "menu": "Páginas de la guía",
+ "on_this_page": "En esta página",
+ "previous": "Anterior",
+ "next": "Siguiente",
+ "download": "Descarga Jolly Swap en el App Store",
+ "footer": "Jolly Swap se descarga gratis y tiene compras opcionales dentro de la app. Sin anuncios, sin rastreo y sin recopilar datos.",
+ "contact": "Contacto",
+ "seasonal": "De temporada",
+ "season_range": "del {start} al {end}",
+ "date": "{d} de {m}",
+ "months": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
+ "pages": {
+  "index": {"nav": "Inicio", "title": "Guía de Jolly Swap", "description": "Cómo funciona Jolly Swap: combinaciones, piezas especiales, potenciadores, obstáculos, niveles, vidas, monedas, la tienda y los 39 mundos."},
+  "play": {"nav": "Cómo jugar", "title": "Cómo jugar", "description": "Intercambia piezas vecinas, junta tres o más y cumple las metas del nivel antes de quedarte sin movimientos."},
+  "specials": {"nav": "Piezas especiales", "title": "Piezas especiales", "description": "Especiales de línea, explosiones, voladores y especiales de color: cómo se crean, qué despejan y cómo se combinan."},
+  "boosters": {"nav": "Potenciadores y pistas", "title": "Potenciadores y pistas", "description": "El Martillo, el Cambio libre, los movimientos extra, las pistas, la Pista Inteligente y el Pase Pista Inteligente."},
+  "board": {"nav": "Tablero y obstáculos", "title": "El tablero y sus obstáculos", "description": "Formas del tablero, huecos, baldosas, cajas, candados, obstáculos de capas y obstáculos grandes."},
+  "levels": {"nav": "Niveles y vidas", "title": "Niveles y vidas", "description": "El recorrido numerado, los niveles difíciles y muy difíciles, los movimientos, ganar, perder y las vidas."},
+  "shop": {"nav": "Monedas y tienda", "title": "Monedas, tienda y guardado", "description": "Las monedas, la tienda, los paquetes, el Pase Pista Inteligente, las compras, el guardado en iCloud, la restauración y las invitaciones."},
+  "worlds": {"nav": "Mundos", "title": "Los 39 mundos", "description": "Todos los mundos de Jolly Swap, los mundos de temporada con sus fechas y el Desafío Luces de Invierno."},
+  "help": {"nav": "Configuración y ayuda", "title": "Configuración y ayuda", "description": "Configuración, accesibilidad, dispositivos, preguntas frecuentes y cómo contactarnos."},
+  "privacy": {"nav": "Privacidad", "title": "Política de privacidad", "description": "Jolly Swap no recopila datos personales: sin cuentas, anuncios, analíticas ni rastreo."}
+ }
+}

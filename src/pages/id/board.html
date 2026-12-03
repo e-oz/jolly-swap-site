@@ -1,0 +1,34 @@
+<p class="lead">Papan hadir dalam banyak bentuk. Ada yang punya ubin lantai di bawah keping yang harus dihapus, dan ada yang punya penghalang yang merintangi.</p>
+<section>
+<h2 id="shapes">Bentuk papan dan lubang</h2>
+<p>Papan bisa punya lubang: celah tempat keping tidak bisa berada. Lubang memberi setiap papan bentuknya. Cocokan tidak bisa melintasi lubang, dan keping tidak bisa jatuh melewatinya: di bawah lubang, keping baru turun dari tepi bawah lubang itu.</p>
+<div class="example">[[board r m # c s / o p c m r / # s o p #]]<span class="caption">Papan dengan lubang di tepinya.</span></div>
+<p>Keping spesial garis tetap menghapus seluruh baris atau kolomnya, melewati lubang mana pun.</p>
+</section>
+<section>
+<h2 id="floor">Ubin lantai</h2>
+<div class="row">[[tile floor | Ubin lantai]]</div>
+<p>Beberapa level memasang ubin lantai di bawah keping. Target lalu menunjukkan berapa ubin yang tersisa, dan level baru dimenangkan jika semua ubin terhapus.</p>
+<p>Ubin terhapus saat keping di atasnya terhapus: oleh cocokan, keping spesial, kaskade, atau booster. Ubin juga terhapus saat keping spesial terbentuk di atasnya, dan saat penghalang di atasnya hancur. Ubin di bawah penghalang aman sampai penghalangnya hilang.</p>
+<div class="example">[[board _c _c* _c* _c* / _r m s o]]<span class="caption">Mencocokkan ketiga keping menghapus tiga ubin lantai di bawahnya.</span></div>
+<p>Penerbang membidik ubin lantai lebih dulu, jadi sangat berguna di level seperti ini.</p>
+</section>
+<section>
+<h2 id="blockers">Penghalang</h2>
+<p>Penghalang mengisi satu sel papan. Penghalang tidak bisa ditukar, dan keping di atasnya tidak bisa jatuh melewatinya. Jika target mencantumkan penghalang, semuanya harus dihancurkan.</p>
+<p>Penghalang menerima paling banyak satu pukulan per gelombang penghapusan, berapa pun cocokan atau ledakan yang mengenainya sekaligus.</p>
+<h3 id="crate">Peti</h3>
+<div class="row">[[tile blocker-crate | Peti]]</div>
+<p>Buat cocokan di sebelahnya, atau kenai dengan keping spesial atau Palu. Satu pukulan memecahkannya.</p>
+<h3 id="layers">Penghalang berlapis</h3>
+<div class="row">[[tile blocker-wafer-3 | Tiga lapis]][[tile blocker-wafer-2 | Dua]][[tile blocker-wafer-1 | Satu]]</div>
+<p>Punya hingga tiga lapisan. Setiap cocokan di sebelahnya, atau setiap pukulan dari keping spesial atau Palu, menghapus satu lapisan. Penghalang ini hilang saat lapisan terakhirnya pecah.</p>
+<h3 id="lock">Gembok</h3>
+<div class="row">[[tile blocker-lock | Gembok]]</div>
+<p>Mengunci sebuah keping di dalamnya. Keping terkunci tidak bisa ditukar dan tidak jatuh, tetapi tetap bisa cocok dengan keping sejenisnya. Cocokkan keping itu, atau kenai dengan keping spesial atau Palu, untuk membuka gemboknya. Keping yang terbebas tetap di papan; membuka gembok tidak dihitung sebagai mengumpulkan keping itu.</p>
+<h3 id="big">Penghalang besar</h3>
+<div class="row">[[tile blocker-big-1 | Penghalang besar]][[tile blocker-big-2 | Retak]][[tile blocker-big-3 | Hampir hancur]]</div>
+<p>Menutupi empat sel, dua kali dua, dan menunjukkan angka: jumlah pukulan yang masih dibutuhkan. Setiap cocokan di sebelah salah satu selnya, dan setiap pukulan keping spesial atau Palu padanya, mengurangi angkanya satu, paling banyak sekali per gelombang. Saat angkanya mencapai nol, keempat sel terbuka. Level dengan penghalang besar memintamu menghancurkannya.</p>
+<div class="example">[[board r m c s / o G g p / s g g m / c r o s]]<span class="caption">Penghalang besar di tengah papan.</span></div>
+<p>Setiap dunia menggambar penghalangnya dengan gayanya sendiri: Manisan punya peti permen dan tumpukan marshmallow, dunia lain punya versinya sendiri. Cara kerjanya sama di mana pun.</p>
+</section>

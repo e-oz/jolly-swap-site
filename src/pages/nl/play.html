@@ -1,0 +1,44 @@
+<p class="lead">Wissel twee steentjes die naast elkaar liggen om een match te maken. Elk level geeft je een opdracht en een aantal zetten om die te voltooien.</p>
+<section>
+<h2 id="swap">Wisselen</h2>
+<p>Veeg een steentje naar een buur, of tik na elkaar op twee steentjes die naast elkaar liggen. Steentjes wisselen alleen met het steentje direct erboven, eronder, links of rechts, nooit schuin.</p>
+<p>Een wissel telt alleen als hij een match maakt of een speciaal steentje verplaatst. Elke andere wissel schuift terug, kost geen zet, en het spel vraagt je een wissel te proberen die een match maakt.</p>
+<p>Het bord heeft 7 kolommen en 8 rijen, min eventuele gaten. Tik op een blokkade om te lezen hoe je hem breekt.</p>
+<div class="example">[[board r p r r / m c o s]]<span class="arrow">→</span>[[board p r* r* r* / m c o s]]<span class="caption">Wissel het oranje steentje met zijn rode buur en er staan drie rode steentjes op een rij.</span></div>
+</section>
+<section>
+<h2 id="match">Matches</h2>
+<p>Drie of meer dezelfde steentjes in een rij of kolom matchen en verdwijnen. Een vierkant van vier ook. De steentjes erboven vallen in de gaten en van boven vallen nieuwe steentjes in.</p>
+<div class="example">[[board m* m* m* / c o s]] [[board p* c / p* c / p* s]] [[board s* s* r / s* s* c]]<span class="caption">Drie in een rij, drie in een kolom en een vierkant van vier.</span></div>
+<p>Grotere matches laten een speciaal steentje achter: vier op een lijn, twee lijnen die elkaar kruisen, een vierkant van vier en vijf op een lijn maken elk een ander. Zie <a href="specials.html">Speciale steentjes</a>.</p>
+</section>
+<section>
+<h2 id="cascades">Kettingreacties</h2>
+<p>Vormen vallende steentjes nieuwe matches, dan ruimen die zichzelf op, golf na golf, tot het bord stil ligt. Kettingreacties zijn gratis: de hele ketting is één zet, en alles wat hij opruimt telt mee voor je opdracht.</p>
+</section>
+<section>
+<h2 id="order">De opdracht en de zetten</h2>
+<p>Het paneel boven het bord toont de opdracht van het level en de zetten die je nog hebt. Een opdracht kan vragen om:</p>
+<ul>
+<li><strong>steentjes verzamelen</strong>: een aantal van één of twee soorten, getoond met hun plaatjes;</li>
+<li><strong>vloertegels opruimen</strong>: de tegels onder de steentjes (zie <a href="board.html#floor">Vloertegels</a>);</li>
+<li><strong>blokkades opruimen</strong>: kisten, sloten, gelaagde blokkades of een grote blokkade (zie <a href="board.html#blockers">Blokkades</a>).</li>
+</ul>
+<p>Elk opgeruimd steentje telt, of een match, een speciaal steentje, een kettingreactie of een booster het nu weghaalde. Een speciaal steentje telt als steentje van zijn eigen soort wanneer het wordt opgeruimd.</p>
+<p>Elke zet die telt kost één zet. Boosters kosten er geen. De tellers gaan alleen omlaag: staat een doel op nul, dan is het klaar.</p>
+<p>Het spelscherm toont ook het levelnummer en knoppen voor Home, Opnieuw beginnen en geluid aan of uit. Onder het bord staat hoe je speciale steentjes maakt.</p>
+</section>
+<section>
+<h2 id="end">Winnen en verliezen</h2>
+<p>Je wint zodra de hele opdracht klaar is, ook met je laatste zet. De zetten die je over hebt schieten dan als lichtstralen over het bord. Er is geen score en er zijn geen sterren: een level is gewoon gewonnen. De kaart die volgt zegt ‘Level voltooid!’ met de eigen juichkreet van de wereld, en biedt ‘Volgend level’, ‘Opnieuw spelen’ en ‘Home’. Het volgende level wordt klaargezet terwijl je kijkt.</p>
+<p>Je verliest als je zetten op zijn voordat de opdracht klaar is. De kaart biedt vijf extra zetten voor munten, zodat je kunt afmaken (zie <a href="boosters.html#moves">Extra zetten</a>), plus ‘Opnieuw proberen’ en ‘Home’. Opnieuw proberen kost een leven (zie <a href="levels.html#lives">Levens</a>).</p>
+<p>Heel soms eindigt een bord op een andere manier: als schudden geen speelbare opstelling vindt, of als één zet een eindeloze ketting veroorzaakt. Het spel vraagt je dan om een frisse start.</p>
+</section>
+<section>
+<h2 id="shuffle">Geen zetten meer op het bord</h2>
+<p>Kan geen enkele wissel nog een match maken, dan toont het bord ‘Geen match mogelijk’ en schudt het de steentjes tot een speelbare opstelling. Schudden kost geen zet en verzamelt niets.</p>
+</section>
+<section>
+<h2 id="hints">Hints</h2>
+<p>Wacht je een paar seconden zonder zet, dan licht het spel een match op die je kunt maken. Deze hints zijn gratis en onbeperkt. Ze tonen een mogelijke match, niet per se de beste. Voor een zet die naar winst leidt, gebruik je <a href="boosters.html#smart-hint">Slimme Hint</a>.</p>
+</section>

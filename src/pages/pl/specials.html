@@ -1,0 +1,43 @@
+<p class="lead">Dopasowania dłuższe niż trzy zostawiają element specjalny. Dopasuj go albo zamień, aby go odpalić. Zamień dwa elementy specjalne ze sobą, a połączą się w coś większego.</p>
+<section>
+<h2 id="make">Jak zrobić każdy element specjalny</h2>
+<table>
+<tr><th>Dopasowanie</th><th>Element specjalny</th><th>Co usuwa</th></tr>
+<tr><td>Cztery w rzędzie</td><td>[[piece special-row]] Element liniowy</td><td>Cały swój rząd</td></tr>
+<tr><td>Cztery w kolumnie</td><td>[[piece special-column]] Element liniowy</td><td>Całą swoją kolumnę</td></tr>
+<tr><td>Dwie krzyżujące się linie, jak L albo T</td><td>[[piece special-burst]] Element wybuchowy</td><td>Obszar 3 × 3 wokół siebie</td></tr>
+<tr><td>Kwadrat z czterech</td><td>[[piece special-flyer]] Lotnik</td><td>Siebie i czterech sąsiadów, potem leci do innego elementu i go trafia</td></tr>
+<tr><td>Pięć w rzędzie albo kolumnie</td><td>[[piece special-colour]] Element kolorowy</td><td>Wszystkie elementy jednego rodzaju</td></tr>
+</table>
+<p>Gdy dopasowanie mogłoby dać więcej niż jeden element specjalny, wygrywa większy: pięć w linii bije krzyżujące się linie, krzyżujące się linie biją cztery w linii, a każda linia z czterech lub więcej bije kwadrat.</p>
+<p>Element specjalny pojawia się tam, dokąd przesunąłeś element. Każdy element specjalny nadal należy do swojego rodzaju: czerwony element liniowy dopasowuje się z czerwonymi elementami i po usunięciu liczy się jako czerwony.</p>
+<div class="example">[[board r r r* r / c m s p]]<span class="arrow">→</span>[[board . . R . / c m s p]]<span class="caption">Cztery w rzędzie zostawiają element liniowy, który usuwa swój rząd.</span></div>
+<div class="example">[[board s s c / s s m]]<span class="arrow">→</span>[[board F . c / . . m]]<span class="caption">Kwadrat z czterech zostawia lotnika.</span></div>
+</section>
+<section>
+<h2 id="fire">Odpalanie elementu specjalnego</h2>
+<p>Element specjalny odpala się, gdy zostanie dopasowany z elementami swojego rodzaju, gdy zamienisz go z dowolnym sąsiadem (dopasowanie niepotrzebne) albo gdy dosięgnie go wybuch innego elementu specjalnego. Jeden element specjalny może odpalić następny, w łańcuchu.</p>
+<ul>
+<li><strong>Element liniowy</strong> [[piece special-row]] [[piece special-column]]: usuwa cały swój rząd albo kolumnę, także za dziurami w planszy.</li>
+<li><strong>Element wybuchowy</strong> [[piece special-burst]]: usuwa obszar 3 × 3 wokół siebie.</li>
+<li><strong>Lotnik</strong> [[piece special-flyer]]: usuwa swoje pole i cztery pola obok, potem odlatuje i trafia jeszcze jedno pole. Celuje tam, gdzie najbardziej pomoże: najpierw w płytki, potem w przeszkody potrzebne do zadania, potem w elementy potrzebne do zadania.</li>
+<li><strong>Element kolorowy</strong> [[piece special-colour]]: zamieniony z elementem usuwa wszystkie elementy jego rodzaju. Odpalony dopasowaniem albo innym elementem specjalnym usuwa wszystkie elementy swojego rodzaju.</li>
+</ul>
+<p>Nowe elementy specjalne, które powstaną podczas wybuchu, nie są przez niego trafiane. Zostają na planszy i mogą odpalić później.</p>
+</section>
+<section>
+<h2 id="combos">Połączenia</h2>
+<p>Zamień ze sobą dwa elementy specjalne, a się połączą. Efekt skupia się na polu, na które przesunąłeś element.</p>
+<table>
+<tr><th>Zamiana</th><th>Efekt</th></tr>
+<tr><td>[[piece special-row]] + [[piece special-column]] Dwa elementy liniowe</td><td>Jeden cały rząd i jedna cała kolumna</td></tr>
+<tr><td>[[piece special-row]] + [[piece special-burst]] Linia + wybuch</td><td>Trzy całe rzędy i trzy całe kolumny</td></tr>
+<tr><td>[[piece special-burst]] + [[piece special-burst]] Dwa elementy wybuchowe</td><td>Obszar 5 × 5 wokół</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-row]] Lotnik + element liniowy lub wybuchowy</td><td>Lotnik zabiera drugi element specjalny ze sobą i odpala go tam, gdzie wyląduje</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-flyer]] Dwa lotniki</td><td>Krzyż w miejscu spotkania, potem trzy lotniki na trzy różne pola</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-row]] Kolor + element liniowy lub wybuchowy</td><td>Każdy element rodzaju drugiego elementu specjalnego staje się takim elementem specjalnym i odpala</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-flyer]] Kolor + lotnik</td><td>Każdy element rodzaju lotnika staje się lotnikiem; każdy ląduje na innym polu</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-colour]] Dwa elementy kolorowe</td><td>Cała plansza</td></tr>
+</table>
+<p>Zamknięte w kłódkach elementy wybranego rodzaju zostają uwolnione przez połączenie z elementem kolorowym, ale nie zmieniają się w elementy specjalne.</p>
+</section>

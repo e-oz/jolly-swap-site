@@ -1,0 +1,44 @@
+<p class="lead">Échangez deux éléments voisins pour former un alignement. Chaque niveau vous donne des objectifs à remplir et un nombre de coups pour y arriver.</p>
+<section>
+<h2 id="swap">Échanger</h2>
+<p>Faites glisser un élément vers un voisin, ou touchez deux éléments voisins l’un après l’autre. Un élément ne s’échange qu’avec celui juste au-dessus, en dessous, à gauche ou à droite, jamais en diagonale.</p>
+<p>Un échange ne compte que s’il forme un alignement ou déplace un élément spécial. Tout autre échange revient en place, ne coûte aucun coup, et le jeu vous rappelle d’essayer un échange qui forme un alignement.</p>
+<p>Le plateau compte 7 colonnes et 8 rangées, moins les éventuels trous. Touchez un obstacle pour savoir ce qui le brise.</p>
+<div class="example">[[board r p r r / m c o s]]<span class="arrow">→</span>[[board p r* r* r* / m c o s]]<span class="caption">Échanger l’élément orange avec son voisin rouge aligne trois éléments rouges.</span></div>
+</section>
+<section>
+<h2 id="match">Les alignements</h2>
+<p>Trois éléments identiques ou plus, en rangée ou en colonne, s’alignent et disparaissent. Un carré de quatre aussi. Les éléments du dessus tombent dans les vides, et de nouveaux éléments arrivent par le haut.</p>
+<div class="example">[[board m* m* m* / c o s]] [[board p* c / p* c / p* s]] [[board s* s* r / s* s* c]]<span class="caption">Une rangée de trois, une colonne de trois et un carré de quatre.</span></div>
+<p>Les alignements plus grands laissent un élément spécial : une ligne de quatre, deux lignes qui se croisent, un carré de quatre et une ligne de cinq en créent chacun un différent. Voir <a href="specials.html">Éléments spéciaux</a>.</p>
+</section>
+<section>
+<h2 id="cascades">Les cascades</h2>
+<p>Quand les éléments qui tombent forment de nouveaux alignements, ceux-ci s’effacent tout seuls, vague après vague, jusqu’à ce que le plateau se stabilise. Les cascades sont gratuites : toute la chaîne ne compte que pour un coup, et tout ce qu’elle efface compte pour vos objectifs.</p>
+</section>
+<section>
+<h2 id="order">Les objectifs et les coups</h2>
+<p>Le panneau au-dessus du plateau montre les objectifs du niveau et les coups restants. Un niveau peut vous demander de :</p>
+<ul>
+<li><strong>récupérer des éléments</strong> : un certain nombre d’une ou deux sortes d’éléments, montrés avec leur image;</li>
+<li><strong>effacer des dalles</strong> : les dalles sous les éléments (voir <a href="board.html#floor">Les dalles</a>);</li>
+<li><strong>éliminer des obstacles</strong> : caisses, cadenas, obstacles à couches ou un gros obstacle (voir <a href="board.html#blockers">Les obstacles</a>).</li>
+</ul>
+<p>Chaque élément effacé compte, qu’il parte grâce à un alignement, un élément spécial, une cascade ou un bonus. Un élément spécial compte comme un élément de sa propre sorte quand il est effacé.</p>
+<p>Chaque échange qui compte utilise un coup. Les bonus n’en utilisent aucun. Les compteurs ne font que baisser : dès qu’un objectif arrive à zéro, il est rempli.</p>
+<p>L’écran de jeu montre aussi le numéro du niveau, et des boutons pour l’Accueil, Recommencer et le son. Sous le plateau, une ligne rappelle comment créer les éléments spéciaux.</p>
+</section>
+<section>
+<h2 id="end">Gagner et perdre</h2>
+<p>Vous gagnez dès que tous les objectifs sont remplis, même à votre dernier coup. Les coups qui vous restent partent alors sur le plateau en rayons de lumière. Il n’y a ni score ni étoiles : un niveau est gagné, c’est tout. La carte qui suit affiche « Niveau terminé! » avec le cri de joie propre au monde, et propose Niveau suivant, Rejouer et Accueil. Le niveau suivant se prépare pendant que vous regardez.</p>
+<p>Vous perdez quand les coups s’épuisent avant que les objectifs soient remplis. La carte propose alors cinq coups en plus contre des pièces, pour finir le niveau (voir <a href="boosters.html#moves">Coups en plus</a>), ainsi que Réessayer et Accueil. Réessayer utilise une vie (voir <a href="levels.html#lives">Les vies</a>).</p>
+<p>Très rarement, un plateau se termine autrement : quand le mélange ne trouve aucune disposition jouable, ou quand un coup déclenche une chaîne sans fin. Le jeu vous propose alors de repartir à zéro.</p>
+</section>
+<section>
+<h2 id="shuffle">Plus aucun coup possible</h2>
+<p>Si aucun échange ne peut former d’alignement, le plateau affiche « Aucune combinaison possible » et mélange ses éléments pour les rendre jouables. Un mélange ne coûte aucun coup et ne récupère rien.</p>
+</section>
+<section>
+<h2 id="hints">Les indices</h2>
+<p>Si vous attendez quelques secondes sans jouer, le jeu met en évidence un alignement possible. Ces indices sont gratuits et illimités. Ils montrent un alignement possible, pas forcément le meilleur. Pour un coup qui mène à la victoire, utilisez l’<a href="boosters.html#smart-hint">Indice Malin</a>.</p>
+</section>

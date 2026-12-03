@@ -1,0 +1,43 @@
+<p class="lead">Les alignements de plus de trois laissent un élément spécial. Alignez-le ou échangez-le pour le déclencher. Échangez deux éléments spéciaux entre eux et ils se combinent en quelque chose de plus fort.</p>
+<section>
+<h2 id="make">Créer chaque élément spécial</h2>
+<table>
+<tr><th>Alignement</th><th>Élément spécial</th><th>Ce qu’il efface</th></tr>
+<tr><td>Quatre en rangée</td><td>[[piece special-row]] Spécial ligne</td><td>Toute sa rangée</td></tr>
+<tr><td>Quatre en colonne</td><td>[[piece special-column]] Spécial ligne</td><td>Toute sa colonne</td></tr>
+<tr><td>Deux lignes qui se croisent, en L ou en T</td><td>[[piece special-burst]] Bombe</td><td>La zone de 3 × 3 autour d’elle</td></tr>
+<tr><td>Un carré de quatre</td><td>[[piece special-flyer]] Planeur</td><td>Lui-même et ses quatre voisins, puis il s’envole vers un autre élément et le frappe</td></tr>
+<tr><td>Cinq en rangée ou en colonne</td><td>[[piece special-colour]] Spécial couleur</td><td>Tous les éléments d’une sorte</td></tr>
+</table>
+<p>Quand un alignement peut créer plusieurs éléments spéciaux, le plus fort l’emporte : cinq en ligne battent deux lignes croisées, deux lignes croisées battent quatre en ligne, et toute ligne de quatre ou plus bat un carré.</p>
+<p>L’élément spécial apparaît là où vous avez déplacé l’élément. Il reste de la sorte de l’élément d’origine : un spécial ligne rouge s’aligne avec les éléments rouges et compte comme un élément rouge quand il est effacé.</p>
+<div class="example">[[board r r r* r / c m s p]]<span class="arrow">→</span>[[board . . R . / c m s p]]<span class="caption">Quatre en rangée laissent un spécial ligne qui efface sa rangée.</span></div>
+<div class="example">[[board s s c / s s m]]<span class="arrow">→</span>[[board F . c / . . m]]<span class="caption">Un carré de quatre laisse un planeur.</span></div>
+</section>
+<section>
+<h2 id="fire">Déclencher un élément spécial</h2>
+<p>Un élément spécial se déclenche quand il est aligné avec des éléments de sa sorte, quand vous l’échangez avec n’importe quel voisin (pas besoin d’alignement), ou quand l’explosion d’un autre élément spécial l’atteint. Un élément spécial peut en déclencher un autre, en chaîne.</p>
+<ul>
+<li><strong>Spécial ligne</strong> [[piece special-row]] [[piece special-column]] : efface toute sa rangée ou sa colonne, même au-delà des trous du plateau.</li>
+<li><strong>Bombe</strong> [[piece special-burst]] : efface la zone de 3 × 3 autour d’elle.</li>
+<li><strong>Planeur</strong> [[piece special-flyer]] : efface sa case et les quatre cases voisines, puis s’envole et frappe une case de plus. Il vise là où il aide le plus : d’abord les dalles, puis les obstacles demandés, puis les éléments demandés.</li>
+<li><strong>Spécial couleur</strong> [[piece special-colour]] : échangé avec un élément, il efface tous les éléments de la sorte de celui-ci. Déclenché par un alignement ou un autre élément spécial, il efface tous les éléments de sa propre sorte.</li>
+</ul>
+<p>Les éléments spéciaux créés pendant une explosion ne sont pas touchés par elle. Ils restent sur le plateau et peuvent se déclencher plus tard.</p>
+</section>
+<section>
+<h2 id="combos">Les combinaisons</h2>
+<p>Échangez deux éléments spéciaux entre eux et ils se combinent. L’effet est centré sur la case où vous avez déplacé l’élément.</p>
+<table>
+<tr><th>Échange</th><th>Effet</th></tr>
+<tr><td>[[piece special-row]] + [[piece special-column]] Deux spéciaux ligne</td><td>Une rangée entière et une colonne entière</td></tr>
+<tr><td>[[piece special-row]] + [[piece special-burst]] Ligne + bombe</td><td>Trois rangées entières et trois colonnes entières</td></tr>
+<tr><td>[[piece special-burst]] + [[piece special-burst]] Deux bombes</td><td>La zone de 5 × 5 autour</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-row]] Planeur + spécial ligne ou bombe</td><td>Le planeur emporte l’autre élément spécial et le déclenche là où il atterrit</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-flyer]] Deux planeurs</td><td>Une croix là où ils se rencontrent, puis trois planeurs vers trois cases différentes</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-row]] Couleur + spécial ligne ou bombe</td><td>Tous les éléments de la sorte de l’autre élément spécial deviennent cet élément spécial et se déclenchent</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-flyer]] Couleur + planeur</td><td>Tous les éléments de la sorte du planeur deviennent des planeurs; chacun atterrit sur une case différente</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-colour]] Deux spéciaux couleur</td><td>Tout le plateau</td></tr>
+</table>
+<p>Les éléments sous cadenas de la sorte choisie sont libérés par une combinaison couleur, mais ils ne deviennent pas des éléments spéciaux.</p>
+</section>

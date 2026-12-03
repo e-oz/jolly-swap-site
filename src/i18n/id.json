@@ -1,0 +1,32 @@
+{
+ "name": "Bahasa Indonesia",
+ "html_lang": "id",
+ "folder": "id",
+ "read_here": "Baca panduan ini dalam Bahasa Indonesia",
+ "site_name": "Panduan Jolly Swap",
+ "skip": "Langsung ke konten",
+ "language": "Bahasa",
+ "menu": "Halaman panduan",
+ "on_this_page": "Di halaman ini",
+ "previous": "Sebelumnya",
+ "next": "Berikutnya",
+ "download": "Dapatkan Jolly Swap di App Store",
+ "footer": "Jolly Swap gratis diunduh, dengan pembelian dalam aplikasi yang opsional. Tanpa iklan, tanpa pelacakan, tanpa pengumpulan data.",
+ "contact": "Kontak",
+ "seasonal": "Musiman",
+ "season_range": "{start} – {end}",
+ "date": "{d} {m}",
+ "months": ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"],
+ "pages": {
+  "index": {"nav": "Beranda", "title": "Panduan Jolly Swap", "description": "Cara kerja Jolly Swap: mencocokkan keping, keping spesial, booster, penghalang, level, nyawa, koin, toko, dan ke-39 dunia."},
+  "play": {"nav": "Cara bermain", "title": "Cara bermain", "description": "Tukar keping bersebelahan, cocokkan tiga atau lebih, dan selesaikan target level sebelum langkah habis."},
+  "specials": {"nav": "Keping spesial", "title": "Keping spesial", "description": "Keping spesial garis, peledak, penerbang, dan keping spesial warna: cara membuatnya, apa yang dihapusnya, dan cara menggabungkannya."},
+  "boosters": {"nav": "Booster & petunjuk", "title": "Booster dan petunjuk", "description": "Palu, Tukar Bebas, langkah tambahan, petunjuk, Petunjuk Pintar, dan Tiket Petunjuk Pintar."},
+  "board": {"nav": "Papan & penghalang", "title": "Papan dan penghalangnya", "description": "Bentuk papan, lubang, ubin lantai, peti, gembok, penghalang berlapis, dan penghalang besar."},
+  "levels": {"nav": "Level & nyawa", "title": "Level dan nyawa", "description": "Perjalanan level bernomor, level sulit dan super sulit, jumlah langkah, menang, kalah, dan nyawa."},
+  "shop": {"nav": "Koin & toko", "title": "Koin, toko, dan penyimpanan", "description": "Koin, toko, paket, Tiket Petunjuk Pintar, pembelian, penyimpanan di iCloud, pemulihan, dan undangan teman."},
+  "worlds": {"nav": "Dunia", "title": "39 dunia", "description": "Semua dunia Jolly Swap, dunia musiman beserta tanggalnya, dan Tantangan Cahaya Musim Dingin."},
+  "help": {"nav": "Pengaturan & bantuan", "title": "Pengaturan dan bantuan", "description": "Pengaturan, aksesibilitas, perangkat, pertanyaan umum, dan cara menghubungi kami."},
+  "privacy": {"nav": "Privasi", "title": "Kebijakan Privasi", "description": "Jolly Swap tidak mengumpulkan data pribadi: tanpa akun, iklan, analitik, atau pelacakan."}
+ }
+}

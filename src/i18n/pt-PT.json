@@ -1,0 +1,32 @@
+{
+ "name": "Português (Portugal)",
+ "html_lang": "pt-PT",
+ "folder": "pt-pt",
+ "read_here": "Ler este guia em português",
+ "site_name": "Guia do Jolly Swap",
+ "skip": "Saltar para o conteúdo",
+ "language": "Idioma",
+ "menu": "Páginas do guia",
+ "on_this_page": "Nesta página",
+ "previous": "Anterior",
+ "next": "Seguinte",
+ "download": "Descarrega o Jolly Swap na App Store",
+ "footer": "O Jolly Swap é gratuito, com compras opcionais na app. Sem anúncios, sem rastreio, sem recolha de dados.",
+ "contact": "Contacto",
+ "seasonal": "Sazonal",
+ "season_range": "{start} a {end}",
+ "date": "{d} de {m}",
+ "months": ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"],
+ "pages": {
+  "index": {"nav": "Início", "title": "Guia do Jolly Swap", "description": "Como funciona o Jolly Swap: combinações, peças especiais, reforços, obstáculos, níveis, vidas, moedas, a loja e os 39 mundos."},
+  "play": {"nav": "Como jogar", "title": "Como jogar", "description": "Troca peças vizinhas, combina três ou mais e cumpre as metas do nível antes de as jogadas acabarem."},
+  "specials": {"nav": "Peças especiais", "title": "Peças especiais", "description": "Especiais de linha, explosões, voadores e especiais de cor: como se criam, o que eliminam e como se combinam."},
+  "boosters": {"nav": "Reforços e dicas", "title": "Reforços e dicas", "description": "O Martelo, a Troca livre, as jogadas extra, as dicas, a Dica Esperta e o Passe Dica Esperta."},
+  "board": {"nav": "Tabuleiro e obstáculos", "title": "O tabuleiro e os obstáculos", "description": "Formas do tabuleiro, buracos, ladrilhos, caixas, cadeados, obstáculos em camadas e obstáculos grandes."},
+  "levels": {"nav": "Níveis e vidas", "title": "Níveis e vidas", "description": "O percurso numerado, os níveis difíceis e super difíceis, as jogadas, as vitórias, as derrotas e as vidas."},
+  "shop": {"nav": "Moedas e loja", "title": "Moedas, loja e progresso guardado", "description": "Moedas, a loja, os pacotes, o Passe Dica Esperta, as compras, o iCloud, o restauro e os convites a amigos."},
+  "worlds": {"nav": "Mundos", "title": "Os 39 mundos", "description": "Todos os mundos do Jolly Swap, os mundos sazonais e as respetivas datas, e o Desafio Luzes de Inverno."},
+  "help": {"nav": "Definições e ajuda", "title": "Definições e ajuda", "description": "Definições, acessibilidade, dispositivos, perguntas frequentes e como nos contactar."},
+  "privacy": {"nav": "Privacidade", "title": "Política de Privacidade", "description": "O Jolly Swap não recolhe quaisquer dados pessoais: sem contas, anúncios, análises nem rastreio."}
+ }
+}

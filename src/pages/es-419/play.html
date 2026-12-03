@@ -1,0 +1,44 @@
+<p class="lead">Intercambia dos piezas vecinas para hacer una combinación. Cada nivel te pone unas metas y un número de movimientos para cumplirlas.</p>
+<section>
+<h2 id="swap">Intercambiar</h2>
+<p>Desliza una pieza hacia su vecina, o toca dos piezas vecinas una tras otra. Las piezas solo se intercambian con la de arriba, abajo, izquierda o derecha, nunca en diagonal.</p>
+<p>Un intercambio solo cuenta si hace una combinación o mueve una pieza especial. Cualquier otro vuelve atrás, no gasta movimiento y el juego te recuerda que pruebes uno que combine.</p>
+<p>El tablero tiene 7 columnas y 8 filas, menos los huecos que tenga. Toca un obstáculo para ver qué lo rompe.</p>
+<div class="example">[[board r p r r / m c o s]]<span class="arrow">→</span>[[board p r* r* r* / m c o s]]<span class="caption">Al intercambiar la pieza naranja con su vecina roja se juntan tres piezas rojas.</span></div>
+</section>
+<section>
+<h2 id="match">Combinaciones</h2>
+<p>Tres o más piezas iguales en fila o en columna se combinan y desaparecen. Un cuadrado de cuatro, también. Las piezas de arriba caen a los huecos y entran piezas nuevas por arriba.</p>
+<div class="example">[[board m* m* m* / c o s]] [[board p* c / p* c / p* s]] [[board s* s* r / s* s* c]]<span class="caption">Una fila de tres, una columna de tres y un cuadrado de cuatro.</span></div>
+<p>Las combinaciones más grandes dejan una pieza especial: una línea de cuatro, dos líneas que se cruzan, un cuadrado de cuatro y una línea de cinco crean cada una una distinta. Consulta <a href="specials.html">Piezas especiales</a>.</p>
+</section>
+<section>
+<h2 id="cascades">Cascadas</h2>
+<p>Cuando las piezas que caen forman nuevas combinaciones, estas se despejan solas, una oleada tras otra, hasta que el tablero se queda quieto. Las cascadas son gratis: toda la cadena es un solo movimiento y todo lo que despeja cuenta para tus metas.</p>
+</section>
+<section>
+<h2 id="order">Las metas y los movimientos</h2>
+<p>El panel sobre el tablero muestra las metas del nivel y los movimientos que quedan. Las metas pueden pedirte:</p>
+<ul>
+<li><strong>recoger piezas</strong>: una cantidad de uno o dos tipos de pieza, con sus dibujos;</li>
+<li><strong>quitar baldosas</strong>: las baldosas que hay bajo las piezas (consulta <a href="board.html#floor">Baldosas</a>);</li>
+<li><strong>despejar obstáculos</strong>: cajas, candados, obstáculos de capas o un obstáculo grande (consulta <a href="board.html#blockers">Obstáculos</a>).</li>
+</ul>
+<p>Cuenta cada pieza despejada, ya sea por una combinación, una pieza especial, una cascada o un potenciador. Una pieza especial cuenta como pieza de su propio tipo al despejarse.</p>
+<p>Cada movimiento válido gasta un movimiento. Los potenciadores no gastan ninguno. Los contadores solo bajan: cuando una meta llega a cero, está cumplida.</p>
+<p>En la pantalla de juego también verás el número del nivel y los botones de Inicio, Reiniciar y sonido. Bajo el tablero, una línea te recuerda cómo se crean los especiales.</p>
+</section>
+<section>
+<h2 id="end">Ganar y perder</h2>
+<p>Ganas en cuanto cumples todas las metas, aunque sea en tu último movimiento. Los movimientos que te sobran salen disparados por el tablero como rayos de luz. No hay puntuación ni estrellas: el nivel simplemente está superado. La tarjeta que aparece dice “¡Nivel superado!” con la celebración propia del mundo y ofrece Siguiente nivel, Jugar otra vez e Inicio. Mientras la miras, se prepara el siguiente nivel.</p>
+<p>Pierdes si se acaban los movimientos antes de cumplir las metas. La tarjeta ofrece cinco movimientos más a cambio de monedas para que termines (consulta <a href="boosters.html#moves">Movimientos extra</a>), Reintentar e Inicio. Reintentar gasta una vida (consulta <a href="levels.html#lives">Vidas</a>).</p>
+<p>En muy raras ocasiones un tablero termina de otra forma: cuando al mezclar no se encuentra un orden jugable o cuando un movimiento desata una cadena sin fin. Entonces el juego te pide empezar de nuevo.</p>
+</section>
+<section>
+<h2 id="shuffle">Sin movimientos en el tablero</h2>
+<p>Si ningún intercambio puede hacer una combinación, el tablero muestra “No hay combinaciones posibles” y mezcla sus piezas hasta dejarlas en un orden jugable. Mezclar no gasta movimiento y no recoge nada.</p>
+</section>
+<section>
+<h2 id="hints">Pistas</h2>
+<p>Si esperas unos segundos sin mover, el juego resalta una combinación que puedes hacer. Estas pistas son gratis e ilimitadas. Muestran una combinación posible, no necesariamente la mejor. Para un movimiento que lleve a la victoria, usa la <a href="boosters.html#smart-hint">Pista Inteligente</a>.</p>
+</section>

@@ -1,0 +1,33 @@
+{
+ "name": "Français (Canada)",
+ "html_lang": "fr-CA",
+ "folder": "fr-ca",
+ "read_here": "Lire ce guide en français canadien",
+ "site_name": "Guide de Jolly Swap",
+ "skip": "Aller au contenu",
+ "language": "Langue",
+ "menu": "Pages du guide",
+ "on_this_page": "Sur cette page",
+ "previous": "Précédent",
+ "next": "Suivant",
+ "download": "Télécharger Jolly Swap sur l’App Store",
+ "footer": "Jolly Swap est gratuit, avec des achats intégrés facultatifs. Pas de publicité, pas de pistage, aucune donnée collectée.",
+ "contact": "Contact",
+ "seasonal": "De saison",
+ "season_range": "du {start} au {end}",
+ "date": "{d} {m}",
+ "date_first": "1er {m}",
+ "months": ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
+ "pages": {
+  "index": {"nav": "Accueil", "title": "Guide de Jolly Swap", "description": "Comment marche Jolly Swap : alignements, éléments spéciaux, bonus, obstacles, niveaux, vies, pièces, boutique et les 39 mondes."},
+  "play": {"nav": "Comment jouer", "title": "Comment jouer", "description": "Échangez deux éléments voisins, alignez-en trois ou plus et remplissez les objectifs du niveau avant la fin des coups."},
+  "specials": {"nav": "Éléments spéciaux", "title": "Éléments spéciaux", "description": "Spéciaux ligne, bombes, planeurs et spéciaux couleur : comment les créer, ce qu’ils effacent et comment les combiner."},
+  "boosters": {"nav": "Bonus et indices", "title": "Bonus et indices", "description": "Le Maillet, l’Échange libre, les coups en plus, les indices, l’Indice Malin et la Passe Indice Malin."},
+  "board": {"nav": "Plateau et obstacles", "title": "Le plateau et ses obstacles", "description": "Formes de plateau, trous, dalles, caisses, cadenas, obstacles à couches et gros obstacles."},
+  "levels": {"nav": "Niveaux et vies", "title": "Niveaux et vies", "description": "Le parcours numéroté, les niveaux difficiles et très difficiles, les coups, la victoire, la défaite et les vies."},
+  "shop": {"nav": "Pièces et boutique", "title": "Pièces, boutique et sauvegarde", "description": "Les pièces, la boutique, les lots, la Passe Indice Malin, les achats, la sauvegarde iCloud, la restauration et les invitations."},
+  "worlds": {"nav": "Mondes", "title": "Les 39 mondes", "description": "Tous les mondes de Jolly Swap, les mondes de saison et leurs dates, et le Défi Lumières d’Hiver."},
+  "help": {"nav": "Réglages et aide", "title": "Réglages et aide", "description": "Réglages, accessibilité, appareils, questions fréquentes et comment nous contacter."},
+  "privacy": {"nav": "Confidentialité", "title": "Politique de confidentialité", "description": "Jolly Swap ne collecte aucune donnée personnelle : ni compte, ni publicité, ni statistiques, ni pistage."}
+ }
+}

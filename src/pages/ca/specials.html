@@ -1,0 +1,43 @@
+<p class="lead">Les combinacions de més de tres deixen una peça especial. Combina-la o intercanvia-la per activar-la. Intercanvia dues peces especials entre si i es combinen en una cosa més grossa.</p>
+<section>
+<h2 id="make">Com es fa cada peça especial</h2>
+<table>
+<tr><th>Combinació</th><th>Peça especial</th><th>Què elimina</th></tr>
+<tr><td>Quatre en fila</td><td>[[piece special-row]] Peça de línia</td><td>Tota la seva fila</td></tr>
+<tr><td>Quatre en columna</td><td>[[piece special-column]] Peça de línia</td><td>Tota la seva columna</td></tr>
+<tr><td>Dues línies que es creuen, en forma de L o de T</td><td>[[piece special-burst]] Esclat</td><td>La zona de 3 × 3 del seu voltant</td></tr>
+<tr><td>Un quadrat de quatre</td><td>[[piece special-flyer]] Volador</td><td>La seva casella i les quatre veïnes; després vola fins a una altra peça i la colpeja</td></tr>
+<tr><td>Cinc en fila o en columna</td><td>[[piece special-colour]] Peça de color</td><td>Totes les peces d'un tipus</td></tr>
+</table>
+<p>Quan una combinació podria fer més d'una peça especial, guanya la més gran: cinc en línia guanya a dues línies creuades, les línies creuades guanyen a quatre en línia, i qualsevol línia de quatre o més guanya a un quadrat.</p>
+<p>La peça especial apareix on has mogut la peça. Cada peça especial continua sent del seu tipus: una peça de línia vermella es combina amb peces vermelles i compta com una peça vermella quan s'elimina.</p>
+<div class="example">[[board r r r* r / c m s p]]<span class="arrow">→</span>[[board . . R . / c m s p]]<span class="caption">Quatre en fila deixen una peça de línia que elimina la seva fila.</span></div>
+<div class="example">[[board s s c / s s m]]<span class="arrow">→</span>[[board F . c / . . m]]<span class="caption">Un quadrat de quatre deixa un volador.</span></div>
+</section>
+<section>
+<h2 id="fire">Activar una peça especial</h2>
+<p>Una peça especial s'activa quan la combines amb peces del seu tipus, quan l'intercanvies amb qualsevol veïna (sense que calgui combinació) o quan l'esclat d'una altra peça especial l'abasta. Una peça especial pot activar la següent, en cadena.</p>
+<ul>
+<li><strong>Peça de línia</strong> [[piece special-row]] [[piece special-column]]: elimina tota la seva fila o columna, també més enllà dels forats del tauler.</li>
+<li><strong>Esclat</strong> [[piece special-burst]]: elimina la zona de 3 × 3 del seu voltant.</li>
+<li><strong>Volador</strong> [[piece special-flyer]]: elimina la seva casella i les quatre del costat; després surt volant i colpeja una casella més. Apunta on més ajuda: primer a les rajoles, després als obstacles que demanen els objectius i després a les peces que demanen els objectius.</li>
+<li><strong>Peça de color</strong> [[piece special-colour]]: si l'intercanvies amb una peça, elimina totes les peces del tipus d'aquella peça. Si l'activa una combinació o una altra peça especial, elimina totes les peces del seu propi tipus.</li>
+</ul>
+<p>Les peces especials noves que es creen durant un esclat no en reben l'efecte. Es queden al tauler i es poden activar més tard.</p>
+</section>
+<section>
+<h2 id="combos">Combinacions de peces especials</h2>
+<p>Intercanvia dues peces especials entre si i es combinen. L'efecte se centra a la casella on has mogut la peça.</p>
+<table>
+<tr><th>Intercanvi</th><th>Efecte</th></tr>
+<tr><td>[[piece special-row]] + [[piece special-column]] Dues peces de línia</td><td>Una fila sencera i una columna sencera</td></tr>
+<tr><td>[[piece special-row]] + [[piece special-burst]] Línia + esclat</td><td>Tres files senceres i tres columnes senceres</td></tr>
+<tr><td>[[piece special-burst]] + [[piece special-burst]] Dos esclats</td><td>La zona de 5 × 5 del seu voltant</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-row]] Volador + peça de línia o esclat</td><td>El volador s'endú l'altra peça especial i l'activa on aterra</td></tr>
+<tr><td>[[piece special-flyer]] + [[piece special-flyer]] Dos voladors</td><td>Una creu on es troben i després tres voladors cap a tres caselles diferents</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-row]] Color + peça de línia o esclat</td><td>Totes les peces del tipus de l'altra peça especial es converteixen en aquesta peça especial i s'activen</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-flyer]] Color + volador</td><td>Totes les peces del tipus del volador es converteixen en voladors; cadascun aterra en una casella diferent</td></tr>
+<tr><td>[[piece special-colour]] + [[piece special-colour]] Dues peces de color</td><td>Tot el tauler</td></tr>
+</table>
+<p>Una combinació amb una peça de color allibera les peces tancades del tipus triat, però no les converteix en peces especials.</p>
+</section>

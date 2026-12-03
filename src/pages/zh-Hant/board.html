@@ -1,0 +1,34 @@
+<p class="lead">棋盤有各種形狀。有些棋盤的元素下方鋪著要清除的地磚，有些則有擋路的障礙。</p>
+<section>
+<h2 id="shapes">棋盤形狀與空洞</h2>
+<p>棋盤可能有空洞：放不了元素的空隙，讓每個棋盤有自己的形狀。消除無法跨過空洞，元素也不會從空洞掉下去：空洞下方的新元素會從空洞的下緣落下。</p>
+<div class="example">[[board r m # c s / o p c m r / # s o p #]]<span class="caption">邊緣有空洞的棋盤。</span></div>
+<p>直線特殊元素仍會清除整個橫排或直行，越過任何空洞。</p>
+</section>
+<section>
+<h2 id="floor">地磚</h2>
+<div class="row">[[tile floor | 地磚]]</div>
+<p>有些關卡會在元素下方鋪地磚。這時目標會顯示還剩幾塊，要清除每一塊地磚才能過關。</p>
+<p>站在地磚上的元素被清除時，地磚就會清除，不管是靠消除、特殊元素、連鎖還是道具。在地磚上做出特殊元素，或地磚上的障礙被打破時，地磚也會清除。障礙下方的地磚在障礙消失前都不會被清除。</p>
+<div class="example">[[board _c _c* _c* _c* / _r m s o]]<span class="caption">消除這三個元素，會清除它們下方的三塊地磚。</span></div>
+<p>飛行元素會優先瞄準地磚，在這類關卡特別好用。</p>
+</section>
+<section>
+<h2 id="blockers">障礙</h2>
+<p>障礙會占住棋盤的一格。它們無法交換，上方的元素也不會穿過它們落下。目標列出障礙時，每一個都要清除。</p>
+<p>每一波清除中，障礙最多只會被擊中一次，不管同時有多少消除或爆炸波及它。</p>
+<h3 id="crate">箱子</h3>
+<div class="row">[[tile blocker-crate | 箱子]]</div>
+<p>在旁邊消除，或用特殊元素或錘子擊中它。擊中一次就會破掉。</p>
+<h3 id="layers">多層障礙</h3>
+<div class="row">[[tile blocker-wafer-3 | 三層]][[tile blocker-wafer-2 | 兩層]][[tile blocker-wafer-1 | 一層]]</div>
+<p>最多有三層。每次在旁邊消除，或每次被特殊元素或錘子擊中，就少一層。最後一層破掉時，它就消失了。</p>
+<h3 id="lock">鎖</h3>
+<div class="row">[[tile blocker-lock | 鎖]]</div>
+<p>裡面鎖著一個元素。被鎖住的元素無法交換，也不會落下，但仍能和同種元素一起消除。消除它，或用特殊元素或錘子擊中它，就能打開鎖。被釋放的元素會留在棋盤上；打開鎖不算收集到它。</p>
+<h3 id="big">大型障礙</h3>
+<div class="row">[[tile blocker-big-1 | 大型障礙]][[tile blocker-big-2 | 有裂痕]][[tile blocker-big-3 | 快消失了]]</div>
+<p>占住二乘二共四格，並顯示一個數字：還需要擊中幾次。在它任何一格旁邊消除，或用特殊元素或錘子擊中它，數字就減一，每一波最多一次。數字歸零時，四格全部打開。有大型障礙的關卡會要求你清除它。</p>
+<div class="example">[[board r m c s / o G g p / s g g m / c r o s]]<span class="caption">位於棋盤中央的大型障礙。</span></div>
+<p>每個世界的障礙都有自己的畫風：甜點世界有糖果箱和棉花糖堆，其他世界各有各的障礙。在哪裡效果都一樣。</p>
+</section>

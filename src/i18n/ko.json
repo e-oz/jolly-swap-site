@@ -1,0 +1,32 @@
+{
+ "name": "한국어",
+ "html_lang": "ko",
+ "folder": "ko",
+ "read_here": "이 가이드를 한국어로 읽기",
+ "site_name": "Jolly Swap 가이드",
+ "skip": "본문으로 건너뛰기",
+ "language": "언어",
+ "menu": "가이드 페이지",
+ "on_this_page": "이 페이지에서",
+ "previous": "이전",
+ "next": "다음",
+ "download": "App Store에서 Jolly Swap 받기",
+ "footer": "Jolly Swap은 무료로 다운로드할 수 있고, 앱 내 구매는 선택이에요. 광고도, 추적도, 데이터 수집도 없어요.",
+ "contact": "문의",
+ "seasonal": "시즌 한정",
+ "season_range": "{start}~{end}",
+ "date": "{m} {d}일",
+ "months": ["1월", "2월", "3월", "4월", "5월", "6월", "7월", "8월", "9월", "10월", "11월", "12월"],
+ "pages": {
+  "index": {"nav": "홈", "title": "Jolly Swap 가이드", "description": "Jolly Swap 안내: 매치, 특수 조각, 부스터, 장애물, 레벨, 생명, 코인, 상점, 그리고 39개 월드 전부."},
+  "play": {"nav": "플레이 방법", "title": "플레이 방법", "description": "이웃한 조각을 바꿔 3개 이상 맞추고, 이동 횟수가 다 떨어지기 전에 레벨 목표를 끝내세요."},
+  "specials": {"nav": "특수 조각", "title": "특수 조각", "description": "줄 특수 조각, 폭발 조각, 플라이어, 색 특수 조각: 만드는 법, 없애는 범위, 조합."},
+  "boosters": {"nav": "부스터와 힌트", "title": "부스터와 힌트", "description": "망치, 자유 교체, 추가 이동, 힌트, 스마트 힌트, 스마트 힌트 패스."},
+  "board": {"nav": "보드와 장애물", "title": "보드와 장애물", "description": "보드 모양, 구멍, 바닥 타일, 상자, 자물쇠, 겹 장애물, 대형 장애물."},
+  "levels": {"nav": "레벨과 생명", "title": "레벨과 생명", "description": "번호로 이어지는 여정, 어려움과 매우 어려움 레벨, 이동 횟수, 승리, 패배, 생명."},
+  "shop": {"nav": "코인과 상점", "title": "코인, 상점, 저장", "description": "코인, 상점, 묶음, 스마트 힌트 패스, 구매, iCloud 저장과 복원, 친구 초대."},
+  "worlds": {"nav": "월드", "title": "39개 월드", "description": "Jolly Swap의 모든 월드, 시즌 월드와 기간, 그리고 겨울 불빛 챌린지."},
+  "help": {"nav": "설정과 도움말", "title": "설정과 도움말", "description": "설정, 손쉬운 사용, 지원 기기, 자주 묻는 질문, 문의 방법."},
+  "privacy": {"nav": "개인정보", "title": "개인정보 처리방침", "description": "Jolly Swap은 개인 데이터를 수집하지 않아요. 계정, 광고, 분석, 추적이 없어요."}
+ }
+}

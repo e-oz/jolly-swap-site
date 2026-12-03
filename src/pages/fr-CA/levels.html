@@ -1,0 +1,48 @@
+<p class="lead">Jolly Swap est un seul parcours de niveaux numérotés, le même pour tous les joueurs. Vous jouez avec des vies, qui se rechargent avec le temps.</p>
+<section>
+<h2 id="journey">Le parcours</h2>
+<p>L’Accueil affiche le numéro de votre prochain niveau sur le bouton Jouer. Gagnez-le et le numéro suivant apparaît. Un niveau ne compte qu’une fois : rejouer un niveau déjà gagné ne vous fait pas avancer.</p>
+<p>Chaque niveau est inédit : son plateau, sa forme et ses objectifs sont conçus pour ce numéro, et tous les joueurs ont le même. Le monde où vous jouez ne change que l’apparence, jamais le niveau.</p>
+<p>Les niveaux 1 à 5 ne demandent que des éléments. Les dalles à effacer arrivent au niveau 6, les gros obstacles au niveau 15. Les planeurs et les formes de plateau sont là dès le début.</p>
+<p>Le bouton Jouer affiche « Niveau 7 », ou « Continuer le niveau 7 » quand ce niveau est en cours. Pendant qu’un nouveau plateau se prépare, Jouer affiche « Préparation » avec un bouton Annuler.</p>
+</section>
+<section>
+<h2 id="kinds">Niveaux ordinaires, difficiles et très difficiles</h2>
+<p>Les niveaux 1 à 10 sont ordinaires. Ensuite, chaque niveau dont le numéro finit par 5 est difficile et chaque niveau dont le numéro finit par 0 est très difficile. Les flammes sur le bouton Jouer vous annoncent ce qui arrive :</p>
+<ul>
+<li>[[flame]] une flamme : un niveau difficile;</li>
+<li>[[flames2]] deux flammes : un niveau très difficile.</li>
+</ul>
+<p>Les niveaux plus durs en demandent plus et ajoutent des obstacles. À partir du niveau 100, chaque niveau a un coup de moins, deux de moins à partir du niveau 200 et trois de moins à partir du niveau 300.</p>
+</section>
+<section>
+<h2 id="orders">Ce qu’un niveau demande</h2>
+<p>Les objectifs de chaque niveau sont de l’un de ces trois types : récupérer des éléments, effacer les dalles ou briser un gros obstacle. Les types alternent selon un rythme fixe, si bien que le même type ne revient jamais trois fois de suite. Les gros obstacles n’arrivent que dans les niveaux difficiles et très difficiles, et ces niveaux ajoutent souvent des caisses, des cadenas ou des obstacles à couches qu’il faut tous éliminer. Voir <a href="play.html#order">Les objectifs et les coups</a> et <a href="board.html">Le plateau</a>.</p>
+<table>
+<tr><th>Objectif</th><th>Ordinaire</th><th>[[flame]] Difficile</th><th>[[flames2]] Très difficile</th></tr>
+<tr><td>Récupérer des éléments</td><td>Deux sortes, 10–14 de chaque, 17–19 coups</td><td>Deux sortes, 16–20 de chaque, deux obstacles, 22–24 coups</td><td>Deux sortes, 22–26 de chaque, une caisse, un cadenas et deux obstacles à couches, 26–28 coups</td></tr>
+<tr><td>Effacer les dalles</td><td>10–14 dalles, 26–28 coups</td><td>14–18 dalles et une sorte d’élément, 24–26 coups</td><td>16–20 dalles, une sorte d’élément, une caisse et un obstacle à couches, 25–27 coups</td></tr>
+<tr><td>Gros obstacle</td><td>–</td><td>Compteur de 6–8 et une sorte d’élément, 19–21 coups</td><td>Compteur de 8–10, une sorte d’élément et deux caisses, 22–24 coups</td></tr>
+</table>
+<p>Les dalles sont toujours disposées de la même façon sur les moitiés gauche et droite du plateau. Un élément sous cadenas n’est jamais l’un de ceux que demandent les objectifs.</p>
+<p>Chaque niveau peut être gagné dès le départ : le jeu vérifie que chaque plateau a un chemin vers la victoire avant que vous le voyiez. Vos coups peuvent ensuite laisser un plateau impossible à gagner.</p>
+</section>
+<section>
+<h2 id="lives">Les vies</h2>
+<p>[[heart]] Vous avez jusqu’à cinq vies, affichées en haut de l’Accueil et de l’écran de jeu.</p>
+<ul>
+<li>Une vie est utilisée quand vous réessayez un niveau perdu, ou quand vous recommencez un niveau après y avoir joué (un échange, un bonus ou des coups en plus).</li>
+<li>Gagner n’utilise aucune vie, pas plus que rejouer un niveau gagné ou recommencer un plateau auquel vous n’avez pas touché.</li>
+<li>Quitter un niveau pour l’Accueil, ou fermer le jeu, n’utilise aucune vie : le niveau vous attend.</li>
+<li>Une vie revient toutes les 30 minutes, même jeu fermé, jusqu’à ce que vous en ayez de nouveau cinq. Le compteur indique quand arrive la prochaine.</li>
+<li>Sans vie, vous ne pouvez pas commencer de nouvelle tentative, mais vous pouvez finir celle déjà commencée. Le jeu indique dans combien de temps revient la prochaine vie, et propose de recharger les cinq avec des pièces ou d’aller à la boutique.</li>
+<li>Le forfait de départ et le lot de bonus donnent des vies illimitées pendant une ou deux heures; ces durées s’additionnent. Pendant les vies illimitées, le compteur affiche ∞ avec le temps restant, et une tentative commencée pendant ce temps n’utilise aucune vie.</li>
+</ul>
+<p>Les vies sont gardées sur chaque appareil. Un nouvel appareil commence avec cinq vies. Reculer l’horloge de l’appareil relance le compte à rebours de la prochaine vie.</p>
+</section>
+<section>
+<h2 id="retry">Réessayer et quitter un niveau</h2>
+<p>Après une défaite, Réessayer relance le même niveau depuis son premier plateau, avec les mêmes éléments qui tombent dans le même ordre. Recommencer fait la même chose en plein niveau. L’un comme l’autre utilise une vie si vous aviez déjà joué un coup.</p>
+<p>Vous pouvez quitter un niveau pour l’Accueil à tout moment. Le jeu l’enregistre après chaque coup, exactement tel quel, avec ses coups, ses objectifs, les bonus utilisés et les indices, et Jouer le reprend la fois suivante, même après la fermeture de l’app. Sur un autre appareil, ce niveau repart de zéro; si un autre de vos appareils l’a déjà gagné, Jouer passe au suivant.</p>
+<p>Votre numéro de niveau vous suit grâce à iCloud : il est le même sur tous vos appareils. Les joueurs qui ont gagné des niveaux avant l’arrivée du parcours numéroté (avant la version 1.3) commencent un niveau après le nombre de victoires sur cet appareil.</p>
+</section>

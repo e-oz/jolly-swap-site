@@ -1,0 +1,34 @@
+<p class="lead">Les plateaux prennent bien des formes. Certains ont des dalles à effacer sous les éléments, d’autres ont des obstacles qui barrent le chemin.</p>
+<section>
+<h2 id="shapes">Formes de plateau et trous</h2>
+<p>Un plateau peut avoir des trous : des cases où aucun élément ne peut se trouver. Ils donnent sa forme à chaque plateau. Un alignement ne peut pas passer par-dessus un trou, et les éléments ne tombent pas à travers : sous un trou, les nouveaux éléments arrivent par le bord inférieur du trou.</p>
+<div class="example">[[board r m # c s / o p c m r / # s o p #]]<span class="caption">Un plateau avec des trous sur les bords.</span></div>
+<p>Les spéciaux ligne effacent quand même toute leur rangée ou colonne, au-delà des trous.</p>
+</section>
+<section>
+<h2 id="floor">Les dalles</h2>
+<div class="row">[[tile floor | Dalle]]</div>
+<p>Certains niveaux posent des dalles sous les éléments. Les objectifs montrent alors combien il en reste, et le niveau n’est gagné que quand toutes les dalles sont effacées.</p>
+<p>Une dalle s’efface quand l’élément posé dessus est effacé : par un alignement, un élément spécial, une cascade ou un bonus. Elle s’efface aussi quand un élément spécial est créé dessus, et quand un obstacle posé dessus se brise. Une dalle sous un obstacle est protégée tant que l’obstacle est là.</p>
+<div class="example">[[board _c _c* _c* _c* / _r m s o]]<span class="caption">Aligner les trois éléments efface les trois dalles en dessous.</span></div>
+<p>Les planeurs visent d’abord les dalles, ce qui les rend bien utiles dans ces niveaux.</p>
+</section>
+<section>
+<h2 id="blockers">Les obstacles</h2>
+<p>Les obstacles occupent une case du plateau. On ne peut pas les échanger, et les éléments au-dessus ne tombent pas plus bas qu’eux. Quand les objectifs listent des obstacles, il faut tous les éliminer.</p>
+<p>Un obstacle encaisse au plus un coup par vague d’effacement, quel que soit le nombre d’alignements ou d’explosions qui l’atteignent en même temps.</p>
+<h3 id="crate">La caisse</h3>
+<div class="row">[[tile blocker-crate | Caisse]]</div>
+<p>Formez un alignement juste à côté, ou frappez-la avec un élément spécial ou le Maillet. Un coup suffit à la briser.</p>
+<h3 id="layers">L’obstacle à couches</h3>
+<div class="row">[[tile blocker-wafer-3 | Trois couches]][[tile blocker-wafer-2 | Deux]][[tile blocker-wafer-1 | Une]]</div>
+<p>Il a jusqu’à trois couches. Chaque alignement juste à côté, ou chaque coup d’un élément spécial ou du Maillet, enlève une couche. Il disparaît quand sa dernière couche se brise.</p>
+<h3 id="lock">Le cadenas</h3>
+<div class="row">[[tile blocker-lock | Cadenas]]</div>
+<p>Il retient un élément. L’élément sous cadenas ne peut pas être échangé et ne tombe pas, mais il s’aligne quand même avec les éléments de sa sorte. Alignez-le, ou frappez-le avec un élément spécial ou le Maillet, pour ouvrir le cadenas. L’élément libéré reste sur le plateau; ouvrir un cadenas ne compte pas comme le récupérer.</p>
+<h3 id="big">Le gros obstacle</h3>
+<div class="row">[[tile blocker-big-1 | Gros obstacle]][[tile blocker-big-2 | Abîmé]][[tile blocker-big-3 | Presque détruit]]</div>
+<p>Il couvre quatre cases, deux sur deux, et affiche un nombre : les coups qu’il doit encore encaisser. Chaque alignement à côté de l’une de ses cases, et chaque coup d’un élément spécial ou du Maillet sur lui, fait baisser ce nombre de un, au plus une fois par vague. Arrivé à zéro, il libère ses quatre cases. Les niveaux avec un gros obstacle vous demandent de l’éliminer.</p>
+<div class="example">[[board r m c s / o G g p / s g g m / c r o s]]<span class="caption">Un gros obstacle au milieu du plateau.</span></div>
+<p>Chaque monde dessine ses obstacles dans son propre style : Friandises a des caisses de bonbons et une pile de guimauves, les autres mondes ont les leurs. Ils marchent partout de la même façon.</p>
+</section>

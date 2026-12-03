@@ -1,0 +1,34 @@
+<p class="lead">Los tableros tienen muchas formas. Algunos tienen baldosas que quitar bajo las piezas y otros tienen obstáculos que estorban.</p>
+<section>
+<h2 id="shapes">Formas del tablero y huecos</h2>
+<p>Un tablero puede tener huecos: espacios donde no cabe ninguna pieza. Dan a cada tablero su forma. Una combinación no puede cruzar un hueco y las piezas no caen a través de él: bajo un hueco, las piezas nuevas entran por su borde inferior.</p>
+<div class="example">[[board r m # c s / o p c m r / # s o p #]]<span class="caption">Un tablero con huecos en los bordes.</span></div>
+<p>Los especiales de línea siguen despejando toda su fila o columna, más allá de cualquier hueco.</p>
+</section>
+<section>
+<h2 id="floor">Baldosas</h2>
+<div class="row">[[tile floor | Baldosa]]</div>
+<p>Algunos niveles ponen baldosas bajo las piezas. Las metas muestran cuántas quedan y solo ganas el nivel cuando las quitas todas.</p>
+<p>Una baldosa se quita cuando se despeja la pieza que tiene encima: con una combinación, un especial, una cascada o un potenciador. También se quita cuando se crea una pieza especial sobre ella y cuando se rompe un obstáculo que tiene encima. Una baldosa bajo un obstáculo está a salvo hasta que el obstáculo desaparece.</p>
+<div class="example">[[board _c _c* _c* _c* / _r m s o]]<span class="caption">Al combinar las tres piezas se quitan las tres baldosas que tienen debajo.</span></div>
+<p>Los voladores apuntan primero a las baldosas, así que son muy útiles en estos niveles.</p>
+</section>
+<section>
+<h2 id="blockers">Obstáculos</h2>
+<p>Los obstáculos ocupan una casilla del tablero. No se pueden intercambiar y las piezas de arriba no caen más allá de ellos. Cuando las metas piden obstáculos, hay que quitarlos todos.</p>
+<p>Un obstáculo recibe como mucho un golpe por oleada, por muchas combinaciones o explosiones que lo alcancen a la vez.</p>
+<h3 id="crate">Caja</h3>
+<div class="row">[[tile blocker-crate | Caja]]</div>
+<p>Haz una combinación a su lado o golpéala con un especial o el Mazo. Un golpe la rompe.</p>
+<h3 id="layers">Obstáculo de capas</h3>
+<div class="row">[[tile blocker-wafer-3 | Tres capas]][[tile blocker-wafer-2 | Dos]][[tile blocker-wafer-1 | Una]]</div>
+<p>Tiene hasta tres capas. Cada combinación a su lado, o cada golpe de un especial o del Mazo, le quita una capa. Desaparece cuando se rompe la última.</p>
+<h3 id="lock">Candado</h3>
+<div class="row">[[tile blocker-lock | Candado]]</div>
+<p>Encierra una pieza. La pieza encerrada no se puede intercambiar ni cae, pero sigue combinando con piezas de su tipo. Combínala, o golpéala con un especial o el Mazo, para abrir el candado. La pieza liberada se queda en el tablero; abrir un candado no cuenta como recogerla.</p>
+<h3 id="big">Obstáculo grande</h3>
+<div class="row">[[tile blocker-big-1 | Obstáculo grande]][[tile blocker-big-2 | Gastado]][[tile blocker-big-3 | Casi roto]]</div>
+<p>Ocupa cuatro casillas, dos por dos, y muestra un número: los golpes que aún necesita. Cada combinación junto a cualquiera de sus casillas, y cada golpe de un especial o del Mazo, le resta uno, como mucho una vez por oleada. Al llegar a cero, se abren las cuatro casillas. Los niveles con un obstáculo grande te piden quitarlo.</p>
+<div class="example">[[board r m c s / o G g p / s g g m / c r o s]]<span class="caption">Un obstáculo grande en el centro del tablero.</span></div>
+<p>Cada mundo dibuja sus obstáculos a su estilo: Dulces tiene cajas de caramelo y una torre de nubes, y los demás mundos tienen los suyos. Funcionan igual en todos.</p>
+</section>
