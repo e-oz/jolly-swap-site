@@ -43,7 +43,10 @@ def main(game: Path) -> None:
     collections = {c["id"]: c for c in catalogue["collections"]}
     appearances = {a["id"]: a for a in catalogue["appearances"]}
     themes = catalogue["themes"]
-    order = [t for t in themes if t.get("season")][::-1] + [t for t in themes if not t.get("season")]
+    # Home's carousel order: the yearly seasons, the last-listed first; the event worlds in catalogue (calendar) order;
+    # then the regular worlds.
+    order = ([t for t in themes if t.get("seasonDates")][::-1] + [t for t in themes if t.get("eventDates")]
+             + [t for t in themes if not t.get("season")])
 
     worlds = []
     for theme in order:
@@ -59,6 +62,7 @@ def main(game: Path) -> None:
         worlds.append({
             "id": theme["id"],
             "title": translations(strings, theme["title"]),
+            "kind": "season" if dates else "event" if theme.get("eventDates") else "regular",
             "season": [dates["from"], dates["through"]] if dates else None,
             "items": items,
         })
