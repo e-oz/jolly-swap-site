@@ -20,6 +20,7 @@
    "th": "คืนข้ามปี",
    "zh-Hant": "跨年夜"
   },
+  "kind": "season",
   "season": [
    "12-26",
    "01-07"
@@ -180,6 +181,7 @@
    "th": "สนุกน้ำหน้าร้อน",
    "zh-Hant": "夏日戲水"
   },
+  "kind": "season",
   "season": [
    "06-01",
    "08-31"
@@ -340,6 +342,7 @@
    "th": "ตามล่าหาไข่",
    "zh-Hant": "春日尋蛋"
   },
+  "kind": "season",
   "season": [
    "03-15",
    "04-30"
@@ -500,6 +503,7 @@
    "th": "หัวใจ",
    "zh-Hant": "愛心"
   },
+  "kind": "season",
   "season": [
    "01-24",
    "02-24"
@@ -660,6 +664,7 @@
    "th": "ฮาโลวีน",
    "zh-Hant": "萬聖節"
   },
+  "kind": "season",
   "season": [
    "10-01",
    "11-12"
@@ -820,6 +825,7 @@
    "th": "แสงไฟฤดูหนาว",
    "zh-Hant": "冬日之光"
   },
+  "kind": "season",
   "season": [
    "11-01",
    "01-31"
@@ -960,6 +966,5062 @@
   ]
  },
  {
+  "id": "viking-fire-festival",
+  "title": {
+   "en": "Viking Fire Festival",
+   "ca": "Festa Vikinga del Foc",
+   "de": "Wikinger-Feuerfest",
+   "es": "Fiesta Vikinga del Fuego",
+   "es-419": "Fiesta Vikinga del Fuego",
+   "fr": "Fête Viking du Feu",
+   "fr-CA": "Fête Viking du Feu",
+   "id": "Festival Api Viking",
+   "it": "Festa Vichinga del Fuoco",
+   "ja": "ヴァイキングの火祭り",
+   "ko": "바이킹 불 축제",
+   "nl": "Vikingvuurfeest",
+   "pl": "Wikińskie Święto Ognia",
+   "pt-BR": "Festa Viking do Fogo",
+   "pt-PT": "Festival Viking do Fogo",
+   "th": "เทศกาลไฟไวกิ้ง",
+   "zh-Hant": "維京火祭"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "viking-fire-festival-1.webp",
+    "name": {
+     "en": "Shield",
+     "ca": "Escut",
+     "de": "Schild",
+     "es": "Escudo",
+     "es-419": "Escudo",
+     "fr": "Bouclier",
+     "fr-CA": "Bouclier",
+     "id": "Perisai",
+     "it": "Scudo",
+     "ja": "盾",
+     "ko": "방패",
+     "nl": "Schild",
+     "pl": "Tarcza",
+     "pt-BR": "Escudo",
+     "pt-PT": "Escudo",
+     "th": "โล่",
+     "zh-Hant": "盾牌"
+    }
+   },
+   {
+    "file": "viking-fire-festival-2.webp",
+    "name": {
+     "en": "Torch",
+     "ca": "Torxa",
+     "de": "Fackel",
+     "es": "Antorcha",
+     "es-419": "Antorcha",
+     "fr": "Torche",
+     "fr-CA": "Torche",
+     "id": "Obor",
+     "it": "Fiaccola",
+     "ja": "たいまつ",
+     "ko": "횃불",
+     "nl": "Fakkel",
+     "pl": "Pochodnia",
+     "pt-BR": "Tocha",
+     "pt-PT": "Archote",
+     "th": "คบเพลิง",
+     "zh-Hant": "火炬"
+    }
+   },
+   {
+    "file": "viking-fire-festival-3.webp",
+    "name": {
+     "en": "Winged helmet",
+     "ca": "Casc alat",
+     "de": "Flügelhelm",
+     "es": "Casco alado",
+     "es-419": "Casco alado",
+     "fr": "Casque ailé",
+     "fr-CA": "Casque ailé",
+     "id": "Helm bersayap",
+     "it": "Elmo alato",
+     "ja": "翼のかぶと",
+     "ko": "날개 투구",
+     "nl": "Gevleugelde helm",
+     "pl": "Skrzydlaty hełm",
+     "pt-BR": "Elmo alado",
+     "pt-PT": "Elmo alado",
+     "th": "หมวกเกราะมีปีก",
+     "zh-Hant": "翼盔"
+    }
+   },
+   {
+    "file": "viking-fire-festival-4.webp",
+    "name": {
+     "en": "Horn",
+     "ca": "Banya",
+     "de": "Trinkhorn",
+     "es": "Cuerno",
+     "es-419": "Cuerno",
+     "fr": "Corne",
+     "fr-CA": "Corne",
+     "id": "Tanduk",
+     "it": "Corno",
+     "ja": "角笛",
+     "ko": "뿔피리",
+     "nl": "Drinkhoorn",
+     "pl": "Róg",
+     "pt-BR": "Chifre",
+     "pt-PT": "Corno",
+     "th": "แตรเขาสัตว์",
+     "zh-Hant": "號角"
+    }
+   },
+   {
+    "file": "viking-fire-festival-5.webp",
+    "name": {
+     "en": "Brooch",
+     "ca": "Fermall",
+     "de": "Fibel",
+     "es": "Broche",
+     "es-419": "Broche",
+     "fr": "Broche",
+     "fr-CA": "Broche",
+     "id": "Bros",
+     "it": "Spilla",
+     "ja": "ブローチ",
+     "ko": "브로치",
+     "nl": "Mantelspeld",
+     "pl": "Zapinka",
+     "pt-BR": "Broche",
+     "pt-PT": "Broche",
+     "th": "เข็มกลัด",
+     "zh-Hant": "胸針"
+    }
+   },
+   {
+    "file": "viking-fire-festival-6.webp",
+    "name": {
+     "en": "Dragon prow",
+     "ca": "Proa de drac",
+     "de": "Drachenbug",
+     "es": "Proa de dragón",
+     "es-419": "Proa de dragón",
+     "fr": "Proue de dragon",
+     "fr-CA": "Proue de dragon",
+     "id": "Haluan naga",
+     "it": "Prua a drago",
+     "ja": "竜頭の船首",
+     "ko": "용머리 뱃머리",
+     "nl": "Drakenboeg",
+     "pl": "Smoczy dziób",
+     "pt-BR": "Proa de dragão",
+     "pt-PT": "Proa de dragão",
+     "th": "หัวเรือมังกร",
+     "zh-Hant": "龍首船頭"
+    }
+   }
+  ]
+ },
+ {
+  "id": "rio-carnival",
+  "title": {
+   "en": "Rio Carnival",
+   "ca": "Carnaval de Rio",
+   "de": "Karneval in Rio",
+   "es": "Carnaval de Río",
+   "es-419": "Carnaval de Río",
+   "fr": "Carnaval de Rio",
+   "fr-CA": "Carnaval de Rio",
+   "id": "Karnaval Rio",
+   "it": "Carnevale di Rio",
+   "ja": "リオのカーニバル",
+   "ko": "리우 카니발",
+   "nl": "Carnaval van Rio",
+   "pl": "Karnawał w Rio",
+   "pt-BR": "Carnaval do Rio",
+   "pt-PT": "Carnaval do Rio",
+   "th": "คาร์นิวัลริโอ",
+   "zh-Hant": "里約嘉年華"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "rio-carnival-1.webp",
+    "name": {
+     "en": "Maraca",
+     "ca": "Maraca",
+     "de": "Maraca",
+     "es": "Maraca",
+     "es-419": "Maraca",
+     "fr": "Maraca",
+     "fr-CA": "Maraca",
+     "id": "Marakas",
+     "it": "Maraca",
+     "ja": "マラカス",
+     "ko": "마라카스",
+     "nl": "Maraca",
+     "pl": "Marakas",
+     "pt-BR": "Maraca",
+     "pt-PT": "Maraca",
+     "th": "มาราคัส",
+     "zh-Hant": "沙鈴"
+    }
+   },
+   {
+    "file": "rio-carnival-2.webp",
+    "name": {
+     "en": "Feather headdress",
+     "ca": "Tocat de plomes",
+     "de": "Federkopfschmuck",
+     "es": "Tocado de plumas",
+     "es-419": "Penacho de plumas",
+     "fr": "Coiffe à plumes",
+     "fr-CA": "Coiffe à plumes",
+     "id": "Hiasan kepala bulu",
+     "it": "Copricapo di piume",
+     "ja": "羽根飾り",
+     "ko": "깃털 머리장식",
+     "nl": "Verentooi",
+     "pl": "Pióropusz",
+     "pt-BR": "Cocar de penas",
+     "pt-PT": "Cocar de penas",
+     "th": "มงกุฎขนนก",
+     "zh-Hant": "羽毛頭飾"
+    }
+   },
+   {
+    "file": "rio-carnival-3.webp",
+    "name": {
+     "en": "Sequinned mask",
+     "ca": "Màscara de lluentons",
+     "de": "Paillettenmaske",
+     "es": "Máscara de lentejuelas",
+     "es-419": "Máscara de lentejuelas",
+     "fr": "Masque à paillettes",
+     "fr-CA": "Masque à paillettes",
+     "id": "Topeng payet",
+     "it": "Maschera di paillettes",
+     "ja": "スパンコールの仮面",
+     "ko": "스팽글 가면",
+     "nl": "Pailletmasker",
+     "pl": "Maska z cekinami",
+     "pt-BR": "Máscara de paetês",
+     "pt-PT": "Máscara de lantejoulas",
+     "th": "หน้ากากเลื่อม",
+     "zh-Hant": "亮片面具"
+    }
+   },
+   {
+    "file": "rio-carnival-4.webp",
+    "name": {
+     "en": "Snare drum",
+     "ca": "Caixa clara",
+     "de": "Snaredrum",
+     "es": "Caja clara",
+     "es-419": "Tarola",
+     "fr": "Caisse claire",
+     "fr-CA": "Caisse claire",
+     "id": "Snare drum",
+     "it": "Rullante",
+     "ja": "スネアドラム",
+     "ko": "스네어 드럼",
+     "nl": "Snaredrum",
+     "pl": "Werbel",
+     "pt-BR": "Tarol",
+     "pt-PT": "Tarola",
+     "th": "กลองสแนร์",
+     "zh-Hant": "響弦鼓"
+    }
+   },
+   {
+    "file": "rio-carnival-5.webp",
+    "name": {
+     "en": "Tambourine",
+     "ca": "Pandereta",
+     "de": "Tamburin",
+     "es": "Pandereta",
+     "es-419": "Pandero",
+     "fr": "Tambourin",
+     "fr-CA": "Tambourin",
+     "id": "Rebana",
+     "it": "Tamburello",
+     "ja": "タンバリン",
+     "ko": "탬버린",
+     "nl": "Tamboerijn",
+     "pl": "Tamburyn",
+     "pt-BR": "Pandeiro",
+     "pt-PT": "Pandeiro",
+     "th": "แทมบูรีน",
+     "zh-Hant": "鈴鼓"
+    }
+   },
+   {
+    "file": "rio-carnival-6.webp",
+    "name": {
+     "en": "Agogô bell",
+     "ca": "Agogó",
+     "de": "Agogô-Glocke",
+     "es": "Agogó",
+     "es-419": "Agogó",
+     "fr": "Agogô",
+     "fr-CA": "Agogô",
+     "id": "Lonceng agogô",
+     "it": "Agogô",
+     "ja": "アゴゴ",
+     "ko": "아고고 벨",
+     "nl": "Agogôbel",
+     "pl": "Dzwonek agogô",
+     "pt-BR": "Agogô",
+     "pt-PT": "Agogô",
+     "th": "ระฆังอะโกโก",
+     "zh-Hant": "阿哥哥鈴"
+    }
+   }
+  ]
+ },
+ {
+  "id": "doll-festival",
+  "title": {
+   "en": "Doll Festival",
+   "ca": "Festa de les Nines",
+   "de": "Puppenfest",
+   "es": "Fiesta de las Muñecas",
+   "es-419": "Festival de las Muñecas",
+   "fr": "Fête des Poupées",
+   "fr-CA": "Fête des Poupées",
+   "id": "Festival Boneka",
+   "it": "Festa delle Bambole",
+   "ja": "ひなまつり",
+   "ko": "인형 축제",
+   "nl": "Poppenfeest",
+   "pl": "Święto Lalek",
+   "pt-BR": "Festival das Bonecas",
+   "pt-PT": "Festival das Bonecas",
+   "th": "เทศกาลตุ๊กตา",
+   "zh-Hant": "女兒節"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "doll-festival-1.webp",
+    "name": {
+     "en": "Hand drum",
+     "ca": "Tambor de mà",
+     "de": "Handtrommel",
+     "es": "Tambor de mano",
+     "es-419": "Tambor de mano",
+     "fr": "Tambour à main",
+     "fr-CA": "Tambour à main",
+     "id": "Gendang tangan",
+     "it": "Tamburello",
+     "ja": "鼓",
+     "ko": "손북",
+     "nl": "Handtrommel",
+     "pl": "Bębenek ręczny",
+     "pt-BR": "Tambor de mão",
+     "pt-PT": "Tambor de mão",
+     "th": "กลองมือ",
+     "zh-Hant": "手鼓"
+    }
+   },
+   {
+    "file": "doll-festival-2.webp",
+    "name": {
+     "en": "Gold screen",
+     "ca": "Paravent daurat",
+     "de": "Goldener Wandschirm",
+     "es": "Biombo dorado",
+     "es-419": "Biombo dorado",
+     "fr": "Paravent doré",
+     "fr-CA": "Paravent doré",
+     "id": "Sekat emas",
+     "it": "Paravento dorato",
+     "ja": "金屏風",
+     "ko": "금병풍",
+     "nl": "Gouden kamerscherm",
+     "pl": "Złoty parawan",
+     "pt-BR": "Biombo dourado",
+     "pt-PT": "Biombo dourado",
+     "th": "ฉากทอง",
+     "zh-Hant": "金屏風"
+    }
+   },
+   {
+    "file": "doll-festival-3.webp",
+    "name": {
+     "en": "Lacquer shell",
+     "ca": "Petxina lacada",
+     "de": "Lackmuschel",
+     "es": "Concha lacada",
+     "es-419": "Concha laqueada",
+     "fr": "Coquillage laqué",
+     "fr-CA": "Coquillage laqué",
+     "id": "Kerang pernis",
+     "it": "Conchiglia laccata",
+     "ja": "漆塗りの貝",
+     "ko": "옻칠 조개",
+     "nl": "Gelakte schelp",
+     "pl": "Lakierowana muszla",
+     "pt-BR": "Concha laqueada",
+     "pt-PT": "Concha lacada",
+     "th": "เปลือกหอยลงรัก",
+     "zh-Hant": "漆繪貝殼"
+    }
+   },
+   {
+    "file": "doll-festival-4.webp",
+    "name": {
+     "en": "Court doll",
+     "ca": "Nina de cort",
+     "de": "Hofpuppe",
+     "es": "Muñeca de corte",
+     "es-419": "Muñeca de corte",
+     "fr": "Poupée de cour",
+     "fr-CA": "Poupée de cour",
+     "id": "Boneka istana",
+     "it": "Bambola di corte",
+     "ja": "ひな人形",
+     "ko": "궁중 인형",
+     "nl": "Hofpop",
+     "pl": "Dworska lalka",
+     "pt-BR": "Boneca da corte",
+     "pt-PT": "Boneca da corte",
+     "th": "ตุ๊กตาราชสำนัก",
+     "zh-Hant": "宮廷人偶"
+    }
+   },
+   {
+    "file": "doll-festival-5.webp",
+    "name": {
+     "en": "Stand lamp",
+     "ca": "Llum de peu",
+     "de": "Standlaterne",
+     "es": "Lámpara de pie",
+     "es-419": "Lámpara de pie",
+     "fr": "Lampe sur pied",
+     "fr-CA": "Lampe sur pied",
+     "id": "Lampu berdiri",
+     "it": "Lampada a stelo",
+     "ja": "ぼんぼり",
+     "ko": "스탠드 등",
+     "nl": "Staande lamp",
+     "pl": "Lampa stojąca",
+     "pt-BR": "Luminária de pé",
+     "pt-PT": "Candeeiro de pé",
+     "th": "โคมตั้ง",
+     "zh-Hant": "座燈"
+    }
+   },
+   {
+    "file": "doll-festival-6.webp",
+    "name": {
+     "en": "Mandarin bonsai",
+     "ca": "Bonsai de mandariner",
+     "de": "Mandarinen-Bonsai",
+     "es": "Bonsái de mandarino",
+     "es-419": "Bonsái de mandarina",
+     "fr": "Bonsaï mandarinier",
+     "fr-CA": "Bonsaï mandarinier",
+     "id": "Bonsai jeruk",
+     "it": "Bonsai di mandarino",
+     "ja": "橘の盆栽",
+     "ko": "귤나무 분재",
+     "nl": "Mandarijnbonsai",
+     "pl": "Bonsai mandarynki",
+     "pt-BR": "Bonsai de tangerina",
+     "pt-PT": "Bonsai de tangerina",
+     "th": "บอนไซส้ม",
+     "zh-Hant": "柑橘盆景"
+    }
+   }
+  ]
+ },
+ {
+  "id": "fallas",
+  "title": {
+   "en": "Fallas",
+   "ca": "Falles",
+   "de": "Fallas",
+   "es": "Fallas",
+   "es-419": "Fallas",
+   "fr": "Fallas",
+   "fr-CA": "Fallas",
+   "id": "Fallas",
+   "it": "Fallas",
+   "ja": "バレンシアの火祭り",
+   "ko": "파야스 축제",
+   "nl": "Fallas",
+   "pl": "Fallas",
+   "pt-BR": "Fallas",
+   "pt-PT": "Fallas",
+   "th": "เทศกาลฟายาส",
+   "zh-Hant": "法雅節"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "fallas-1.webp",
+    "name": {
+     "en": "Firecrackers",
+     "ca": "Petards",
+     "de": "Knallkörper",
+     "es": "Petardos",
+     "es-419": "Cohetes",
+     "fr": "Pétards",
+     "fr-CA": "Pétards",
+     "id": "Petasan",
+     "it": "Petardi",
+     "ja": "爆竹",
+     "ko": "폭죽",
+     "nl": "Rotjes",
+     "pl": "Petardy",
+     "pt-BR": "Bombinhas",
+     "pt-PT": "Petardos",
+     "th": "ประทัด",
+     "zh-Hant": "鞭炮"
+    }
+   },
+   {
+    "file": "fallas-2.webp",
+    "name": {
+     "en": "Orange",
+     "ca": "Taronja",
+     "de": "Orange",
+     "es": "Naranja",
+     "es-419": "Naranja",
+     "fr": "Orange",
+     "fr-CA": "Orange",
+     "id": "Jeruk",
+     "it": "Arancia",
+     "ja": "オレンジ",
+     "ko": "오렌지",
+     "nl": "Sinaasappel",
+     "pl": "Pomarańcza",
+     "pt-BR": "Laranja",
+     "pt-PT": "Laranja",
+     "th": "ส้ม",
+     "zh-Hant": "柳橙"
+    }
+   },
+   {
+    "file": "fallas-3.webp",
+    "name": {
+     "en": "Ceramic jug",
+     "ca": "Gerra de ceràmica",
+     "de": "Keramikkrug",
+     "es": "Jarra de cerámica",
+     "es-419": "Jarra de cerámica",
+     "fr": "Pichet en céramique",
+     "fr-CA": "Pichet en céramique",
+     "id": "Kendi keramik",
+     "it": "Brocca di ceramica",
+     "ja": "陶器の水差し",
+     "ko": "도자기 주전자",
+     "nl": "Keramieken kan",
+     "pl": "Ceramiczny dzban",
+     "pt-BR": "Jarra de cerâmica",
+     "pt-PT": "Jarro de cerâmica",
+     "th": "เหยือกเซรามิก",
+     "zh-Hant": "陶壺"
+    }
+   },
+   {
+    "file": "fallas-4.webp",
+    "name": {
+     "en": "Festival drum",
+     "ca": "Tabal de festa",
+     "de": "Festtrommel",
+     "es": "Tambor de fiesta",
+     "es-419": "Tambor de fiesta",
+     "fr": "Tambour de fête",
+     "fr-CA": "Tambour de fête",
+     "id": "Gendang festival",
+     "it": "Tamburo di festa",
+     "ja": "祭り太鼓",
+     "ko": "축제 북",
+     "nl": "Feesttrom",
+     "pl": "Bęben świąteczny",
+     "pt-BR": "Tambor de festa",
+     "pt-PT": "Tambor de festa",
+     "th": "กลองงานเทศกาล",
+     "zh-Hant": "節慶鼓"
+    }
+   },
+   {
+    "file": "fallas-5.webp",
+    "name": {
+     "en": "Castanets",
+     "ca": "Castanyoles",
+     "de": "Kastagnetten",
+     "es": "Castañuelas",
+     "es-419": "Castañuelas",
+     "fr": "Castagnettes",
+     "fr-CA": "Castagnettes",
+     "id": "Kastanyet",
+     "it": "Nacchere",
+     "ja": "カスタネット",
+     "ko": "캐스터네츠",
+     "nl": "Castagnetten",
+     "pl": "Kastaniety",
+     "pt-BR": "Castanholas",
+     "pt-PT": "Castanholas",
+     "th": "คาสทาเนต",
+     "zh-Hant": "響板"
+    }
+   },
+   {
+    "file": "fallas-6.webp",
+    "name": {
+     "en": "Fan",
+     "ca": "Ventall",
+     "de": "Fächer",
+     "es": "Abanico",
+     "es-419": "Abanico",
+     "fr": "Éventail",
+     "fr-CA": "Éventail",
+     "id": "Kipas",
+     "it": "Ventaglio",
+     "ja": "扇",
+     "ko": "부채",
+     "nl": "Waaier",
+     "pl": "Wachlarz",
+     "pt-BR": "Leque",
+     "pt-PT": "Leque",
+     "th": "พัด",
+     "zh-Hant": "扇子"
+    }
+   }
+  ]
+ },
+ {
+  "id": "shamrock-parade",
+  "title": {
+   "en": "Shamrock Parade",
+   "ca": "Desfilada del Trèvol",
+   "de": "Kleeblattparade",
+   "es": "Desfile del Trébol",
+   "es-419": "Desfile del Trébol",
+   "fr": "Défilé du Trèfle",
+   "fr-CA": "Défilé du Trèfle",
+   "id": "Parade Semanggi",
+   "it": "Parata del Trifoglio",
+   "ja": "シャムロックパレード",
+   "ko": "클로버 퍼레이드",
+   "nl": "Klaverparade",
+   "pl": "Parada Koniczyny",
+   "pt-BR": "Desfile do Trevo",
+   "pt-PT": "Desfile do Trevo",
+   "th": "ขบวนแห่แชมร็อก",
+   "zh-Hant": "三葉草遊行"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "shamrock-parade-1.webp",
+    "name": {
+     "en": "Tweed cap",
+     "ca": "Gorra de tweed",
+     "de": "Tweedmütze",
+     "es": "Gorra de tweed",
+     "es-419": "Boina de tweed",
+     "fr": "Casquette en tweed",
+     "fr-CA": "Casquette en tweed",
+     "id": "Topi tweed",
+     "it": "Coppola di tweed",
+     "ja": "ツイードの帽子",
+     "ko": "트위드 모자",
+     "nl": "Tweedpet",
+     "pl": "Tweedowy kaszkiet",
+     "pt-BR": "Boina de tweed",
+     "pt-PT": "Boina de tweed",
+     "th": "หมวกทวีด",
+     "zh-Hant": "粗呢帽"
+    }
+   },
+   {
+    "file": "shamrock-parade-2.webp",
+    "name": {
+     "en": "Golden harp",
+     "ca": "Arpa daurada",
+     "de": "Goldene Harfe",
+     "es": "Arpa dorada",
+     "es-419": "Arpa dorada",
+     "fr": "Harpe dorée",
+     "fr-CA": "Harpe dorée",
+     "id": "Harpa emas",
+     "it": "Arpa dorata",
+     "ja": "金のハープ",
+     "ko": "황금 하프",
+     "nl": "Gouden harp",
+     "pl": "Złota harfa",
+     "pt-BR": "Harpa dourada",
+     "pt-PT": "Harpa dourada",
+     "th": "พิณทองคำ",
+     "zh-Hant": "金豎琴"
+    }
+   },
+   {
+    "file": "shamrock-parade-3.webp",
+    "name": {
+     "en": "Bodhrán",
+     "ca": "Bodhrán",
+     "de": "Bodhrán",
+     "es": "Bodhrán",
+     "es-419": "Bodhrán",
+     "fr": "Bodhrán",
+     "fr-CA": "Bodhrán",
+     "id": "Bodhrán",
+     "it": "Bodhrán",
+     "ja": "バウロン",
+     "ko": "보란",
+     "nl": "Bodhrán",
+     "pl": "Bodhrán",
+     "pt-BR": "Bodhrán",
+     "pt-PT": "Bodhrán",
+     "th": "กลองโบรัน",
+     "zh-Hant": "寶思蘭鼓"
+    }
+   },
+   {
+    "file": "shamrock-parade-4.webp",
+    "name": {
+     "en": "Celtic book",
+     "ca": "Llibre celta",
+     "de": "Keltisches Buch",
+     "es": "Libro celta",
+     "es-419": "Libro celta",
+     "fr": "Livre celte",
+     "fr-CA": "Livre celte",
+     "id": "Buku Kelt",
+     "it": "Libro celtico",
+     "ja": "ケルトの写本",
+     "ko": "켈트 책",
+     "nl": "Keltisch boek",
+     "pl": "Celtycka księga",
+     "pt-BR": "Livro celta",
+     "pt-PT": "Livro celta",
+     "th": "หนังสือเคลต์",
+     "zh-Hant": "凱爾特古書"
+    }
+   },
+   {
+    "file": "shamrock-parade-5.webp",
+    "name": {
+     "en": "Triskele medallion",
+     "ca": "Medalló trisquel",
+     "de": "Triskele-Medaillon",
+     "es": "Medallón trisquel",
+     "es-419": "Medallón trisquel",
+     "fr": "Médaillon triskèle",
+     "fr-CA": "Médaillon triskèle",
+     "id": "Medali triskel",
+     "it": "Medaglione triscele",
+     "ja": "トリスケルのメダル",
+     "ko": "트리스켈 메달",
+     "nl": "Triskelmedaillon",
+     "pl": "Medalion z triskelionem",
+     "pt-BR": "Medalhão triskle",
+     "pt-PT": "Medalhão tríscele",
+     "th": "เหรียญลายสามเกลียว",
+     "zh-Hant": "三螺旋圓章"
+    }
+   },
+   {
+    "file": "shamrock-parade-6.webp",
+    "name": {
+     "en": "Glass shamrock",
+     "ca": "Trèvol de vidre",
+     "de": "Glaskleeblatt",
+     "es": "Trébol de cristal",
+     "es-419": "Trébol de cristal",
+     "fr": "Trèfle en verre",
+     "fr-CA": "Trèfle en verre",
+     "id": "Semanggi kaca",
+     "it": "Trifoglio di vetro",
+     "ja": "ガラスのシャムロック",
+     "ko": "유리 클로버",
+     "nl": "Glazen klaver",
+     "pl": "Szklana koniczynka",
+     "pt-BR": "Trevo de vidro",
+     "pt-PT": "Trevo de vidro",
+     "th": "แชมร็อกแก้ว",
+     "zh-Hant": "玻璃三葉草"
+    }
+   }
+  ]
+ },
+ {
+  "id": "holi",
+  "title": {
+   "en": "Holi",
+   "ca": "Holi",
+   "de": "Holi",
+   "es": "Holi",
+   "es-419": "Holi",
+   "fr": "Holi",
+   "fr-CA": "Holi",
+   "id": "Holi",
+   "it": "Holi",
+   "ja": "ホーリー",
+   "ko": "홀리",
+   "nl": "Holi",
+   "pl": "Holi",
+   "pt-BR": "Holi",
+   "pt-PT": "Holi",
+   "th": "โฮลี",
+   "zh-Hant": "灑紅節"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "holi-1.webp",
+    "name": {
+     "en": "Dholak drum",
+     "ca": "Dholak",
+     "de": "Dholak",
+     "es": "Dholak",
+     "es-419": "Dholak",
+     "fr": "Dholak",
+     "fr-CA": "Dholak",
+     "id": "Gendang dholak",
+     "it": "Dholak",
+     "ja": "ドーラク",
+     "ko": "돌락 북",
+     "nl": "Dholak",
+     "pl": "Bęben dholak",
+     "pt-BR": "Dholak",
+     "pt-PT": "Dholak",
+     "th": "กลองโฑลัก",
+     "zh-Hant": "雙面鼓"
+    }
+   },
+   {
+    "file": "holi-2.webp",
+    "name": {
+     "en": "Saffron lantern",
+     "ca": "Fanal safrà",
+     "de": "Safranlaterne",
+     "es": "Farol azafrán",
+     "es-419": "Farol azafrán",
+     "fr": "Lanterne safran",
+     "fr-CA": "Lanterne safran",
+     "id": "Lentera kunyit",
+     "it": "Lanterna zafferano",
+     "ja": "サフラン色のランタン",
+     "ko": "사프란색 등",
+     "nl": "Saffraanlantaarn",
+     "pl": "Szafranowa latarnia",
+     "pt-BR": "Lanterna açafrão",
+     "pt-PT": "Lanterna açafrão",
+     "th": "โคมสีหญ้าฝรั่น",
+     "zh-Hant": "橘黃燈籠"
+    }
+   },
+   {
+    "file": "holi-3.webp",
+    "name": {
+     "en": "Water squirter",
+     "ca": "Pistola d'aigua",
+     "de": "Wasserspritze",
+     "es": "Pistola de agua",
+     "es-419": "Pistola de agua",
+     "fr": "Pistolet à eau",
+     "fr-CA": "Pistolet à eau",
+     "id": "Pistol air",
+     "it": "Pistola ad acqua",
+     "ja": "水鉄砲",
+     "ko": "물총",
+     "nl": "Waterspuit",
+     "pl": "Sikawka",
+     "pt-BR": "Pistola de água",
+     "pt-PT": "Pistola de água",
+     "th": "ปืนฉีดน้ำ",
+     "zh-Hant": "水槍"
+    }
+   },
+   {
+    "file": "holi-4.webp",
+    "name": {
+     "en": "Water pot",
+     "ca": "Càntir d'aigua",
+     "de": "Wassertopf",
+     "es": "Cántaro de agua",
+     "es-419": "Cántaro de agua",
+     "fr": "Pot à eau",
+     "fr-CA": "Pot à eau",
+     "id": "Kendi air",
+     "it": "Vaso d'acqua",
+     "ja": "水つぼ",
+     "ko": "물단지",
+     "nl": "Waterpot",
+     "pl": "Garnek na wodę",
+     "pt-BR": "Pote de água",
+     "pt-PT": "Pote de água",
+     "th": "หม้อน้ำ",
+     "zh-Hant": "水罐"
+    }
+   },
+   {
+    "file": "holi-5.webp",
+    "name": {
+     "en": "Painted shield",
+     "ca": "Escut pintat",
+     "de": "Bemalter Schild",
+     "es": "Escudo pintado",
+     "es-419": "Escudo pintado",
+     "fr": "Bouclier peint",
+     "fr-CA": "Bouclier peint",
+     "id": "Perisai lukis",
+     "it": "Scudo dipinto",
+     "ja": "彩色の盾",
+     "ko": "채색 방패",
+     "nl": "Beschilderd schild",
+     "pl": "Malowana tarcza",
+     "pt-BR": "Escudo pintado",
+     "pt-PT": "Escudo pintado",
+     "th": "โล่ลายวาด",
+     "zh-Hant": "彩繪盾牌"
+    }
+   },
+   {
+    "file": "holi-6.webp",
+    "name": {
+     "en": "Colour powder",
+     "ca": "Pols de colors",
+     "de": "Farbpulver",
+     "es": "Polvo de colores",
+     "es-419": "Polvo de colores",
+     "fr": "Poudre colorée",
+     "fr-CA": "Poudre colorée",
+     "id": "Bubuk warna",
+     "it": "Polvere colorata",
+     "ja": "色粉",
+     "ko": "색 가루",
+     "nl": "Kleurpoeder",
+     "pl": "Kolorowy proszek",
+     "pt-BR": "Pó colorido",
+     "pt-PT": "Pó colorido",
+     "th": "ผงสี",
+     "zh-Hant": "彩粉"
+    }
+   }
+  ]
+ },
+ {
+  "id": "burial-of-the-sardine",
+  "title": {
+   "en": "Burial of the Sardine",
+   "ca": "Enterrament de la Sardina",
+   "de": "Begräbnis der Sardine",
+   "es": "Entierro de la Sardina",
+   "es-419": "Entierro de la Sardina",
+   "fr": "Enterrement de la Sardine",
+   "fr-CA": "Enterrement de la Sardine",
+   "id": "Pemakaman Sardin",
+   "it": "Sepoltura della Sardina",
+   "ja": "イワシの埋葬",
+   "ko": "정어리 장례식",
+   "nl": "Begrafenis van de Sardine",
+   "pl": "Pogrzeb Sardynki",
+   "pt-BR": "Enterro da Sardinha",
+   "pt-PT": "Enterro da Sardinha",
+   "th": "งานฝังปลาซาร์ดีน",
+   "zh-Hant": "埋葬沙丁魚"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "burial-of-the-sardine-1.webp",
+    "name": {
+     "en": "Sardine tin",
+     "ca": "Llauna de sardines",
+     "de": "Sardinendose",
+     "es": "Lata de sardinas",
+     "es-419": "Lata de sardinas",
+     "fr": "Boîte de sardines",
+     "fr-CA": "Boîte de sardines",
+     "id": "Kaleng sarden",
+     "it": "Scatoletta di sardine",
+     "ja": "イワシの缶詰",
+     "ko": "정어리 통조림",
+     "nl": "Sardineblikje",
+     "pl": "Puszka sardynek",
+     "pt-BR": "Lata de sardinha",
+     "pt-PT": "Lata de sardinhas",
+     "th": "ปลากระป๋อง",
+     "zh-Hant": "沙丁魚罐頭"
+    }
+   },
+   {
+    "file": "burial-of-the-sardine-2.webp",
+    "name": {
+     "en": "Flame",
+     "ca": "Flama",
+     "de": "Flamme",
+     "es": "Llama",
+     "es-419": "Llama",
+     "fr": "Flamme",
+     "fr-CA": "Flamme",
+     "id": "Api",
+     "it": "Fiamma",
+     "ja": "炎",
+     "ko": "불꽃",
+     "nl": "Vlam",
+     "pl": "Płomień",
+     "pt-BR": "Chama",
+     "pt-PT": "Chama",
+     "th": "เปลวไฟ",
+     "zh-Hant": "火焰"
+    }
+   },
+   {
+    "file": "burial-of-the-sardine-3.webp",
+    "name": {
+     "en": "Sardine",
+     "ca": "Sardina",
+     "de": "Sardine",
+     "es": "Sardina",
+     "es-419": "Sardina",
+     "fr": "Sardine",
+     "fr-CA": "Sardine",
+     "id": "Sarden",
+     "it": "Sardina",
+     "ja": "イワシ",
+     "ko": "정어리",
+     "nl": "Sardine",
+     "pl": "Sardynka",
+     "pt-BR": "Sardinha",
+     "pt-PT": "Sardinha",
+     "th": "ปลาซาร์ดีน",
+     "zh-Hant": "沙丁魚"
+    }
+   },
+   {
+    "file": "burial-of-the-sardine-4.webp",
+    "name": {
+     "en": "Conch",
+     "ca": "Cargol de mar",
+     "de": "Muschel",
+     "es": "Caracola",
+     "es-419": "Caracol de mar",
+     "fr": "Conque",
+     "fr-CA": "Conque",
+     "id": "Kerang",
+     "it": "Conchiglia",
+     "ja": "巻き貝",
+     "ko": "소라 껍데기",
+     "nl": "Schelp",
+     "pl": "Muszla",
+     "pt-BR": "Concha",
+     "pt-PT": "Búzio",
+     "th": "หอยสังข์",
+     "zh-Hant": "海螺"
+    }
+   },
+   {
+    "file": "burial-of-the-sardine-5.webp",
+    "name": {
+     "en": "Party blower",
+     "ca": "Matasogres",
+     "de": "Partytröte",
+     "es": "Matasuegras",
+     "es-419": "Espantasuegras",
+     "fr": "Langue de belle-mère",
+     "fr-CA": "Langue de belle-mère",
+     "id": "Terompet lidah",
+     "it": "Lingua di Menelik",
+     "ja": "吹き戻し",
+     "ko": "파티 피리",
+     "nl": "Roltong",
+     "pl": "Język imprezowy",
+     "pt-BR": "Língua de sogra",
+     "pt-PT": "Língua da sogra",
+     "th": "แตรปาร์ตี้",
+     "zh-Hant": "派對吹笛"
+    }
+   },
+   {
+    "file": "burial-of-the-sardine-6.webp",
+    "name": {
+     "en": "Sea-dragon head",
+     "ca": "Cap de drac marí",
+     "de": "Seedrachenkopf",
+     "es": "Cabeza de dragón marino",
+     "es-419": "Cabeza de dragón marino",
+     "fr": "Tête de dragon marin",
+     "fr-CA": "Tête de dragon marin",
+     "id": "Kepala naga laut",
+     "it": "Testa di drago marino",
+     "ja": "海竜の頭",
+     "ko": "바다용 머리",
+     "nl": "Zeedrakenkop",
+     "pl": "Głowa morskiego smoka",
+     "pt-BR": "Cabeça de dragão-marinho",
+     "pt-PT": "Cabeça de dragão marinho",
+     "th": "หัวมังกรทะเล",
+     "zh-Hant": "海龍頭"
+    }
+   }
+  ]
+ },
+ {
+  "id": "joan-of-arc-festival",
+  "title": {
+   "en": "Joan of Arc Festival",
+   "ca": "Festa de Joana d'Arc",
+   "de": "Jeanne-d'Arc-Fest",
+   "es": "Fiesta de Juana de Arco",
+   "es-419": "Fiesta de Juana de Arco",
+   "fr": "Fêtes de Jeanne d'Arc",
+   "fr-CA": "Fêtes de Jeanne d'Arc",
+   "id": "Festival Jeanne d'Arc",
+   "it": "Festa di Giovanna d'Arco",
+   "ja": "ジャンヌ・ダルク祭",
+   "ko": "잔 다르크 축제",
+   "nl": "Jeanne d'Arcfeest",
+   "pl": "Święto Joanny d'Arc",
+   "pt-BR": "Festa de Joana d'Arc",
+   "pt-PT": "Festas de Joana d'Arc",
+   "th": "เทศกาลฌาน ดาร์ก",
+   "zh-Hant": "貞德節"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "joan-of-arc-festival-1.webp",
+    "name": {
+     "en": "Fleur-de-lis shield",
+     "ca": "Escut de flor de lis",
+     "de": "Lilienschild",
+     "es": "Escudo flor de lis",
+     "es-419": "Escudo flor de lis",
+     "fr": "Écu fleurdelisé",
+     "fr-CA": "Écu fleurdelisé",
+     "id": "Perisai lili",
+     "it": "Scudo gigliato",
+     "ja": "ユリ紋の盾",
+     "ko": "백합 문장 방패",
+     "nl": "Leliewapenschild",
+     "pl": "Tarcza z lilią",
+     "pt-BR": "Escudo flor-de-lis",
+     "pt-PT": "Escudo flor-de-lis",
+     "th": "โล่ดอกลิลลี่",
+     "zh-Hant": "百合花盾"
+    }
+   },
+   {
+    "file": "joan-of-arc-festival-2.webp",
+    "name": {
+     "en": "Gold crown",
+     "ca": "Corona d'or",
+     "de": "Goldkrone",
+     "es": "Corona de oro",
+     "es-419": "Corona de oro",
+     "fr": "Couronne d'or",
+     "fr-CA": "Couronne d'or",
+     "id": "Mahkota emas",
+     "it": "Corona d'oro",
+     "ja": "金の王冠",
+     "ko": "금관",
+     "nl": "Gouden kroon",
+     "pl": "Złota korona",
+     "pt-BR": "Coroa de ouro",
+     "pt-PT": "Coroa de ouro",
+     "th": "มงกุฎทองคำ",
+     "zh-Hant": "金冠"
+    }
+   },
+   {
+    "file": "joan-of-arc-festival-3.webp",
+    "name": {
+     "en": "Pavilion tent",
+     "ca": "Tenda de pavelló",
+     "de": "Pavillonzelt",
+     "es": "Tienda de pabellón",
+     "es-419": "Carpa de pabellón",
+     "fr": "Pavillon",
+     "fr-CA": "Pavillon",
+     "id": "Tenda paviliun",
+     "it": "Padiglione",
+     "ja": "天幕",
+     "ko": "천막",
+     "nl": "Paviljoentent",
+     "pl": "Namiot pawilon",
+     "pt-BR": "Tenda pavilhão",
+     "pt-PT": "Pavilhão",
+     "th": "กระโจม",
+     "zh-Hant": "圓頂帳篷"
+    }
+   },
+   {
+    "file": "joan-of-arc-festival-4.webp",
+    "name": {
+     "en": "Banner",
+     "ca": "Estendard",
+     "de": "Banner",
+     "es": "Estandarte",
+     "es-419": "Estandarte",
+     "fr": "Bannière",
+     "fr-CA": "Bannière",
+     "id": "Panji",
+     "it": "Stendardo",
+     "ja": "旗",
+     "ko": "깃발",
+     "nl": "Banier",
+     "pl": "Sztandar",
+     "pt-BR": "Estandarte",
+     "pt-PT": "Estandarte",
+     "th": "ธง",
+     "zh-Hant": "旗幟"
+    }
+   },
+   {
+    "file": "joan-of-arc-festival-5.webp",
+    "name": {
+     "en": "Rose window",
+     "ca": "Rosassa",
+     "de": "Fensterrose",
+     "es": "Rosetón",
+     "es-419": "Rosetón",
+     "fr": "Rosace",
+     "fr-CA": "Rosace",
+     "id": "Jendela mawar",
+     "it": "Rosone",
+     "ja": "バラ窓",
+     "ko": "장미창",
+     "nl": "Roosvenster",
+     "pl": "Rozeta",
+     "pt-BR": "Rosácea",
+     "pt-PT": "Rosácea",
+     "th": "หน้าต่างกุหลาบ",
+     "zh-Hant": "玫瑰窗"
+    }
+   },
+   {
+    "file": "joan-of-arc-festival-6.webp",
+    "name": {
+     "en": "Herald's horn",
+     "ca": "Trompeta d'herald",
+     "de": "Heroldshorn",
+     "es": "Trompeta de heraldo",
+     "es-419": "Trompeta de heraldo",
+     "fr": "Cor du héraut",
+     "fr-CA": "Cor du héraut",
+     "id": "Terompet bentara",
+     "it": "Corno dell'araldo",
+     "ja": "伝令のラッパ",
+     "ko": "전령의 나팔",
+     "nl": "Herautenhoorn",
+     "pl": "Róg herolda",
+     "pt-BR": "Trompa do arauto",
+     "pt-PT": "Trompa do arauto",
+     "th": "แตรประกาศ",
+     "zh-Hant": "傳令號角"
+    }
+   }
+  ]
+ },
+ {
+  "id": "lei-day",
+  "title": {
+   "en": "Lei Day",
+   "ca": "Dia del Lei",
+   "de": "Lei-Tag",
+   "es": "Día del Lei",
+   "es-419": "Día del Lei",
+   "fr": "Fête du Lei",
+   "fr-CA": "Fête du Lei",
+   "id": "Hari Lei",
+   "it": "Lei Day",
+   "ja": "レイ・デー",
+   "ko": "레이 데이",
+   "nl": "Leidag",
+   "pl": "Dzień Lei",
+   "pt-BR": "Dia do Lei",
+   "pt-PT": "Dia do Lei",
+   "th": "วันพวงมาลัย",
+   "zh-Hant": "花環節"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "lei-day-1.webp",
+    "name": {
+     "en": "Aloha shirt",
+     "ca": "Camisa hawaiana",
+     "de": "Hawaiihemd",
+     "es": "Camisa hawaiana",
+     "es-419": "Camisa hawaiana",
+     "fr": "Chemise hawaïenne",
+     "fr-CA": "Chemise hawaïenne",
+     "id": "Kemeja aloha",
+     "it": "Camicia hawaiana",
+     "ja": "アロハシャツ",
+     "ko": "알로하 셔츠",
+     "nl": "Hawaïshirt",
+     "pl": "Koszula hawajska",
+     "pt-BR": "Camisa havaiana",
+     "pt-PT": "Camisa havaiana",
+     "th": "เสื้อฮาวาย",
+     "zh-Hant": "夏威夷衫"
+    }
+   },
+   {
+    "file": "lei-day-2.webp",
+    "name": {
+     "en": "Pineapple",
+     "ca": "Pinya",
+     "de": "Ananas",
+     "es": "Piña",
+     "es-419": "Piña",
+     "fr": "Ananas",
+     "fr-CA": "Ananas",
+     "id": "Nanas",
+     "it": "Ananas",
+     "ja": "パイナップル",
+     "ko": "파인애플",
+     "nl": "Ananas",
+     "pl": "Ananas",
+     "pt-BR": "Abacaxi",
+     "pt-PT": "Ananás",
+     "th": "สับปะรด",
+     "zh-Hant": "鳳梨"
+    }
+   },
+   {
+    "file": "lei-day-3.webp",
+    "name": {
+     "en": "Shell lei",
+     "ca": "Lei de petxines",
+     "de": "Muschel-Lei",
+     "es": "Lei de conchas",
+     "es-419": "Lei de conchas",
+     "fr": "Lei de coquillages",
+     "fr-CA": "Lei de coquillages",
+     "id": "Lei kerang",
+     "it": "Collana di conchiglie",
+     "ja": "貝殻のレイ",
+     "ko": "조개 레이",
+     "nl": "Schelpenlei",
+     "pl": "Lei z muszelek",
+     "pt-BR": "Lei de conchas",
+     "pt-PT": "Colar de conchas",
+     "th": "พวงมาลัยเปลือกหอย",
+     "zh-Hant": "貝殼花環"
+    }
+   },
+   {
+    "file": "lei-day-4.webp",
+    "name": {
+     "en": "Kukui lei",
+     "ca": "Lei de kukui",
+     "de": "Kukui-Lei",
+     "es": "Lei de kukui",
+     "es-419": "Lei de kukui",
+     "fr": "Lei de kukui",
+     "fr-CA": "Lei de kukui",
+     "id": "Lei kukui",
+     "it": "Collana di kukui",
+     "ja": "ククイのレイ",
+     "ko": "쿠쿠이 레이",
+     "nl": "Kukui-lei",
+     "pl": "Lei z kukui",
+     "pt-BR": "Lei de kukui",
+     "pt-PT": "Colar de kukui",
+     "th": "พวงมาลัยกุกุย",
+     "zh-Hant": "石栗花環"
+    }
+   },
+   {
+    "file": "lei-day-5.webp",
+    "name": {
+     "en": "Conch",
+     "ca": "Cargol de mar",
+     "de": "Muschel",
+     "es": "Caracola",
+     "es-419": "Caracol de mar",
+     "fr": "Conque",
+     "fr-CA": "Conque",
+     "id": "Kerang",
+     "it": "Conchiglia",
+     "ja": "巻き貝",
+     "ko": "소라 껍데기",
+     "nl": "Schelp",
+     "pl": "Muszla",
+     "pt-BR": "Concha",
+     "pt-PT": "Búzio",
+     "th": "หอยสังข์",
+     "zh-Hant": "海螺"
+    }
+   },
+   {
+    "file": "lei-day-6.webp",
+    "name": {
+     "en": "Ukulele",
+     "ca": "Ukulele",
+     "de": "Ukulele",
+     "es": "Ukelele",
+     "es-419": "Ukulele",
+     "fr": "Ukulélé",
+     "fr-CA": "Ukulélé",
+     "id": "Ukulele",
+     "it": "Ukulele",
+     "ja": "ウクレレ",
+     "ko": "우쿨렐레",
+     "nl": "Ukelele",
+     "pl": "Ukulele",
+     "pt-BR": "Ukulele",
+     "pt-PT": "Ukulele",
+     "th": "อูคูเลเล่",
+     "zh-Hant": "烏克麗麗"
+    }
+   }
+  ]
+ },
+ {
+  "id": "carp-kites",
+  "title": {
+   "en": "Carp Kites",
+   "ca": "Carpes al Vent",
+   "de": "Karpfendrachen",
+   "es": "Carpas al Viento",
+   "es-419": "Carpas al Viento",
+   "fr": "Carpes au Vent",
+   "fr-CA": "Carpes au Vent",
+   "id": "Layangan Koi",
+   "it": "Carpe al Vento",
+   "ja": "こいのぼり",
+   "ko": "잉어 깃발",
+   "nl": "Karpervliegers",
+   "pl": "Karpiowe Latawce",
+   "pt-BR": "Carpas ao Vento",
+   "pt-PT": "Carpas ao Vento",
+   "th": "ธงปลาคาร์ป",
+   "zh-Hant": "鯉魚旗"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "carp-kites-1.webp",
+    "name": {
+     "en": "Carp streamer",
+     "ca": "Carpa de roba",
+     "de": "Karpfenwimpel",
+     "es": "Carpa de tela",
+     "es-419": "Carpa de tela",
+     "fr": "Carpe en tissu",
+     "fr-CA": "Carpe en tissu",
+     "id": "Umbul-umbul koi",
+     "it": "Carpa di stoffa",
+     "ja": "鯉のぼり",
+     "ko": "잉어 깃발",
+     "nl": "Karperwimpel",
+     "pl": "Karpiowy proporzec",
+     "pt-BR": "Carpa de tecido",
+     "pt-PT": "Carpa de pano",
+     "th": "ธงปลาคาร์ป",
+     "zh-Hant": "鯉魚旗"
+    }
+   },
+   {
+    "file": "carp-kites-2.webp",
+    "name": {
+     "en": "Gold helmet",
+     "ca": "Casc daurat",
+     "de": "Goldhelm",
+     "es": "Casco dorado",
+     "es-419": "Casco dorado",
+     "fr": "Casque doré",
+     "fr-CA": "Casque doré",
+     "id": "Helm emas",
+     "it": "Elmo dorato",
+     "ja": "金のかぶと",
+     "ko": "금빛 투구",
+     "nl": "Gouden helm",
+     "pl": "Złoty hełm",
+     "pt-BR": "Elmo dourado",
+     "pt-PT": "Elmo dourado",
+     "th": "หมวกเกราะทอง",
+     "zh-Hant": "金盔"
+    }
+   },
+   {
+    "file": "carp-kites-3.webp",
+    "name": {
+     "en": "Taiko drum",
+     "ca": "Taiko",
+     "de": "Taiko-Trommel",
+     "es": "Taiko",
+     "es-419": "Taiko",
+     "fr": "Tambour taiko",
+     "fr-CA": "Tambour taiko",
+     "id": "Gendang taiko",
+     "it": "Tamburo taiko",
+     "ja": "太鼓",
+     "ko": "다이코 북",
+     "nl": "Taikotrom",
+     "pl": "Bęben taiko",
+     "pt-BR": "Taiko",
+     "pt-PT": "Tambor taiko",
+     "th": "กลองไทโกะ",
+     "zh-Hant": "太鼓"
+    }
+   },
+   {
+    "file": "carp-kites-4.webp",
+    "name": {
+     "en": "War fan",
+     "ca": "Ventall de guerra",
+     "de": "Kriegsfächer",
+     "es": "Abanico de guerra",
+     "es-419": "Abanico de guerra",
+     "fr": "Éventail de guerre",
+     "fr-CA": "Éventail de guerre",
+     "id": "Kipas perang",
+     "it": "Ventaglio da guerra",
+     "ja": "軍配",
+     "ko": "장수 부채",
+     "nl": "Strijdwaaier",
+     "pl": "Wachlarz bojowy",
+     "pt-BR": "Leque de guerra",
+     "pt-PT": "Leque de guerra",
+     "th": "พัดศึก",
+     "zh-Hant": "軍扇"
+    }
+   },
+   {
+    "file": "carp-kites-5.webp",
+    "name": {
+     "en": "Conch trumpet",
+     "ca": "Cargol trompeta",
+     "de": "Muscheltrompete",
+     "es": "Caracola trompeta",
+     "es-419": "Caracol trompeta",
+     "fr": "Trompe en conque",
+     "fr-CA": "Trompe en conque",
+     "id": "Terompet kerang",
+     "it": "Tromba di conchiglia",
+     "ja": "ほら貝",
+     "ko": "소라 나팔",
+     "nl": "Schelptrompet",
+     "pl": "Trąbka z muszli",
+     "pt-BR": "Búzio",
+     "pt-PT": "Trompa de búzio",
+     "th": "สังข์เป่า",
+     "zh-Hant": "法螺"
+    }
+   },
+   {
+    "file": "carp-kites-6.webp",
+    "name": {
+     "en": "Pine bonsai",
+     "ca": "Bonsai de pi",
+     "de": "Kiefern-Bonsai",
+     "es": "Bonsái de pino",
+     "es-419": "Bonsái de pino",
+     "fr": "Bonsaï pin",
+     "fr-CA": "Bonsaï pin",
+     "id": "Bonsai pinus",
+     "it": "Bonsai di pino",
+     "ja": "松の盆栽",
+     "ko": "소나무 분재",
+     "nl": "Dennenbonsai",
+     "pl": "Bonsai sosny",
+     "pt-BR": "Bonsai de pinheiro",
+     "pt-PT": "Bonsai de pinheiro",
+     "th": "บอนไซสน",
+     "zh-Hant": "松樹盆景"
+    }
+   }
+  ]
+ },
+ {
+  "id": "rocket-festival",
+  "title": {
+   "en": "Rocket Festival",
+   "ca": "Festa dels Coets",
+   "de": "Raketenfest",
+   "es": "Fiesta de los Cohetes",
+   "es-419": "Festival de los Cohetes",
+   "fr": "Fête des Fusées",
+   "fr-CA": "Fête des Fusées",
+   "id": "Festival Roket",
+   "it": "Festa dei Razzi",
+   "ja": "ロケット祭り",
+   "ko": "로켓 축제",
+   "nl": "Raketfeest",
+   "pl": "Święto Rakiet",
+   "pt-BR": "Festival dos Foguetes",
+   "pt-PT": "Festival dos Foguetes",
+   "th": "บุญบั้งไฟ",
+   "zh-Hant": "火箭節"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "rocket-festival-1.webp",
+    "name": {
+     "en": "Long drum",
+     "ca": "Tambor llarg",
+     "de": "Langtrommel",
+     "es": "Tambor largo",
+     "es-419": "Tambor largo",
+     "fr": "Tambour long",
+     "fr-CA": "Tambour long",
+     "id": "Gendang panjang",
+     "it": "Tamburo lungo",
+     "ja": "長太鼓",
+     "ko": "긴 북",
+     "nl": "Lange trom",
+     "pl": "Długi bęben",
+     "pt-BR": "Tambor longo",
+     "pt-PT": "Tambor longo",
+     "th": "กลองยาว",
+     "zh-Hant": "長筒鼓"
+    }
+   },
+   {
+    "file": "rocket-festival-2.webp",
+    "name": {
+     "en": "Pennant",
+     "ca": "Banderola",
+     "de": "Wimpel",
+     "es": "Banderín",
+     "es-419": "Banderín",
+     "fr": "Fanion",
+     "fr-CA": "Fanion",
+     "id": "Panji segitiga",
+     "it": "Gagliardetto",
+     "ja": "ペナント",
+     "ko": "삼각기",
+     "nl": "Wimpel",
+     "pl": "Proporczyk",
+     "pt-BR": "Flâmula",
+     "pt-PT": "Flâmula",
+     "th": "ธงชาย",
+     "zh-Hant": "三角旗"
+    }
+   },
+   {
+    "file": "rocket-festival-3.webp",
+    "name": {
+     "en": "Nose cone",
+     "ca": "Con de punta",
+     "de": "Raketenspitze",
+     "es": "Cono de punta",
+     "es-419": "Cono de punta",
+     "fr": "Ogive",
+     "fr-CA": "Ogive",
+     "id": "Kerucut hidung",
+     "it": "Ogiva",
+     "ja": "ロケットの先端",
+     "ko": "로켓 머리",
+     "nl": "Neuskegel",
+     "pl": "Stożek nosowy",
+     "pt-BR": "Cone de ogiva",
+     "pt-PT": "Ogiva",
+     "th": "หัวบั้งไฟ",
+     "zh-Hant": "火箭頭"
+    }
+   },
+   {
+    "file": "rocket-festival-4.webp",
+    "name": {
+     "en": "Fuse coil",
+     "ca": "Rotlle de metxa",
+     "de": "Zündschnur",
+     "es": "Rollo de mecha",
+     "es-419": "Rollo de mecha",
+     "fr": "Rouleau de mèche",
+     "fr-CA": "Rouleau de mèche",
+     "id": "Gulungan sumbu",
+     "it": "Rotolo di miccia",
+     "ja": "導火線",
+     "ko": "도화선",
+     "nl": "Lontrol",
+     "pl": "Zwój lontu",
+     "pt-BR": "Rolo de pavio",
+     "pt-PT": "Rolo de rastilho",
+     "th": "ขดชนวน",
+     "zh-Hant": "引信"
+    }
+   },
+   {
+    "file": "rocket-festival-5.webp",
+    "name": {
+     "en": "Bamboo rocket",
+     "ca": "Coet de bambú",
+     "de": "Bambusrakete",
+     "es": "Cohete de bambú",
+     "es-419": "Cohete de bambú",
+     "fr": "Fusée en bambou",
+     "fr-CA": "Fusée en bambou",
+     "id": "Roket bambu",
+     "it": "Razzo di bambù",
+     "ja": "竹ロケット",
+     "ko": "대나무 로켓",
+     "nl": "Bamboeraket",
+     "pl": "Rakieta z bambusa",
+     "pt-BR": "Foguete de bambu",
+     "pt-PT": "Foguete de bambu",
+     "th": "บั้งไฟ",
+     "zh-Hant": "竹火箭"
+    }
+   },
+   {
+    "file": "rocket-festival-6.webp",
+    "name": {
+     "en": "Launch ladder",
+     "ca": "Rampa de llançament",
+     "de": "Startleiter",
+     "es": "Rampa de lanzamiento",
+     "es-419": "Rampa de lanzamiento",
+     "fr": "Rampe de lancement",
+     "fr-CA": "Rampe de lancement",
+     "id": "Tangga peluncur",
+     "it": "Rampa di lancio",
+     "ja": "発射台",
+     "ko": "발사대",
+     "nl": "Lanceerladder",
+     "pl": "Drabina startowa",
+     "pt-BR": "Rampa de lançamento",
+     "pt-PT": "Rampa de lançamento",
+     "th": "ฐานยิงบั้งไฟ",
+     "zh-Hant": "發射架"
+    }
+   }
+  ]
+ },
+ {
+  "id": "herb-fair",
+  "title": {
+   "en": "Herb Fair",
+   "ca": "Fira de Sant Ponç",
+   "de": "Kräuterfest",
+   "es": "Feria de Sant Ponç",
+   "es-419": "Feria de Hierbas",
+   "fr": "Foire aux Herbes",
+   "fr-CA": "Foire aux Herbes",
+   "id": "Festival Herbal",
+   "it": "Fiera delle Erbe",
+   "ja": "ハーブ市",
+   "ko": "허브 장터",
+   "nl": "Kruidenfeest",
+   "pl": "Święto Ziół",
+   "pt-BR": "Feira de Ervas",
+   "pt-PT": "Feira das Ervas",
+   "th": "ตลาดสมุนไพร",
+   "zh-Hant": "香草市集"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "herb-fair-1.webp",
+    "name": {
+     "en": "Cherries",
+     "ca": "Cireres",
+     "de": "Kirschen",
+     "es": "Cerezas",
+     "es-419": "Cerezas",
+     "fr": "Cerises",
+     "fr-CA": "Cerises",
+     "id": "Ceri",
+     "it": "Ciliegie",
+     "ja": "さくらんぼ",
+     "ko": "체리",
+     "nl": "Kersen",
+     "pl": "Wiśnie",
+     "pt-BR": "Cerejas",
+     "pt-PT": "Cerejas",
+     "th": "เชอร์รี",
+     "zh-Hant": "櫻桃"
+    }
+   },
+   {
+    "file": "herb-fair-2.webp",
+    "name": {
+     "en": "Honey pot",
+     "ca": "Pot de mel",
+     "de": "Honigtopf",
+     "es": "Tarro de miel",
+     "es-419": "Tarro de miel",
+     "fr": "Pot de miel",
+     "fr-CA": "Pot de miel",
+     "id": "Pot madu",
+     "it": "Vasetto di miele",
+     "ja": "はちみつのつぼ",
+     "ko": "꿀단지",
+     "nl": "Honingpot",
+     "pl": "Garnek miodu",
+     "pt-BR": "Pote de mel",
+     "pt-PT": "Pote de mel",
+     "th": "โถน้ำผึ้ง",
+     "zh-Hant": "蜂蜜罐"
+    }
+   },
+   {
+    "file": "herb-fair-3.webp",
+    "name": {
+     "en": "Borage posy",
+     "ca": "Pomet de borratja",
+     "de": "Borretschstrauß",
+     "es": "Ramillete de borraja",
+     "es-419": "Ramillete de borraja",
+     "fr": "Bouquet de bourrache",
+     "fr-CA": "Bouquet de bourrache",
+     "id": "Buket borage",
+     "it": "Mazzetto di borragine",
+     "ja": "ボリジの花束",
+     "ko": "보리지 꽃다발",
+     "nl": "Bernagieboeketje",
+     "pl": "Bukiecik ogórecznika",
+     "pt-BR": "Raminho de borragem",
+     "pt-PT": "Ramo de borragem",
+     "th": "ช่อดอกโบเรจ",
+     "zh-Hant": "琉璃苣花束"
+    }
+   },
+   {
+    "file": "herb-fair-4.webp",
+    "name": {
+     "en": "Candied fig",
+     "ca": "Figa confitada",
+     "de": "Kandierte Feige",
+     "es": "Higo confitado",
+     "es-419": "Higo cristalizado",
+     "fr": "Figue confite",
+     "fr-CA": "Figue confite",
+     "id": "Manisan ara",
+     "it": "Fico candito",
+     "ja": "イチジクの砂糖漬け",
+     "ko": "무화과 설탕 절임",
+     "nl": "Gekonfijte vijg",
+     "pl": "Kandyzowana figa",
+     "pt-BR": "Figo cristalizado",
+     "pt-PT": "Figo cristalizado",
+     "th": "มะเดื่อเชื่อม",
+     "zh-Hant": "蜜餞無花果"
+    }
+   },
+   {
+    "file": "herb-fair-5.webp",
+    "name": {
+     "en": "Rose sachet",
+     "ca": "Saquet de roses",
+     "de": "Rosensäckchen",
+     "es": "Saquito de rosas",
+     "es-419": "Saquito de rosas",
+     "fr": "Sachet de roses",
+     "fr-CA": "Sachet de roses",
+     "id": "Kantong mawar",
+     "it": "Sacchetto di rose",
+     "ja": "バラのサシェ",
+     "ko": "장미 향주머니",
+     "nl": "Rozenzakje",
+     "pl": "Woreczek różany",
+     "pt-BR": "Sachê de rosas",
+     "pt-PT": "Saquinho de rosas",
+     "th": "ถุงหอมกุหลาบ",
+     "zh-Hant": "玫瑰香包"
+    }
+   },
+   {
+    "file": "herb-fair-6.webp",
+    "name": {
+     "en": "Herb wreath",
+     "ca": "Corona d'herbes",
+     "de": "Kräuterkranz",
+     "es": "Corona de hierbas",
+     "es-419": "Corona de hierbas",
+     "fr": "Couronne d'herbes",
+     "fr-CA": "Couronne d'herbes",
+     "id": "Karangan herbal",
+     "it": "Ghirlanda d'erbe",
+     "ja": "ハーブのリース",
+     "ko": "허브 화환",
+     "nl": "Kruidenkrans",
+     "pl": "Wianek z ziół",
+     "pt-BR": "Guirlanda de ervas",
+     "pt-PT": "Coroa de ervas",
+     "th": "พวงหรีดสมุนไพร",
+     "zh-Hant": "香草花環"
+    }
+   }
+  ]
+ },
+ {
+  "id": "museum-night",
+  "title": {
+   "en": "Museum Night",
+   "ca": "Nit dels Museus",
+   "de": "Museumsnacht",
+   "es": "Noche de los Museos",
+   "es-419": "Noche de Museos",
+   "fr": "Nuit des Musées",
+   "fr-CA": "Nuit des Musées",
+   "id": "Malam Museum",
+   "it": "Notte dei Musei",
+   "ja": "ミュージアムナイト",
+   "ko": "박물관의 밤",
+   "nl": "Museumnacht",
+   "pl": "Noc Muzeów",
+   "pt-BR": "Noite dos Museus",
+   "pt-PT": "Noite dos Museus",
+   "th": "คืนพิพิธภัณฑ์",
+   "zh-Hant": "博物館之夜"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "museum-night-1.webp",
+    "name": {
+     "en": "Crown",
+     "ca": "Corona",
+     "de": "Krone",
+     "es": "Corona",
+     "es-419": "Corona",
+     "fr": "Couronne",
+     "fr-CA": "Couronne",
+     "id": "Mahkota",
+     "it": "Corona",
+     "ja": "王冠",
+     "ko": "왕관",
+     "nl": "Kroon",
+     "pl": "Korona",
+     "pt-BR": "Coroa",
+     "pt-PT": "Coroa",
+     "th": "มงกุฎ",
+     "zh-Hant": "王冠"
+    }
+   },
+   {
+    "file": "museum-night-2.webp",
+    "name": {
+     "en": "Mantel clock",
+     "ca": "Rellotge de xemeneia",
+     "de": "Kaminuhr",
+     "es": "Reloj de chimenea",
+     "es-419": "Reloj de chimenea",
+     "fr": "Pendule",
+     "fr-CA": "Pendule",
+     "id": "Jam perapian",
+     "it": "Orologio da camino",
+     "ja": "置き時計",
+     "ko": "탁상시계",
+     "nl": "Schoorsteenklok",
+     "pl": "Zegar kominkowy",
+     "pt-BR": "Relógio de lareira",
+     "pt-PT": "Relógio de lareira",
+     "th": "นาฬิกาตั้งโต๊ะ",
+     "zh-Hant": "座鐘"
+    }
+   },
+   {
+    "file": "museum-night-3.webp",
+    "name": {
+     "en": "Porcelain vase",
+     "ca": "Gerro de porcellana",
+     "de": "Porzellanvase",
+     "es": "Jarrón de porcelana",
+     "es-419": "Jarrón de porcelana",
+     "fr": "Vase en porcelaine",
+     "fr-CA": "Vase en porcelaine",
+     "id": "Vas porselen",
+     "it": "Vaso di porcellana",
+     "ja": "磁器の花瓶",
+     "ko": "도자기 꽃병",
+     "nl": "Porseleinen vaas",
+     "pl": "Porcelanowy wazon",
+     "pt-BR": "Vaso de porcelana",
+     "pt-PT": "Vaso de porcelana",
+     "th": "แจกันกระเบื้อง",
+     "zh-Hant": "瓷花瓶"
+    }
+   },
+   {
+    "file": "museum-night-4.webp",
+    "name": {
+     "en": "Jewelled egg",
+     "ca": "Ou enjoiat",
+     "de": "Juwelenei",
+     "es": "Huevo enjoyado",
+     "es-419": "Huevo enjoyado",
+     "fr": "Œuf orné de joyaux",
+     "fr-CA": "Œuf orné de joyaux",
+     "id": "Telur permata",
+     "it": "Uovo ingioiellato",
+     "ja": "宝石の卵",
+     "ko": "보석 달걀",
+     "nl": "Juwelenei",
+     "pl": "Wysadzane jajo",
+     "pt-BR": "Ovo de joias",
+     "pt-PT": "Ovo de joias",
+     "th": "ไข่ประดับอัญมณี",
+     "zh-Hant": "寶石彩蛋"
+    }
+   },
+   {
+    "file": "museum-night-5.webp",
+    "name": {
+     "en": "Sunset painting",
+     "ca": "Quadre de posta de sol",
+     "de": "Sonnenuntergangsbild",
+     "es": "Cuadro de atardecer",
+     "es-419": "Cuadro de atardecer",
+     "fr": "Tableau du couchant",
+     "fr-CA": "Tableau du couchant",
+     "id": "Lukisan senja",
+     "it": "Quadro del tramonto",
+     "ja": "夕焼けの絵",
+     "ko": "노을 그림",
+     "nl": "Zonsondergangschilderij",
+     "pl": "Obraz zachodu słońca",
+     "pt-BR": "Quadro de pôr do sol",
+     "pt-PT": "Quadro do pôr do sol",
+     "th": "ภาพวาดยามเย็น",
+     "zh-Hant": "夕陽畫作"
+    }
+   },
+   {
+    "file": "museum-night-6.webp",
+    "name": {
+     "en": "Malachite urn",
+     "ca": "Urna de malaquita",
+     "de": "Malachit-Urne",
+     "es": "Urna de malaquita",
+     "es-419": "Urna de malaquita",
+     "fr": "Urne en malachite",
+     "fr-CA": "Urne en malachite",
+     "id": "Guci malakit",
+     "it": "Urna di malachite",
+     "ja": "マラカイトの壺",
+     "ko": "공작석 항아리",
+     "nl": "Malachieturn",
+     "pl": "Malachitowa urna",
+     "pt-BR": "Urna de malaquita",
+     "pt-PT": "Urna de malaquite",
+     "th": "แจกันมาลาไคต์",
+     "zh-Hant": "孔雀石瓶"
+    }
+   }
+  ]
+ },
+ {
+  "id": "sardinian-cavalcade",
+  "title": {
+   "en": "Sardinian Cavalcade",
+   "ca": "Cavalcada Sarda",
+   "de": "Sardische Kavalkade",
+   "es": "Cabalgata Sarda",
+   "es-419": "Cabalgata Sarda",
+   "fr": "Cavalcade Sarde",
+   "fr-CA": "Cavalcade Sarde",
+   "id": "Kavalkade Sardinia",
+   "it": "Cavalcata Sarda",
+   "ja": "サルデーニャ騎馬行列",
+   "ko": "사르데냐 기마 행렬",
+   "nl": "Sardijnse Cavalcade",
+   "pl": "Kawalkada Sardyńska",
+   "pt-BR": "Cavalgada Sarda",
+   "pt-PT": "Cavalgada Sarda",
+   "th": "ขบวนม้าซาร์ดิเนีย",
+   "zh-Hant": "薩丁尼亞騎馬遊行"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "sardinian-cavalcade-1.webp",
+    "name": {
+     "en": "Red coral",
+     "ca": "Corall vermell",
+     "de": "Rote Koralle",
+     "es": "Coral rojo",
+     "es-419": "Coral rojo",
+     "fr": "Corail rouge",
+     "fr-CA": "Corail rouge",
+     "id": "Koral merah",
+     "it": "Corallo rosso",
+     "ja": "赤サンゴ",
+     "ko": "붉은 산호",
+     "nl": "Rode koraal",
+     "pl": "Czerwony koral",
+     "pt-BR": "Coral vermelho",
+     "pt-PT": "Coral vermelho",
+     "th": "ปะการังแดง",
+     "zh-Hant": "紅珊瑚"
+    }
+   },
+   {
+    "file": "sardinian-cavalcade-2.webp",
+    "name": {
+     "en": "Filigree brooch",
+     "ca": "Fermall de filigrana",
+     "de": "Filigranbrosche",
+     "es": "Broche de filigrana",
+     "es-419": "Broche de filigrana",
+     "fr": "Broche en filigrane",
+     "fr-CA": "Broche en filigrane",
+     "id": "Bros filigri",
+     "it": "Spilla in filigrana",
+     "ja": "フィリグリーのブローチ",
+     "ko": "세공 브로치",
+     "nl": "Filigraanbroche",
+     "pl": "Filigranowa broszka",
+     "pt-BR": "Broche de filigrana",
+     "pt-PT": "Broche de filigrana",
+     "th": "เข็มกลัดลายฉลุ",
+     "zh-Hant": "金銀絲胸針"
+    }
+   },
+   {
+    "file": "sardinian-cavalcade-3.webp",
+    "name": {
+     "en": "Ceramic jug",
+     "ca": "Gerra de ceràmica",
+     "de": "Keramikkrug",
+     "es": "Jarra de cerámica",
+     "es-419": "Jarra de cerámica",
+     "fr": "Pichet en céramique",
+     "fr-CA": "Pichet en céramique",
+     "id": "Kendi keramik",
+     "it": "Brocca di ceramica",
+     "ja": "陶器の水差し",
+     "ko": "도자기 주전자",
+     "nl": "Keramieken kan",
+     "pl": "Ceramiczny dzban",
+     "pt-BR": "Jarra de cerâmica",
+     "pt-PT": "Jarro de cerâmica",
+     "th": "เหยือกเซรามิก",
+     "zh-Hant": "陶壺"
+    }
+   },
+   {
+    "file": "sardinian-cavalcade-4.webp",
+    "name": {
+     "en": "Artichoke",
+     "ca": "Carxofa",
+     "de": "Artischocke",
+     "es": "Alcachofa",
+     "es-419": "Alcachofa",
+     "fr": "Artichaut",
+     "fr-CA": "Artichaut",
+     "id": "Artichoke",
+     "it": "Carciofo",
+     "ja": "アーティチョーク",
+     "ko": "아티초크",
+     "nl": "Artisjok",
+     "pl": "Karczoch",
+     "pt-BR": "Alcachofra",
+     "pt-PT": "Alcachofra",
+     "th": "อาร์ติโชก",
+     "zh-Hant": "朝鮮薊"
+    }
+   },
+   {
+    "file": "sardinian-cavalcade-5.webp",
+    "name": {
+     "en": "Woven medallion",
+     "ca": "Medalló teixit",
+     "de": "Gewebtes Medaillon",
+     "es": "Medallón tejido",
+     "es-419": "Medallón tejido",
+     "fr": "Médaillon tissé",
+     "fr-CA": "Médaillon tissé",
+     "id": "Medali tenun",
+     "it": "Medaglione intrecciato",
+     "ja": "編み込みメダル",
+     "ko": "엮음 메달",
+     "nl": "Geweven medaillon",
+     "pl": "Tkany medalion",
+     "pt-BR": "Medalhão trançado",
+     "pt-PT": "Medalhão tecido",
+     "th": "เหรียญสาน",
+     "zh-Hant": "編織圓章"
+    }
+   },
+   {
+    "file": "sardinian-cavalcade-6.webp",
+    "name": {
+     "en": "Prickly pear",
+     "ca": "Figa de moro",
+     "de": "Kaktusfeige",
+     "es": "Higo chumbo",
+     "es-419": "Tuna",
+     "fr": "Figue de Barbarie",
+     "fr-CA": "Figue de Barbarie",
+     "id": "Buah kaktus",
+     "it": "Fico d'India",
+     "ja": "サボテンの実",
+     "ko": "백년초 열매",
+     "nl": "Cactusvijg",
+     "pl": "Opuncja",
+     "pt-BR": "Figo-da-índia",
+     "pt-PT": "Figo-da-índia",
+     "th": "ลูกกระบองเพชร",
+     "zh-Hant": "仙人掌果"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cheese-chase",
+  "title": {
+   "en": "Cheese Chase",
+   "ca": "Cursa del Formatge",
+   "de": "Käserennen",
+   "es": "Carrera del Queso",
+   "es-419": "Carrera del Queso",
+   "fr": "Course au Fromage",
+   "fr-CA": "Course au Fromage",
+   "id": "Kejar Keju",
+   "it": "Corsa del Formaggio",
+   "ja": "チーズ転がし祭り",
+   "ko": "치즈 굴리기 축제",
+   "nl": "Kaasrace",
+   "pl": "Pogoń za Serem",
+   "pt-BR": "Corrida do Queijo",
+   "pt-PT": "Corrida do Queijo",
+   "th": "วิ่งไล่ชีส",
+   "zh-Hant": "滾起司大賽"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "cheese-chase-1.webp",
+    "name": {
+     "en": "Kettle",
+     "ca": "Bullidor",
+     "de": "Wasserkessel",
+     "es": "Hervidor",
+     "es-419": "Tetera",
+     "fr": "Bouilloire",
+     "fr-CA": "Bouilloire",
+     "id": "Ketel",
+     "it": "Bollitore",
+     "ja": "やかん",
+     "ko": "주전자",
+     "nl": "Waterketel",
+     "pl": "Czajnik",
+     "pt-BR": "Chaleira",
+     "pt-PT": "Chaleira",
+     "th": "กาต้มน้ำ",
+     "zh-Hant": "燒水壺"
+    }
+   },
+   {
+    "file": "cheese-chase-2.webp",
+    "name": {
+     "en": "Cheese wheel",
+     "ca": "Roda de formatge",
+     "de": "Käselaib",
+     "es": "Rueda de queso",
+     "es-419": "Rueda de queso",
+     "fr": "Meule de fromage",
+     "fr-CA": "Meule de fromage",
+     "id": "Roda keju",
+     "it": "Forma di formaggio",
+     "ja": "丸いチーズ",
+     "ko": "치즈 휠",
+     "nl": "Kaaswiel",
+     "pl": "Krąg sera",
+     "pt-BR": "Roda de queijo",
+     "pt-PT": "Roda de queijo",
+     "th": "ชีสก้อนกลม",
+     "zh-Hant": "圓輪起司"
+    }
+   },
+   {
+    "file": "cheese-chase-3.webp",
+    "name": {
+     "en": "Binoculars",
+     "ca": "Prismàtics",
+     "de": "Fernglas",
+     "es": "Prismáticos",
+     "es-419": "Binoculares",
+     "fr": "Jumelles",
+     "fr-CA": "Jumelles",
+     "id": "Teropong",
+     "it": "Binocolo",
+     "ja": "双眼鏡",
+     "ko": "쌍안경",
+     "nl": "Verrekijker",
+     "pl": "Lornetka",
+     "pt-BR": "Binóculo",
+     "pt-PT": "Binóculos",
+     "th": "กล้องส่องทางไกล",
+     "zh-Hant": "雙筒望遠鏡"
+    }
+   },
+   {
+    "file": "cheese-chase-4.webp",
+    "name": {
+     "en": "Pickled cabbage",
+     "ca": "Col en vinagre",
+     "de": "Sauerkraut",
+     "es": "Col encurtida",
+     "es-419": "Col encurtida",
+     "fr": "Chou mariné",
+     "fr-CA": "Chou mariné",
+     "id": "Kubis acar",
+     "it": "Cavolo sottaceto",
+     "ja": "キャベツの酢漬け",
+     "ko": "양배추 절임",
+     "nl": "Zuurkool",
+     "pl": "Kiszona kapusta",
+     "pt-BR": "Repolho em conserva",
+     "pt-PT": "Couve em conserva",
+     "th": "กะหล่ำปลีดอง",
+     "zh-Hant": "醃高麗菜"
+    }
+   },
+   {
+    "file": "cheese-chase-5.webp",
+    "name": {
+     "en": "Rhubarb",
+     "ca": "Ruibarbre",
+     "de": "Rhabarber",
+     "es": "Ruibarbo",
+     "es-419": "Ruibarbo",
+     "fr": "Rhubarbe",
+     "fr-CA": "Rhubarbe",
+     "id": "Rubarb",
+     "it": "Rabarbaro",
+     "ja": "ルバーブ",
+     "ko": "대황",
+     "nl": "Rabarber",
+     "pl": "Rabarbar",
+     "pt-BR": "Ruibarbo",
+     "pt-PT": "Ruibarbo",
+     "th": "รูบาร์บ",
+     "zh-Hant": "大黃"
+    }
+   },
+   {
+    "file": "cheese-chase-6.webp",
+    "name": {
+     "en": "Wellington boot",
+     "ca": "Bota d'aigua",
+     "de": "Gummistiefel",
+     "es": "Bota de agua",
+     "es-419": "Bota de lluvia",
+     "fr": "Botte en caoutchouc",
+     "fr-CA": "Botte en caoutchouc",
+     "id": "Sepatu bot karet",
+     "it": "Stivale di gomma",
+     "ja": "長靴",
+     "ko": "장화",
+     "nl": "Rubberlaars",
+     "pl": "Kalosz",
+     "pt-BR": "Galocha",
+     "pt-PT": "Galocha",
+     "th": "รองเท้าบูทยาง",
+     "zh-Hant": "雨靴"
+    }
+   }
+  ]
+ },
+ {
+  "id": "canary-romeria",
+  "title": {
+   "en": "Canary Romería",
+   "ca": "Romeria Canària",
+   "de": "Kanarische Romería",
+   "es": "Romería Canaria",
+   "es-419": "Romería Canaria",
+   "fr": "Romería Canarienne",
+   "fr-CA": "Romería Canarienne",
+   "id": "Romería Kanari",
+   "it": "Romería Canaria",
+   "ja": "カナリアのロメリア",
+   "ko": "카나리아 로메리아",
+   "nl": "Canarische Romería",
+   "pl": "Romería Kanaryjska",
+   "pt-BR": "Romaria Canária",
+   "pt-PT": "Romaria Canária",
+   "th": "โรเมเรียคานารี",
+   "zh-Hant": "加那利遊行節"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "canary-romeria-1.webp",
+    "name": {
+     "en": "Picnic basket",
+     "ca": "Cistella de pícnic",
+     "de": "Picknickkorb",
+     "es": "Cesta de pícnic",
+     "es-419": "Canasta de pícnic",
+     "fr": "Panier de pique-nique",
+     "fr-CA": "Panier de pique-nique",
+     "id": "Keranjang piknik",
+     "it": "Cestino da picnic",
+     "ja": "ピクニックバスケット",
+     "ko": "피크닉 바구니",
+     "nl": "Picknickmand",
+     "pl": "Kosz piknikowy",
+     "pt-BR": "Cesta de piquenique",
+     "pt-PT": "Cesto de piquenique",
+     "th": "ตะกร้าปิกนิก",
+     "zh-Hant": "野餐籃"
+    }
+   },
+   {
+    "file": "canary-romeria-2.webp",
+    "name": {
+     "en": "Corn cob",
+     "ca": "Panotxa",
+     "de": "Maiskolben",
+     "es": "Mazorca",
+     "es-419": "Elote",
+     "fr": "Épi de maïs",
+     "fr-CA": "Épi de maïs",
+     "id": "Jagung",
+     "it": "Pannocchia",
+     "ja": "トウモロコシ",
+     "ko": "옥수수",
+     "nl": "Maiskolf",
+     "pl": "Kolba kukurydzy",
+     "pt-BR": "Espiga de milho",
+     "pt-PT": "Maçaroca",
+     "th": "ข้าวโพด",
+     "zh-Hant": "玉米"
+    }
+   },
+   {
+    "file": "canary-romeria-3.webp",
+    "name": {
+     "en": "Timple",
+     "ca": "Timple",
+     "de": "Timple",
+     "es": "Timple",
+     "es-419": "Timple",
+     "fr": "Timple",
+     "fr-CA": "Timple",
+     "id": "Timple",
+     "it": "Timple",
+     "ja": "ティンプレ",
+     "ko": "팀플레",
+     "nl": "Timple",
+     "pl": "Timple",
+     "pt-BR": "Timple",
+     "pt-PT": "Timple",
+     "th": "กีตาร์ทิมเพล",
+     "zh-Hant": "小吉他"
+    }
+   },
+   {
+    "file": "canary-romeria-4.webp",
+    "name": {
+     "en": "Prickly pear",
+     "ca": "Figa de moro",
+     "de": "Kaktusfeige",
+     "es": "Higo chumbo",
+     "es-419": "Tuna",
+     "fr": "Figue de Barbarie",
+     "fr-CA": "Figue de Barbarie",
+     "id": "Buah kaktus",
+     "it": "Fico d'India",
+     "ja": "サボテンの実",
+     "ko": "백년초 열매",
+     "nl": "Cactusvijg",
+     "pl": "Opuncja",
+     "pt-BR": "Figo-da-índia",
+     "pt-PT": "Figo-da-índia",
+     "th": "ลูกกระบองเพชร",
+     "zh-Hant": "仙人掌果"
+    }
+   },
+   {
+    "file": "canary-romeria-5.webp",
+    "name": {
+     "en": "Ox bell",
+     "ca": "Esquella",
+     "de": "Ochsenglocke",
+     "es": "Cencerro",
+     "es-419": "Cencerro",
+     "fr": "Sonnaille",
+     "fr-CA": "Sonnaille",
+     "id": "Lonceng sapi",
+     "it": "Campanaccio",
+     "ja": "カウベル",
+     "ko": "소 방울",
+     "nl": "Ossenbel",
+     "pl": "Dzwonek wołu",
+     "pt-BR": "Sino de boi",
+     "pt-PT": "Chocalho",
+     "th": "กระดิ่งวัว",
+     "zh-Hant": "牛鈴"
+    }
+   },
+   {
+    "file": "canary-romeria-6.webp",
+    "name": {
+     "en": "Bananas",
+     "ca": "Plàtans",
+     "de": "Bananen",
+     "es": "Plátanos",
+     "es-419": "Plátanos",
+     "fr": "Bananes",
+     "fr-CA": "Bananes",
+     "id": "Pisang",
+     "it": "Banane",
+     "ja": "バナナの房",
+     "ko": "바나나 송이",
+     "nl": "Bananen",
+     "pl": "Banany",
+     "pt-BR": "Bananas",
+     "pt-PT": "Bananas",
+     "th": "หวีกล้วย",
+     "zh-Hant": "一串香蕉"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bike-day",
+  "title": {
+   "en": "Bike Day",
+   "ca": "Dia de la Bici",
+   "de": "Fahrradtag",
+   "es": "Día de la Bici",
+   "es-419": "Día de la Bici",
+   "fr": "Journée du Vélo",
+   "fr-CA": "Journée du Vélo",
+   "id": "Hari Sepeda",
+   "it": "Giornata della Bici",
+   "ja": "自転車の日",
+   "ko": "자전거의 날",
+   "nl": "Fietsdag",
+   "pl": "Dzień Roweru",
+   "pt-BR": "Dia da Bicicleta",
+   "pt-PT": "Dia da Bicicleta",
+   "th": "วันจักรยาน",
+   "zh-Hant": "自行車日"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "bike-day-1.webp",
+    "name": {
+     "en": "Aero helmet",
+     "ca": "Casc aero",
+     "de": "Aerohelm",
+     "es": "Casco aero",
+     "es-419": "Casco aero",
+     "fr": "Casque aéro",
+     "fr-CA": "Casque aéro",
+     "id": "Helm aero",
+     "it": "Casco aero",
+     "ja": "エアロヘルメット",
+     "ko": "에어로 헬멧",
+     "nl": "Aerohelm",
+     "pl": "Kask aero",
+     "pt-BR": "Capacete aero",
+     "pt-PT": "Capacete aero",
+     "th": "หมวกแอโร",
+     "zh-Hant": "空力頭盔"
+    }
+   },
+   {
+    "file": "bike-day-2.webp",
+    "name": {
+     "en": "Sport sunglasses",
+     "ca": "Ulleres esportives",
+     "de": "Sportsonnenbrille",
+     "es": "Gafas deportivas",
+     "es-419": "Lentes deportivos",
+     "fr": "Lunettes de sport",
+     "fr-CA": "Lunettes de sport",
+     "id": "Kacamata olahraga",
+     "it": "Occhiali sportivi",
+     "ja": "スポーツサングラス",
+     "ko": "스포츠 선글라스",
+     "nl": "Sportzonnebril",
+     "pl": "Okulary sportowe",
+     "pt-BR": "Óculos esportivos",
+     "pt-PT": "Óculos de desporto",
+     "th": "แว่นกันแดดกีฬา",
+     "zh-Hant": "運動太陽眼鏡"
+    }
+   },
+   {
+    "file": "bike-day-3.webp",
+    "name": {
+     "en": "Track bike",
+     "ca": "Bici de pista",
+     "de": "Bahnrad",
+     "es": "Bici de pista",
+     "es-419": "Bici de pista",
+     "fr": "Vélo de piste",
+     "fr-CA": "Vélo de piste",
+     "id": "Sepeda lintasan",
+     "it": "Bici da pista",
+     "ja": "トラックレーサー",
+     "ko": "트랙 자전거",
+     "nl": "Baanfiets",
+     "pl": "Rower torowy",
+     "pt-BR": "Bike de pista",
+     "pt-PT": "Bicicleta de pista",
+     "th": "จักรยานลู่",
+     "zh-Hant": "場地自行車"
+    }
+   },
+   {
+    "file": "bike-day-4.webp",
+    "name": {
+     "en": "Gear cassette",
+     "ca": "Pinyons",
+     "de": "Ritzelpaket",
+     "es": "Cassette",
+     "es-419": "Cassette",
+     "fr": "Cassette",
+     "fr-CA": "Cassette",
+     "id": "Gir sepeda",
+     "it": "Pacco pignoni",
+     "ja": "スプロケット",
+     "ko": "스프라켓",
+     "nl": "Cassette",
+     "pl": "Kaseta rowerowa",
+     "pt-BR": "Cassete",
+     "pt-PT": "Cassete",
+     "th": "เฟืองหลัง",
+     "zh-Hant": "飛輪"
+    }
+   },
+   {
+    "file": "bike-day-5.webp",
+    "name": {
+     "en": "Cycling shoe",
+     "ca": "Sabatilla de ciclisme",
+     "de": "Radschuh",
+     "es": "Zapatilla de ciclismo",
+     "es-419": "Zapatilla de ciclismo",
+     "fr": "Chaussure de vélo",
+     "fr-CA": "Chaussure de vélo",
+     "id": "Sepatu sepeda",
+     "it": "Scarpa da ciclismo",
+     "ja": "サイクリングシューズ",
+     "ko": "사이클 슈즈",
+     "nl": "Fietsschoen",
+     "pl": "But kolarski",
+     "pt-BR": "Sapatilha de ciclismo",
+     "pt-PT": "Sapato de ciclismo",
+     "th": "รองเท้าปั่นจักรยาน",
+     "zh-Hant": "卡鞋"
+    }
+   },
+   {
+    "file": "bike-day-6.webp",
+    "name": {
+     "en": "Drop handlebars",
+     "ca": "Manillar de carretera",
+     "de": "Rennlenker",
+     "es": "Manillar de carretera",
+     "es-419": "Manubrio de ruta",
+     "fr": "Cintre de route",
+     "fr-CA": "Cintre de route",
+     "id": "Setang balap",
+     "it": "Manubrio da corsa",
+     "ja": "ドロップハンドル",
+     "ko": "드롭바",
+     "nl": "Racestuur",
+     "pl": "Kierownica baranek",
+     "pt-BR": "Guidão drop",
+     "pt-PT": "Guiador de corrida",
+     "th": "แฮนด์ดรอป",
+     "zh-Hant": "彎把"
+    }
+   }
+  ]
+ },
+ {
+  "id": "dano-festival",
+  "title": {
+   "en": "Dano Festival",
+   "ca": "Festival Dano",
+   "de": "Dano-Fest",
+   "es": "Festival Dano",
+   "es-419": "Festival Dano",
+   "fr": "Fête de Dano",
+   "fr-CA": "Fête de Dano",
+   "id": "Festival Dano",
+   "it": "Festa di Dano",
+   "ja": "端午祭",
+   "ko": "단오",
+   "nl": "Danofeest",
+   "pl": "Święto Dano",
+   "pt-BR": "Festival Dano",
+   "pt-PT": "Festival Dano",
+   "th": "เทศกาลทาโน",
+   "zh-Hant": "端午祭"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "dano-festival-1.webp",
+    "name": {
+     "en": "Hourglass drum",
+     "ca": "Tambor de rellotge de sorra",
+     "de": "Sanduhrtrommel",
+     "es": "Tambor de reloj de arena",
+     "es-419": "Tambor de reloj de arena",
+     "fr": "Tambour sablier",
+     "fr-CA": "Tambour sablier",
+     "id": "Gendang jam pasir",
+     "it": "Tamburo a clessidra",
+     "ja": "チャンゴ",
+     "ko": "장구",
+     "nl": "Zandlopertrom",
+     "pl": "Bęben klepsydrowy",
+     "pt-BR": "Tambor ampulheta",
+     "pt-PT": "Tambor ampulheta",
+     "th": "กลองจังกู",
+     "zh-Hant": "杖鼓"
+    }
+   },
+   {
+    "file": "dano-festival-2.webp",
+    "name": {
+     "en": "Folding fan",
+     "ca": "Ventall plegable",
+     "de": "Faltfächer",
+     "es": "Abanico plegable",
+     "es-419": "Abanico plegable",
+     "fr": "Éventail pliant",
+     "fr-CA": "Éventail pliant",
+     "id": "Kipas lipat",
+     "it": "Ventaglio pieghevole",
+     "ja": "扇子",
+     "ko": "접부채",
+     "nl": "Vouwwaaier",
+     "pl": "Składany wachlarz",
+     "pt-BR": "Leque dobrável",
+     "pt-PT": "Leque dobrável",
+     "th": "พัดพับ",
+     "zh-Hant": "摺扇"
+    }
+   },
+   {
+    "file": "dano-festival-3.webp",
+    "name": {
+     "en": "Silk lantern",
+     "ca": "Fanal de seda",
+     "de": "Seidenlaterne",
+     "es": "Farol de seda",
+     "es-419": "Farol de seda",
+     "fr": "Lanterne de soie",
+     "fr-CA": "Lanterne de soie",
+     "id": "Lampion sutra",
+     "it": "Lanterna di seta",
+     "ja": "絹のちょうちん",
+     "ko": "비단 초롱",
+     "nl": "Zijden lantaarn",
+     "pl": "Jedwabny lampion",
+     "pt-BR": "Lanterna de seda",
+     "pt-PT": "Lanterna de seda",
+     "th": "โคมผ้าไหม",
+     "zh-Hant": "絲綢燈籠"
+    }
+   },
+   {
+    "file": "dano-festival-4.webp",
+    "name": {
+     "en": "Shawm",
+     "ca": "Xeremia",
+     "de": "Schalmei",
+     "es": "Chirimía",
+     "es-419": "Chirimía",
+     "fr": "Chalemie",
+     "fr-CA": "Chalemie",
+     "id": "Serunai",
+     "it": "Ciaramella",
+     "ja": "チャルメラ",
+     "ko": "태평소",
+     "nl": "Schalmei",
+     "pl": "Szałamaja",
+     "pt-BR": "Charamela",
+     "pt-PT": "Charamela",
+     "th": "ปี่",
+     "zh-Hant": "嗩吶"
+    }
+   },
+   {
+    "file": "dano-festival-5.webp",
+    "name": {
+     "en": "Arrow vase",
+     "ca": "Gerro de fletxes",
+     "de": "Pfeilvase",
+     "es": "Jarrón de flechas",
+     "es-419": "Jarrón de flechas",
+     "fr": "Vase à flèches",
+     "fr-CA": "Vase à flèches",
+     "id": "Vas panah",
+     "it": "Vaso delle frecce",
+     "ja": "投壺",
+     "ko": "투호",
+     "nl": "Pijlenvaas",
+     "pl": "Wazon na strzały",
+     "pt-BR": "Vaso de flechas",
+     "pt-PT": "Vaso de flechas",
+     "th": "แจกันโยนลูกศร",
+     "zh-Hant": "投壺"
+    }
+   },
+   {
+    "file": "dano-festival-6.webp",
+    "name": {
+     "en": "Rice cake",
+     "ca": "Pastís d'arròs",
+     "de": "Reiskuchen",
+     "es": "Pastel de arroz",
+     "es-419": "Pastel de arroz",
+     "fr": "Gâteau de riz",
+     "fr-CA": "Gâteau de riz",
+     "id": "Kue beras",
+     "it": "Tortino di riso",
+     "ja": "お餅",
+     "ko": "떡",
+     "nl": "Rijstcake",
+     "pl": "Ciastko ryżowe",
+     "pt-BR": "Bolinho de arroz",
+     "pt-PT": "Bolo de arroz",
+     "th": "ขนมต็อก",
+     "zh-Hant": "米糕"
+    }
+   }
+  ]
+ },
+ {
+  "id": "saints-of-june",
+  "title": {
+   "en": "Saints of June",
+   "ca": "Sants de Juny",
+   "de": "Junifeste",
+   "es": "Santos de Junio",
+   "es-419": "Santos de Junio",
+   "fr": "Saints de Juin",
+   "fr-CA": "Saints de Juin",
+   "id": "Pesta Juni",
+   "it": "Santi di Giugno",
+   "ja": "6月の聖人祭",
+   "ko": "6월 성인 축제",
+   "nl": "Junifeesten",
+   "pl": "Święta Czerwcowe",
+   "pt-BR": "Santos Populares",
+   "pt-PT": "Santos Populares",
+   "th": "เทศกาลนักบุญเดือนมิถุนา",
+   "zh-Hant": "六月聖人節"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "saints-of-june-1.webp",
+    "name": {
+     "en": "Chorizo roaster",
+     "ca": "Torrador de xoriço",
+     "de": "Chorizo-Grill",
+     "es": "Asador de chorizo",
+     "es-419": "Asador de chorizo",
+     "fr": "Grilloir à chorizo",
+     "fr-CA": "Grilloir à chorizo",
+     "id": "Panggangan chorizo",
+     "it": "Fornello per chorizo",
+     "ja": "チョリソー焼き器",
+     "ko": "초리소 구이 그릇",
+     "nl": "Chorizogrill",
+     "pl": "Grill do chorizo",
+     "pt-BR": "Assador de linguiça",
+     "pt-PT": "Assador de chouriço",
+     "th": "เตาย่างโชริโซ",
+     "zh-Hant": "香腸烤爐"
+    }
+   },
+   {
+    "file": "saints-of-june-2.webp",
+    "name": {
+     "en": "Paper bunting",
+     "ca": "Banderetes de paper",
+     "de": "Papierwimpel",
+     "es": "Banderines de papel",
+     "es-419": "Banderines de papel",
+     "fr": "Fanions en papier",
+     "fr-CA": "Fanions en papier",
+     "id": "Bendera kertas",
+     "it": "Festoni di carta",
+     "ja": "紙のガーランド",
+     "ko": "종이 가랜드",
+     "nl": "Papieren vlaggetjes",
+     "pl": "Papierowe chorągiewki",
+     "pt-BR": "Bandeirinhas",
+     "pt-PT": "Bandeirinhas",
+     "th": "ธงราวกระดาษ",
+     "zh-Hant": "紙彩旗"
+    }
+   },
+   {
+    "file": "saints-of-june-3.webp",
+    "name": {
+     "en": "Grilled sardine",
+     "ca": "Sardina a la brasa",
+     "de": "Gegrillte Sardine",
+     "es": "Sardina asada",
+     "es-419": "Sardina asada",
+     "fr": "Sardine grillée",
+     "fr-CA": "Sardine grillée",
+     "id": "Sarden bakar",
+     "it": "Sardina alla griglia",
+     "ja": "焼きイワシ",
+     "ko": "정어리 구이",
+     "nl": "Gegrilde sardine",
+     "pl": "Grillowana sardynka",
+     "pt-BR": "Sardinha assada",
+     "pt-PT": "Sardinha assada",
+     "th": "ปลาซาร์ดีนย่าง",
+     "zh-Hant": "烤沙丁魚"
+    }
+   },
+   {
+    "file": "saints-of-june-4.webp",
+    "name": {
+     "en": "Paper lantern",
+     "ca": "Fanalet de paper",
+     "de": "Papierlaterne",
+     "es": "Farolillo de papel",
+     "es-419": "Farol de papel",
+     "fr": "Lanterne en papier",
+     "fr-CA": "Lanterne en papier",
+     "id": "Lampion kertas",
+     "it": "Lanterna di carta",
+     "ja": "ちょうちん",
+     "ko": "종이 등",
+     "nl": "Lampion",
+     "pl": "Papierowy lampion",
+     "pt-BR": "Lanterna de papel",
+     "pt-PT": "Lanterna de papel",
+     "th": "โคมกระดาษ",
+     "zh-Hant": "紙燈籠"
+    }
+   },
+   {
+    "file": "saints-of-june-5.webp",
+    "name": {
+     "en": "Paper arch",
+     "ca": "Arc de paper",
+     "de": "Papierbogen",
+     "es": "Arco de papel",
+     "es-419": "Arco de papel",
+     "fr": "Arche en papier",
+     "fr-CA": "Arche en papier",
+     "id": "Gapura kertas",
+     "it": "Arco di carta",
+     "ja": "紙のアーチ",
+     "ko": "종이 아치",
+     "nl": "Papieren boog",
+     "pl": "Papierowy łuk",
+     "pt-BR": "Arco de papel",
+     "pt-PT": "Arco de papel",
+     "th": "ซุ้มกระดาษ",
+     "zh-Hant": "紙拱門"
+    }
+   },
+   {
+    "file": "saints-of-june-6.webp",
+    "name": {
+     "en": "Basil pot",
+     "ca": "Test d'alfàbrega",
+     "de": "Basilikumtopf",
+     "es": "Maceta de albahaca",
+     "es-419": "Maceta de albahaca",
+     "fr": "Pot de basilic",
+     "fr-CA": "Pot de basilic",
+     "id": "Pot kemangi",
+     "it": "Vaso di basilico",
+     "ja": "バジルの鉢",
+     "ko": "바질 화분",
+     "nl": "Basilicumpot",
+     "pl": "Doniczka bazylii",
+     "pt-BR": "Vaso de manjericão",
+     "pt-PT": "Manjerico",
+     "th": "กระถางโหระพา",
+     "zh-Hant": "羅勒盆栽"
+    }
+   }
+  ]
+ },
+ {
+  "id": "midsummer",
+  "title": {
+   "en": "Midsummer",
+   "ca": "Midsommar",
+   "de": "Mittsommer",
+   "es": "Midsommar",
+   "es-419": "Midsommar",
+   "fr": "Solstice d'Été",
+   "fr-CA": "Solstice d'Été",
+   "id": "Pertengahan Musim Panas",
+   "it": "Festa di Mezza Estate",
+   "ja": "夏至祭",
+   "ko": "하지 축제",
+   "nl": "Midzomer",
+   "pl": "Noc Świętojańska",
+   "pt-BR": "Midsommar",
+   "pt-PT": "Solstício de Verão",
+   "th": "เทศกาลกลางฤดูร้อน",
+   "zh-Hant": "仲夏節"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "midsummer-1.webp",
+    "name": {
+     "en": "Sauna bucket",
+     "ca": "Galleda de sauna",
+     "de": "Saunakübel",
+     "es": "Cubo de sauna",
+     "es-419": "Cubeta de sauna",
+     "fr": "Seau de sauna",
+     "fr-CA": "Seau de sauna",
+     "id": "Ember sauna",
+     "it": "Secchio da sauna",
+     "ja": "サウナ桶",
+     "ko": "사우나 통",
+     "nl": "Saunaemmer",
+     "pl": "Wiadro do sauny",
+     "pt-BR": "Balde de sauna",
+     "pt-PT": "Balde de sauna",
+     "th": "ถังซาวน่า",
+     "zh-Hant": "桑拿桶"
+    }
+   },
+   {
+    "file": "midsummer-2.webp",
+    "name": {
+     "en": "Brass lantern",
+     "ca": "Fanal de llautó",
+     "de": "Messinglaterne",
+     "es": "Farol de latón",
+     "es-419": "Farol de latón",
+     "fr": "Lanterne en laiton",
+     "fr-CA": "Lanterne en laiton",
+     "id": "Lentera kuningan",
+     "it": "Lanterna di ottone",
+     "ja": "真鍮のランタン",
+     "ko": "황동 랜턴",
+     "nl": "Messing lantaarn",
+     "pl": "Mosiężna latarnia",
+     "pt-BR": "Lampião de latão",
+     "pt-PT": "Lanterna de latão",
+     "th": "ตะเกียงทองเหลือง",
+     "zh-Hant": "黃銅提燈"
+    }
+   },
+   {
+    "file": "midsummer-3.webp",
+    "name": {
+     "en": "Rowboat",
+     "ca": "Barca de rems",
+     "de": "Ruderboot",
+     "es": "Barca de remos",
+     "es-419": "Lancha de remos",
+     "fr": "Barque",
+     "fr-CA": "Barque",
+     "id": "Perahu dayung",
+     "it": "Barca a remi",
+     "ja": "手こぎボート",
+     "ko": "나룻배",
+     "nl": "Roeiboot",
+     "pl": "Łódka",
+     "pt-BR": "Barco a remo",
+     "pt-PT": "Barco a remos",
+     "th": "เรือพาย",
+     "zh-Hant": "划艇"
+    }
+   },
+   {
+    "file": "midsummer-4.webp",
+    "name": {
+     "en": "Blueberries",
+     "ca": "Nabius",
+     "de": "Heidelbeeren",
+     "es": "Arándanos",
+     "es-419": "Arándanos",
+     "fr": "Myrtilles",
+     "fr-CA": "Myrtilles",
+     "id": "Bluberi",
+     "it": "Mirtilli",
+     "ja": "ブルーベリー",
+     "ko": "블루베리",
+     "nl": "Blauwe bessen",
+     "pl": "Borówki",
+     "pt-BR": "Mirtilos",
+     "pt-PT": "Mirtilos",
+     "th": "บลูเบอร์รี",
+     "zh-Hant": "藍莓"
+    }
+   },
+   {
+    "file": "midsummer-5.webp",
+    "name": {
+     "en": "Salmon fillet",
+     "ca": "Filet de salmó",
+     "de": "Lachsfilet",
+     "es": "Filete de salmón",
+     "es-419": "Filete de salmón",
+     "fr": "Pavé de saumon",
+     "fr-CA": "Pavé de saumon",
+     "id": "Fillet salmon",
+     "it": "Filetto di salmone",
+     "ja": "サーモンの切り身",
+     "ko": "연어 필레",
+     "nl": "Zalmfilet",
+     "pl": "Filet z łososia",
+     "pt-BR": "Filé de salmão",
+     "pt-PT": "Filete de salmão",
+     "th": "ปลาแซลมอนชิ้น",
+     "zh-Hant": "鮭魚排"
+    }
+   },
+   {
+    "file": "midsummer-6.webp",
+    "name": {
+     "en": "Birch whisk",
+     "ca": "Branques de bedoll",
+     "de": "Birkenquast",
+     "es": "Ramillete de abedul",
+     "es-419": "Ramillete de abedul",
+     "fr": "Fouet de bouleau",
+     "fr-CA": "Fouet de bouleau",
+     "id": "Ikat ranting birch",
+     "it": "Frusta di betulla",
+     "ja": "白樺の枝束",
+     "ko": "자작나무 다발",
+     "nl": "Berkenbundel",
+     "pl": "Brzozowa witka",
+     "pt-BR": "Ramo de bétula",
+     "pt-PT": "Ramo de bétula",
+     "th": "กำกิ่งเบิร์ช",
+     "zh-Hant": "樺木枝束"
+    }
+   }
+  ]
+ },
+ {
+  "id": "sun-festival",
+  "title": {
+   "en": "Sun Festival",
+   "ca": "Festa del Sol",
+   "de": "Sonnenfest",
+   "es": "Fiesta del Sol",
+   "es-419": "Fiesta del Sol",
+   "fr": "Fête du Soleil",
+   "fr-CA": "Fête du Soleil",
+   "id": "Festival Matahari",
+   "it": "Festa del Sole",
+   "ja": "太陽の祭り",
+   "ko": "태양 축제",
+   "nl": "Zonnefeest",
+   "pl": "Święto Słońca",
+   "pt-BR": "Festa do Sol",
+   "pt-PT": "Festa do Sol",
+   "th": "เทศกาลดวงอาทิตย์",
+   "zh-Hant": "太陽節"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "sun-festival-1.webp",
+    "name": {
+     "en": "Painted beaker",
+     "ca": "Got pintat",
+     "de": "Bemalter Becher",
+     "es": "Vaso pintado",
+     "es-419": "Vaso pintado",
+     "fr": "Gobelet peint",
+     "fr-CA": "Gobelet peint",
+     "id": "Gelas lukis",
+     "it": "Bicchiere dipinto",
+     "ja": "彩色の杯",
+     "ko": "채색 잔",
+     "nl": "Beschilderde beker",
+     "pl": "Malowany kubek",
+     "pt-BR": "Copo pintado",
+     "pt-PT": "Copo pintado",
+     "th": "ถ้วยลายวาด",
+     "zh-Hant": "彩繪杯"
+    }
+   },
+   {
+    "file": "sun-festival-2.webp",
+    "name": {
+     "en": "Sun pendant",
+     "ca": "Penjoll de sol",
+     "de": "Sonnenanhänger",
+     "es": "Colgante de sol",
+     "es-419": "Dije de sol",
+     "fr": "Pendentif soleil",
+     "fr-CA": "Pendentif soleil",
+     "id": "Liontin matahari",
+     "it": "Ciondolo del sole",
+     "ja": "太陽のペンダント",
+     "ko": "태양 펜던트",
+     "nl": "Zonnehanger",
+     "pl": "Słoneczny wisior",
+     "pt-BR": "Pingente de sol",
+     "pt-PT": "Pendente solar",
+     "th": "จี้ดวงอาทิตย์",
+     "zh-Hant": "太陽墜飾"
+    }
+   },
+   {
+    "file": "sun-festival-3.webp",
+    "name": {
+     "en": "Pitcher",
+     "ca": "Càntir",
+     "de": "Krug",
+     "es": "Cántaro",
+     "es-419": "Cántaro",
+     "fr": "Cruche",
+     "fr-CA": "Cruche",
+     "id": "Kendi",
+     "it": "Brocca",
+     "ja": "水差し",
+     "ko": "물주전자",
+     "nl": "Kan",
+     "pl": "Dzbanek",
+     "pt-BR": "Moringa",
+     "pt-PT": "Cântaro",
+     "th": "เหยือก",
+     "zh-Hant": "水壺"
+    }
+   },
+   {
+    "file": "sun-festival-4.webp",
+    "name": {
+     "en": "Maize",
+     "ca": "Blat de moro",
+     "de": "Mais",
+     "es": "Maíz",
+     "es-419": "Maíz",
+     "fr": "Maïs",
+     "fr-CA": "Maïs",
+     "id": "Jagung",
+     "it": "Mais",
+     "ja": "トウモロコシ",
+     "ko": "옥수수",
+     "nl": "Maïs",
+     "pl": "Kukurydza",
+     "pt-BR": "Milho",
+     "pt-PT": "Milho",
+     "th": "ข้าวโพด",
+     "zh-Hant": "玉米"
+    }
+   },
+   {
+    "file": "sun-festival-5.webp",
+    "name": {
+     "en": "Charango",
+     "ca": "Charango",
+     "de": "Charango",
+     "es": "Charango",
+     "es-419": "Charango",
+     "fr": "Charango",
+     "fr-CA": "Charango",
+     "id": "Charango",
+     "it": "Charango",
+     "ja": "チャランゴ",
+     "ko": "차랑고",
+     "nl": "Charango",
+     "pl": "Charango",
+     "pt-BR": "Charango",
+     "pt-PT": "Charango",
+     "th": "ชารังโก",
+     "zh-Hant": "恰朗哥"
+    }
+   },
+   {
+    "file": "sun-festival-6.webp",
+    "name": {
+     "en": "Panpipes",
+     "ca": "Flauta de Pan",
+     "de": "Panflöte",
+     "es": "Zampoña",
+     "es-419": "Zampoña",
+     "fr": "Flûte de Pan",
+     "fr-CA": "Flûte de Pan",
+     "id": "Seruling pan",
+     "it": "Flauto di Pan",
+     "ja": "パンフルート",
+     "ko": "팬플루트",
+     "nl": "Panfluit",
+     "pl": "Fletnia Pana",
+     "pt-BR": "Flauta de pã",
+     "pt-PT": "Flauta de Pã",
+     "th": "ขลุ่ยแพน",
+     "zh-Hant": "排笛"
+    }
+   }
+  ]
+ },
+ {
+  "id": "dahlia-parade",
+  "title": {
+   "en": "Dahlia Parade",
+   "ca": "Desfilada de Dàlies",
+   "de": "Dahlienkorso",
+   "es": "Desfile de Dalias",
+   "es-419": "Desfile de Dalias",
+   "fr": "Corso des Dahlias",
+   "fr-CA": "Corso des Dahlias",
+   "id": "Parade Dahlia",
+   "it": "Corso delle Dalie",
+   "ja": "ダリアパレード",
+   "ko": "달리아 퍼레이드",
+   "nl": "Bloemencorso",
+   "pl": "Parada Dalii",
+   "pt-BR": "Desfile de Dálias",
+   "pt-PT": "Corso das Dálias",
+   "th": "ขบวนแห่ดอกรักเร่",
+   "zh-Hant": "大理花遊行"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "dahlia-parade-1.webp",
+    "name": {
+     "en": "Float wheel",
+     "ca": "Roda de carrossa",
+     "de": "Wagenrad",
+     "es": "Rueda de carroza",
+     "es-419": "Rueda de carro alegórico",
+     "fr": "Roue de char",
+     "fr-CA": "Roue de char",
+     "id": "Roda kendaraan hias",
+     "it": "Ruota del carro",
+     "ja": "山車の車輪",
+     "ko": "꽃수레 바퀴",
+     "nl": "Wagenwiel",
+     "pl": "Koło platformy",
+     "pt-BR": "Roda do carro",
+     "pt-PT": "Roda do carro",
+     "th": "ล้อรถแห่",
+     "zh-Hant": "花車車輪"
+    }
+   },
+   {
+    "file": "dahlia-parade-2.webp",
+    "name": {
+     "en": "Dragon head",
+     "ca": "Cap de drac",
+     "de": "Drachenkopf",
+     "es": "Cabeza de dragón",
+     "es-419": "Cabeza de dragón",
+     "fr": "Tête de dragon",
+     "fr-CA": "Tête de dragon",
+     "id": "Kepala naga",
+     "it": "Testa di drago",
+     "ja": "竜の頭",
+     "ko": "용 머리",
+     "nl": "Drakenkop",
+     "pl": "Głowa smoka",
+     "pt-BR": "Cabeça de dragão",
+     "pt-PT": "Cabeça de dragão",
+     "th": "หัวมังกร",
+     "zh-Hant": "龍頭"
+    }
+   },
+   {
+    "file": "dahlia-parade-3.webp",
+    "name": {
+     "en": "Horse frame",
+     "ca": "Estructura de cavall",
+     "de": "Pferdegestell",
+     "es": "Armazón de caballo",
+     "es-419": "Armazón de caballo",
+     "fr": "Armature de cheval",
+     "fr-CA": "Armature de cheval",
+     "id": "Rangka kuda",
+     "it": "Telaio a cavallo",
+     "ja": "馬の骨組み",
+     "ko": "말 모양 틀",
+     "nl": "Paardenframe",
+     "pl": "Szkielet konia",
+     "pt-BR": "Armação de cavalo",
+     "pt-PT": "Estrutura de cavalo",
+     "th": "โครงม้า",
+     "zh-Hant": "馬形骨架"
+    }
+   },
+   {
+    "file": "dahlia-parade-4.webp",
+    "name": {
+     "en": "Mounted dahlia",
+     "ca": "Dàlia muntada",
+     "de": "Gesteckte Dahlie",
+     "es": "Dalia montada",
+     "es-419": "Dalia montada",
+     "fr": "Dahlia monté",
+     "fr-CA": "Dahlia monté",
+     "id": "Dahlia tancap",
+     "it": "Dalia montata",
+     "ja": "飾りダリア",
+     "ko": "장식 달리아",
+     "nl": "Gestoken dahlia",
+     "pl": "Przypięta dalia",
+     "pt-BR": "Dália montada",
+     "pt-PT": "Dália de corso",
+     "th": "ดอกรักเร่ประดับ",
+     "zh-Hant": "裝飾大理花"
+    }
+   },
+   {
+    "file": "dahlia-parade-5.webp",
+    "name": {
+     "en": "Dahlia koi",
+     "ca": "Koi de dàlies",
+     "de": "Dahlien-Koi",
+     "es": "Koi de dalias",
+     "es-419": "Koi de dalias",
+     "fr": "Carpe en dahlias",
+     "fr-CA": "Carpe en dahlias",
+     "id": "Koi dahlia",
+     "it": "Carpa di dalie",
+     "ja": "ダリアの鯉",
+     "ko": "달리아 잉어",
+     "nl": "Dahliakoi",
+     "pl": "Koi z dalii",
+     "pt-BR": "Carpa de dálias",
+     "pt-PT": "Carpa de dálias",
+     "th": "ปลาคาร์ปดอกรักเร่",
+     "zh-Hant": "大理花錦鯉"
+    }
+   },
+   {
+    "file": "dahlia-parade-6.webp",
+    "name": {
+     "en": "Float tractor",
+     "ca": "Tractor de carrossa",
+     "de": "Wagenschlepper",
+     "es": "Tractor de carroza",
+     "es-419": "Tractor de carro alegórico",
+     "fr": "Tracteur de char",
+     "fr-CA": "Tracteur de char",
+     "id": "Traktor kendaraan hias",
+     "it": "Trattore del carro",
+     "ja": "山車のトラクター",
+     "ko": "꽃수레 트랙터",
+     "nl": "Corsotractor",
+     "pl": "Ciągnik platformy",
+     "pt-BR": "Trator do carro",
+     "pt-PT": "Trator do corso",
+     "th": "รถไถลากรถแห่",
+     "zh-Hant": "花車拖拉機"
+    }
+   }
+  ]
+ },
+ {
+  "id": "moon-festival",
+  "title": {
+   "en": "Moon Festival",
+   "ca": "Festa de la Lluna",
+   "de": "Mondfest",
+   "es": "Fiesta de la Luna",
+   "es-419": "Festival de la Luna",
+   "fr": "Fête de la Lune",
+   "fr-CA": "Fête de la Lune",
+   "id": "Festival Kue Bulan",
+   "it": "Festa della Luna",
+   "ja": "中秋節",
+   "ko": "중추절",
+   "nl": "Maanfeest",
+   "pl": "Święto Księżyca",
+   "pt-BR": "Festival da Lua",
+   "pt-PT": "Festival da Lua",
+   "th": "เทศกาลไหว้พระจันทร์",
+   "zh-Hant": "中秋節"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "moon-festival-1.webp",
+    "name": {
+     "en": "Red lantern",
+     "ca": "Fanalet vermell",
+     "de": "Rote Laterne",
+     "es": "Farolillo rojo",
+     "es-419": "Farol rojo",
+     "fr": "Lanterne rouge",
+     "fr-CA": "Lanterne rouge",
+     "id": "Lampion merah",
+     "it": "Lanterna rossa",
+     "ja": "赤いちょうちん",
+     "ko": "붉은 등롱",
+     "nl": "Rode lampion",
+     "pl": "Czerwony lampion",
+     "pt-BR": "Lanterna vermelha",
+     "pt-PT": "Lanterna vermelha",
+     "th": "โคมแดง",
+     "zh-Hant": "紅燈籠"
+    }
+   },
+   {
+    "file": "moon-festival-2.webp",
+    "name": {
+     "en": "Mooncake",
+     "ca": "Pastís de lluna",
+     "de": "Mondkuchen",
+     "es": "Pastel de luna",
+     "es-419": "Pastel de luna",
+     "fr": "Gâteau de lune",
+     "fr-CA": "Gâteau de lune",
+     "id": "Kue bulan",
+     "it": "Torta della luna",
+     "ja": "月餅",
+     "ko": "월병",
+     "nl": "Maancake",
+     "pl": "Ciastko księżycowe",
+     "pt-BR": "Bolo da lua",
+     "pt-PT": "Bolo lunar",
+     "th": "ขนมไหว้พระจันทร์",
+     "zh-Hant": "月餅"
+    }
+   },
+   {
+    "file": "moon-festival-3.webp",
+    "name": {
+     "en": "Teapot",
+     "ca": "Tetera",
+     "de": "Teekanne",
+     "es": "Tetera",
+     "es-419": "Tetera",
+     "fr": "Théière",
+     "fr-CA": "Théière",
+     "id": "Teko teh",
+     "it": "Teiera",
+     "ja": "急須",
+     "ko": "찻주전자",
+     "nl": "Theepot",
+     "pl": "Czajniczek",
+     "pt-BR": "Bule",
+     "pt-PT": "Bule",
+     "th": "กาน้ำชา",
+     "zh-Hant": "茶壺"
+    }
+   },
+   {
+    "file": "moon-festival-4.webp",
+    "name": {
+     "en": "Cloisonné vase",
+     "ca": "Gerro cloisonné",
+     "de": "Cloisonné-Vase",
+     "es": "Jarrón cloisonné",
+     "es-419": "Jarrón cloisonné",
+     "fr": "Vase cloisonné",
+     "fr-CA": "Vase cloisonné",
+     "id": "Vas cloisonné",
+     "it": "Vaso cloisonné",
+     "ja": "七宝焼の花瓶",
+     "ko": "칠보 꽃병",
+     "nl": "Cloisonnévaas",
+     "pl": "Wazon cloisonné",
+     "pt-BR": "Vaso cloisonné",
+     "pt-PT": "Vaso cloisonné",
+     "th": "แจกันลงยา",
+     "zh-Hant": "景泰藍花瓶"
+    }
+   },
+   {
+    "file": "moon-festival-5.webp",
+    "name": {
+     "en": "Tea bowl",
+     "ca": "Bol de te",
+     "de": "Teeschale",
+     "es": "Cuenco de té",
+     "es-419": "Tazón de té",
+     "fr": "Bol à thé",
+     "fr-CA": "Bol à thé",
+     "id": "Mangkuk teh",
+     "it": "Ciotola da tè",
+     "ja": "茶わん",
+     "ko": "찻사발",
+     "nl": "Theekom",
+     "pl": "Czarka do herbaty",
+     "pt-BR": "Tigela de chá",
+     "pt-PT": "Taça de chá",
+     "th": "ถ้วยชา",
+     "zh-Hant": "茶碗"
+    }
+   },
+   {
+    "file": "moon-festival-6.webp",
+    "name": {
+     "en": "Pomelo",
+     "ca": "Pomelo",
+     "de": "Pomelo",
+     "es": "Pomelo",
+     "es-419": "Pomelo",
+     "fr": "Pomélo",
+     "fr-CA": "Pomélo",
+     "id": "Jeruk bali",
+     "it": "Pomelo",
+     "ja": "ザボン",
+     "ko": "포멜로",
+     "nl": "Pomelo",
+     "pl": "Pomelo",
+     "pt-BR": "Pomelo",
+     "pt-PT": "Toranja",
+     "th": "ส้มโอ",
+     "zh-Hant": "柚子"
+    }
+   }
+  ]
+ },
+ {
+  "id": "chrysanthemum-festival",
+  "title": {
+   "en": "Chrysanthemum Festival",
+   "ca": "Festa del Crisantem",
+   "de": "Chrysanthemenfest",
+   "es": "Fiesta del Crisantemo",
+   "es-419": "Festival del Crisantemo",
+   "fr": "Fête des Chrysanthèmes",
+   "fr-CA": "Fête des Chrysanthèmes",
+   "id": "Festival Krisan",
+   "it": "Festa dei Crisantemi",
+   "ja": "菊まつり",
+   "ko": "국화 축제",
+   "nl": "Chrysantenfeest",
+   "pl": "Święto Chryzantem",
+   "pt-BR": "Festival do Crisântemo",
+   "pt-PT": "Festival do Crisântemo",
+   "th": "เทศกาลดอกเบญจมาศ",
+   "zh-Hant": "菊花節"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "chrysanthemum-festival-1.webp",
+    "name": {
+     "en": "Maple leaf",
+     "ca": "Fulla d'auró",
+     "de": "Ahornblatt",
+     "es": "Hoja de arce",
+     "es-419": "Hoja de maple",
+     "fr": "Feuille d'érable",
+     "fr-CA": "Feuille d'érable",
+     "id": "Daun maple",
+     "it": "Foglia d'acero",
+     "ja": "もみじ",
+     "ko": "단풍잎",
+     "nl": "Esdoornblad",
+     "pl": "Liść klonu",
+     "pt-BR": "Folha de bordo",
+     "pt-PT": "Folha de ácer",
+     "th": "ใบเมเปิล",
+     "zh-Hant": "楓葉"
+    }
+   },
+   {
+    "file": "chrysanthemum-festival-2.webp",
+    "name": {
+     "en": "Sword guard",
+     "ca": "Guarda d'espasa",
+     "de": "Stichblatt",
+     "es": "Guarda de espada",
+     "es-419": "Guarda de espada",
+     "fr": "Garde de sabre",
+     "fr-CA": "Garde de sabre",
+     "id": "Pelindung pedang",
+     "it": "Guardia di spada",
+     "ja": "鍔",
+     "ko": "칼코등이",
+     "nl": "Zwaardplaat",
+     "pl": "Jelec",
+     "pt-BR": "Guarda de espada",
+     "pt-PT": "Guarda de espada",
+     "th": "กระบังดาบ",
+     "zh-Hant": "刀鐔"
+    }
+   },
+   {
+    "file": "chrysanthemum-festival-3.webp",
+    "name": {
+     "en": "Cloisonné vase",
+     "ca": "Gerro cloisonné",
+     "de": "Cloisonné-Vase",
+     "es": "Jarrón cloisonné",
+     "es-419": "Jarrón cloisonné",
+     "fr": "Vase cloisonné",
+     "fr-CA": "Vase cloisonné",
+     "id": "Vas cloisonné",
+     "it": "Vaso cloisonné",
+     "ja": "七宝焼の花瓶",
+     "ko": "칠보 꽃병",
+     "nl": "Cloisonnévaas",
+     "pl": "Wazon cloisonné",
+     "pt-BR": "Vaso cloisonné",
+     "pt-PT": "Vaso cloisonné",
+     "th": "แจกันลงยา",
+     "zh-Hant": "景泰藍花瓶"
+    }
+   },
+   {
+    "file": "chrysanthemum-festival-4.webp",
+    "name": {
+     "en": "Iron teapot",
+     "ca": "Tetera de ferro",
+     "de": "Eiserne Teekanne",
+     "es": "Tetera de hierro",
+     "es-419": "Tetera de hierro",
+     "fr": "Théière en fonte",
+     "fr-CA": "Théière en fonte",
+     "id": "Teko besi",
+     "it": "Teiera di ghisa",
+     "ja": "鉄瓶",
+     "ko": "무쇠 주전자",
+     "nl": "IJzeren theepot",
+     "pl": "Żeliwny czajniczek",
+     "pt-BR": "Bule de ferro",
+     "pt-PT": "Bule de ferro",
+     "th": "กาน้ำเหล็ก",
+     "zh-Hant": "鐵壺"
+    }
+   },
+   {
+    "file": "chrysanthemum-festival-5.webp",
+    "name": {
+     "en": "Tea bowl",
+     "ca": "Bol de te",
+     "de": "Teeschale",
+     "es": "Cuenco de té",
+     "es-419": "Tazón de té",
+     "fr": "Bol à thé",
+     "fr-CA": "Bol à thé",
+     "id": "Mangkuk teh",
+     "it": "Ciotola da tè",
+     "ja": "茶わん",
+     "ko": "찻사발",
+     "nl": "Theekom",
+     "pl": "Czarka do herbaty",
+     "pt-BR": "Tigela de chá",
+     "pt-PT": "Taça de chá",
+     "th": "ถ้วยชา",
+     "zh-Hant": "茶碗"
+    }
+   },
+   {
+    "file": "chrysanthemum-festival-6.webp",
+    "name": {
+     "en": "Chestnut burr",
+     "ca": "Pellofa de castanya",
+     "de": "Kastanienigel",
+     "es": "Erizo de castaña",
+     "es-419": "Erizo de castaña",
+     "fr": "Bogue de châtaigne",
+     "fr-CA": "Bogue de châtaigne",
+     "id": "Kulit berduri kastanye",
+     "it": "Riccio di castagna",
+     "ja": "いが栗",
+     "ko": "밤송이",
+     "nl": "Kastanjebolster",
+     "pl": "Łupina kasztana",
+     "pt-BR": "Ouriço de castanha",
+     "pt-PT": "Ouriço de castanha",
+     "th": "เปลือกเกาลัดหนาม",
+     "zh-Hant": "帶刺栗子"
+    }
+   }
+  ]
+ },
+ {
+  "id": "horseback-archers",
+  "title": {
+   "en": "Horseback Archers",
+   "ca": "Arquers a Cavall",
+   "de": "Bogenreiter",
+   "es": "Arqueros a Caballo",
+   "es-419": "Arqueros a Caballo",
+   "fr": "Archers à Cheval",
+   "fr-CA": "Archers à Cheval",
+   "id": "Pemanah Berkuda",
+   "it": "Arcieri a Cavallo",
+   "ja": "流鏑馬",
+   "ko": "기마 궁수",
+   "nl": "Boogschutters te Paard",
+   "pl": "Łucznicy Konni",
+   "pt-BR": "Arqueiros a Cavalo",
+   "pt-PT": "Arqueiros a Cavalo",
+   "th": "นักธนูบนหลังม้า",
+   "zh-Hant": "騎射祭"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "horseback-archers-1.webp",
+    "name": {
+     "en": "Target board",
+     "ca": "Diana",
+     "de": "Zielscheibe",
+     "es": "Diana",
+     "es-419": "Diana",
+     "fr": "Cible",
+     "fr-CA": "Cible",
+     "id": "Papan sasaran",
+     "it": "Bersaglio",
+     "ja": "的",
+     "ko": "과녁",
+     "nl": "Schietschijf",
+     "pl": "Tarcza strzelecka",
+     "pt-BR": "Alvo",
+     "pt-PT": "Alvo",
+     "th": "เป้ายิงธนู",
+     "zh-Hant": "箭靶"
+    }
+   },
+   {
+    "file": "horseback-archers-2.webp",
+    "name": {
+     "en": "Ginkgo leaf",
+     "ca": "Fulla de ginkgo",
+     "de": "Ginkgoblatt",
+     "es": "Hoja de ginkgo",
+     "es-419": "Hoja de ginkgo",
+     "fr": "Feuille de ginkgo",
+     "fr-CA": "Feuille de ginkgo",
+     "id": "Daun ginkgo",
+     "it": "Foglia di ginkgo",
+     "ja": "イチョウの葉",
+     "ko": "은행잎",
+     "nl": "Ginkgoblad",
+     "pl": "Liść miłorzębu",
+     "pt-BR": "Folha de ginkgo",
+     "pt-PT": "Folha de ginkgo",
+     "th": "ใบแปะก๊วย",
+     "zh-Hant": "銀杏葉"
+    }
+   },
+   {
+    "file": "horseback-archers-3.webp",
+    "name": {
+     "en": "Quiver",
+     "ca": "Buirac",
+     "de": "Köcher",
+     "es": "Carcaj",
+     "es-419": "Carcaj",
+     "fr": "Carquois",
+     "fr-CA": "Carquois",
+     "id": "Wadah panah",
+     "it": "Faretra",
+     "ja": "矢筒",
+     "ko": "화살통",
+     "nl": "Pijlkoker",
+     "pl": "Kołczan",
+     "pt-BR": "Aljava",
+     "pt-PT": "Aljava",
+     "th": "กระบอกธนู",
+     "zh-Hant": "箭筒"
+    }
+   },
+   {
+    "file": "horseback-archers-4.webp",
+    "name": {
+     "en": "Barrel drum",
+     "ca": "Tambor de barril",
+     "de": "Fasstrommel",
+     "es": "Tambor de barril",
+     "es-419": "Tambor de barril",
+     "fr": "Tambour tonneau",
+     "fr-CA": "Tambour tonneau",
+     "id": "Bedug",
+     "it": "Tamburo a botte",
+     "ja": "大太鼓",
+     "ko": "큰북",
+     "nl": "Tontrom",
+     "pl": "Bęben beczkowy",
+     "pt-BR": "Tambor de barril",
+     "pt-PT": "Tambor de barril",
+     "th": "กลองถัง",
+     "zh-Hant": "桶鼓"
+    }
+   },
+   {
+    "file": "horseback-archers-5.webp",
+    "name": {
+     "en": "Silk banner",
+     "ca": "Estendard de seda",
+     "de": "Seidenbanner",
+     "es": "Estandarte de seda",
+     "es-419": "Estandarte de seda",
+     "fr": "Bannière de soie",
+     "fr-CA": "Bannière de soie",
+     "id": "Panji sutra",
+     "it": "Stendardo di seta",
+     "ja": "絹の旗",
+     "ko": "비단 깃발",
+     "nl": "Zijden banier",
+     "pl": "Jedwabny sztandar",
+     "pt-BR": "Estandarte de seda",
+     "pt-PT": "Estandarte de seda",
+     "th": "ธงผ้าไหม",
+     "zh-Hant": "絲綢旗幟"
+    }
+   },
+   {
+    "file": "horseback-archers-6.webp",
+    "name": {
+     "en": "Green helmet",
+     "ca": "Casc verd",
+     "de": "Grüner Helm",
+     "es": "Casco verde",
+     "es-419": "Casco verde",
+     "fr": "Casque vert",
+     "fr-CA": "Casque vert",
+     "id": "Helm hijau",
+     "it": "Elmo verde",
+     "ja": "緑のかぶと",
+     "ko": "초록 투구",
+     "nl": "Groene helm",
+     "pl": "Zielony hełm",
+     "pt-BR": "Elmo verde",
+     "pt-PT": "Elmo verde",
+     "th": "หมวกเกราะเขียว",
+     "zh-Hant": "綠色頭盔"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pirate-day",
+  "title": {
+   "en": "Pirate Day",
+   "ca": "Dia Pirata",
+   "de": "Piratentag",
+   "es": "Día Pirata",
+   "es-419": "Día Pirata",
+   "fr": "Journée des Pirates",
+   "fr-CA": "Journée des Pirates",
+   "id": "Hari Bajak Laut",
+   "it": "Giornata dei Pirati",
+   "ja": "海賊の日",
+   "ko": "해적의 날",
+   "nl": "Piratendag",
+   "pl": "Dzień Pirata",
+   "pt-BR": "Dia do Pirata",
+   "pt-PT": "Dia do Pirata",
+   "th": "วันโจรสลัด",
+   "zh-Hant": "海盜日"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "pirate-day-1.webp",
+    "name": {
+     "en": "Skull bandana",
+     "ca": "Mocador de calavera",
+     "de": "Totenkopftuch",
+     "es": "Pañuelo de calavera",
+     "es-419": "Paliacate de calavera",
+     "fr": "Bandana tête de mort",
+     "fr-CA": "Bandana tête de mort",
+     "id": "Bandana tengkorak",
+     "it": "Bandana col teschio",
+     "ja": "ドクロのバンダナ",
+     "ko": "해골 두건",
+     "nl": "Doodshoofdbandana",
+     "pl": "Bandana z czaszką",
+     "pt-BR": "Bandana de caveira",
+     "pt-PT": "Lenço de caveira",
+     "th": "ผ้าโพกหัวกะโหลก",
+     "zh-Hant": "骷髏頭巾"
+    }
+   },
+   {
+    "file": "pirate-day-2.webp",
+    "name": {
+     "en": "Parrot",
+     "ca": "Lloro",
+     "de": "Papagei",
+     "es": "Loro",
+     "es-419": "Perico",
+     "fr": "Perroquet",
+     "fr-CA": "Perroquet",
+     "id": "Burung beo",
+     "it": "Pappagallo",
+     "ja": "オウム",
+     "ko": "앵무새",
+     "nl": "Papegaai",
+     "pl": "Papuga",
+     "pt-BR": "Papagaio",
+     "pt-PT": "Papagaio",
+     "th": "นกแก้ว",
+     "zh-Hant": "鸚鵡"
+    }
+   },
+   {
+    "file": "pirate-day-3.webp",
+    "name": {
+     "en": "Ship's lantern",
+     "ca": "Fanal de vaixell",
+     "de": "Schiffslaterne",
+     "es": "Farol de barco",
+     "es-419": "Farol de barco",
+     "fr": "Fanal",
+     "fr-CA": "Fanal",
+     "id": "Lentera kapal",
+     "it": "Lanterna di bordo",
+     "ja": "船のランタン",
+     "ko": "선박 랜턴",
+     "nl": "Scheepslantaarn",
+     "pl": "Latarnia okrętowa",
+     "pt-BR": "Lampião de navio",
+     "pt-PT": "Lanterna de navio",
+     "th": "ตะเกียงเรือ",
+     "zh-Hant": "船燈"
+    }
+   },
+   {
+    "file": "pirate-day-4.webp",
+    "name": {
+     "en": "Pirate ship",
+     "ca": "Vaixell pirata",
+     "de": "Piratenschiff",
+     "es": "Barco pirata",
+     "es-419": "Barco pirata",
+     "fr": "Bateau pirate",
+     "fr-CA": "Bateau pirate",
+     "id": "Kapal bajak laut",
+     "it": "Nave pirata",
+     "ja": "海賊船",
+     "ko": "해적선",
+     "nl": "Piratenschip",
+     "pl": "Statek piracki",
+     "pt-BR": "Navio pirata",
+     "pt-PT": "Navio pirata",
+     "th": "เรือโจรสลัด",
+     "zh-Hant": "海盜船"
+    }
+   },
+   {
+    "file": "pirate-day-5.webp",
+    "name": {
+     "en": "Conch horn",
+     "ca": "Cargol pirata",
+     "de": "Muschelhorn",
+     "es": "Caracola pirata",
+     "es-419": "Caracol pirata",
+     "fr": "Conque d'appel",
+     "fr-CA": "Conque d'appel",
+     "id": "Terompet kerang",
+     "it": "Corno di conchiglia",
+     "ja": "ほら貝",
+     "ko": "소라 나팔",
+     "nl": "Schelphoorn",
+     "pl": "Róg z muszli",
+     "pt-BR": "Búzio pirata",
+     "pt-PT": "Búzio de sopro",
+     "th": "แตรหอยสังข์",
+     "zh-Hant": "海螺號角"
+    }
+   },
+   {
+    "file": "pirate-day-6.webp",
+    "name": {
+     "en": "Treasure heap",
+     "ca": "Munt de tresors",
+     "de": "Schatzhaufen",
+     "es": "Montón de tesoros",
+     "es-419": "Montón de tesoros",
+     "fr": "Tas de trésors",
+     "fr-CA": "Tas de trésors",
+     "id": "Tumpukan harta",
+     "it": "Mucchio di tesori",
+     "ja": "財宝の山",
+     "ko": "보물 더미",
+     "nl": "Schattenhoop",
+     "pl": "Stos skarbów",
+     "pt-BR": "Pilha de tesouros",
+     "pt-PT": "Monte de tesouros",
+     "th": "กองสมบัติ",
+     "zh-Hant": "寶藏堆"
+    }
+   }
+  ]
+ },
+ {
+  "id": "la-merce",
+  "title": {
+   "en": "La Mercè",
+   "ca": "La Mercè",
+   "de": "La Mercè",
+   "es": "La Mercè",
+   "es-419": "La Mercè",
+   "fr": "La Mercè",
+   "fr-CA": "La Mercè",
+   "id": "La Mercè",
+   "it": "La Mercè",
+   "ja": "メルセ祭",
+   "ko": "라 메르세 축제",
+   "nl": "La Mercè",
+   "pl": "La Mercè",
+   "pt-BR": "La Mercè",
+   "pt-PT": "La Mercè",
+   "th": "เทศกาลลาแมร์เซ",
+   "zh-Hant": "梅爾塞節"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "la-merce-1.webp",
+    "name": {
+     "en": "Devil mask",
+     "ca": "Màscara de diable",
+     "de": "Teufelsmaske",
+     "es": "Máscara de diablo",
+     "es-419": "Máscara de diablo",
+     "fr": "Masque de diable",
+     "fr-CA": "Masque de diable",
+     "id": "Topeng iblis",
+     "it": "Maschera da diavolo",
+     "ja": "悪魔の面",
+     "ko": "악마 가면",
+     "nl": "Duivelsmasker",
+     "pl": "Maska diabła",
+     "pt-BR": "Máscara de diabo",
+     "pt-PT": "Máscara de diabo",
+     "th": "หน้ากากปีศาจ",
+     "zh-Hant": "惡魔面具"
+    }
+   },
+   {
+    "file": "la-merce-2.webp",
+    "name": {
+     "en": "Eagle head",
+     "ca": "Cap d'àliga",
+     "de": "Adlerkopf",
+     "es": "Cabeza de águila",
+     "es-419": "Cabeza de águila",
+     "fr": "Tête d'aigle",
+     "fr-CA": "Tête d'aigle",
+     "id": "Kepala elang",
+     "it": "Testa d'aquila",
+     "ja": "鷲の頭",
+     "ko": "독수리 머리",
+     "nl": "Adelaarskop",
+     "pl": "Głowa orła",
+     "pt-BR": "Cabeça de águia",
+     "pt-PT": "Cabeça de águia",
+     "th": "หัวนกอินทรี",
+     "zh-Hant": "鷹頭"
+    }
+   },
+   {
+    "file": "la-merce-3.webp",
+    "name": {
+     "en": "Mosaic lizard",
+     "ca": "Drac de trencadís",
+     "de": "Mosaikechse",
+     "es": "Lagarto de mosaico",
+     "es-419": "Lagartija de mosaico",
+     "fr": "Lézard en mosaïque",
+     "fr-CA": "Lézard en mosaïque",
+     "id": "Kadal mozaik",
+     "it": "Lucertola a mosaico",
+     "ja": "モザイクのトカゲ",
+     "ko": "모자이크 도마뱀",
+     "nl": "Mozaïekhagedis",
+     "pl": "Mozaikowa jaszczurka",
+     "pt-BR": "Lagarto de mosaico",
+     "pt-PT": "Lagarto de mosaico",
+     "th": "กิ้งก่าโมเสก",
+     "zh-Hant": "馬賽克蜥蜴"
+    }
+   },
+   {
+    "file": "la-merce-4.webp",
+    "name": {
+     "en": "Festival horn",
+     "ca": "Gralla",
+     "de": "Festhorn",
+     "es": "Gralla",
+     "es-419": "Trompeta de fiesta",
+     "fr": "Cor de fête",
+     "fr-CA": "Cor de fête",
+     "id": "Terompet festival",
+     "it": "Corno di festa",
+     "ja": "祭りの笛",
+     "ko": "축제 피리",
+     "nl": "Feesthoorn",
+     "pl": "Róg świąteczny",
+     "pt-BR": "Corneta de festa",
+     "pt-PT": "Corneta de festa",
+     "th": "ปี่งานเทศกาล",
+     "zh-Hant": "節慶號角"
+    }
+   },
+   {
+    "file": "la-merce-5.webp",
+    "name": {
+     "en": "Rose",
+     "ca": "Rosa",
+     "de": "Rose",
+     "es": "Rosa",
+     "es-419": "Rosa",
+     "fr": "Rose",
+     "fr-CA": "Rose",
+     "id": "Mawar",
+     "it": "Rosa",
+     "ja": "バラ",
+     "ko": "장미",
+     "nl": "Roos",
+     "pl": "Róża",
+     "pt-BR": "Rosa",
+     "pt-PT": "Rosa",
+     "th": "กุหลาบ",
+     "zh-Hant": "玫瑰"
+    }
+   },
+   {
+    "file": "la-merce-6.webp",
+    "name": {
+     "en": "Espadrille",
+     "ca": "Espardenya",
+     "de": "Espadrille",
+     "es": "Alpargata",
+     "es-419": "Alpargata",
+     "fr": "Espadrille",
+     "fr-CA": "Espadrille",
+     "id": "Espadrille",
+     "it": "Espadrillas",
+     "ja": "エスパドリーユ",
+     "ko": "에스파드리유",
+     "nl": "Espadrille",
+     "pl": "Espadryl",
+     "pt-BR": "Alpargata",
+     "pt-PT": "Alpercata",
+     "th": "รองเท้าเอสปาดริล",
+     "zh-Hant": "草編鞋"
+    }
+   }
+  ]
+ },
+ {
+  "id": "gorilla-day",
+  "title": {
+   "en": "Gorilla Day",
+   "ca": "Dia del Goril·la",
+   "de": "Gorillatag",
+   "es": "Día del Gorila",
+   "es-419": "Día del Gorila",
+   "fr": "Journée du Gorille",
+   "fr-CA": "Journée du Gorille",
+   "id": "Hari Gorila",
+   "it": "Giornata del Gorilla",
+   "ja": "ゴリラの日",
+   "ko": "고릴라의 날",
+   "nl": "Gorilladag",
+   "pl": "Dzień Goryla",
+   "pt-BR": "Dia do Gorila",
+   "pt-PT": "Dia do Gorila",
+   "th": "วันกอริลลา",
+   "zh-Hant": "大猩猩日"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "gorilla-day-1.webp",
+    "name": {
+     "en": "Volcano",
+     "ca": "Volcà",
+     "de": "Vulkan",
+     "es": "Volcán",
+     "es-419": "Volcán",
+     "fr": "Volcan",
+     "fr-CA": "Volcan",
+     "id": "Gunung api",
+     "it": "Vulcano",
+     "ja": "火山",
+     "ko": "화산",
+     "nl": "Vulkaan",
+     "pl": "Wulkan",
+     "pt-BR": "Vulcão",
+     "pt-PT": "Vulcão",
+     "th": "ภูเขาไฟ",
+     "zh-Hant": "火山"
+    }
+   },
+   {
+    "file": "gorilla-day-2.webp",
+    "name": {
+     "en": "Binoculars",
+     "ca": "Prismàtics",
+     "de": "Fernglas",
+     "es": "Prismáticos",
+     "es-419": "Binoculares",
+     "fr": "Jumelles",
+     "fr-CA": "Jumelles",
+     "id": "Teropong",
+     "it": "Binocolo",
+     "ja": "双眼鏡",
+     "ko": "쌍안경",
+     "nl": "Verrekijker",
+     "pl": "Lornetka",
+     "pt-BR": "Binóculo",
+     "pt-PT": "Binóculos",
+     "th": "กล้องส่องทางไกล",
+     "zh-Hant": "雙筒望遠鏡"
+    }
+   },
+   {
+    "file": "gorilla-day-3.webp",
+    "name": {
+     "en": "Ranger badge",
+     "ca": "Insígnia forestal",
+     "de": "Ranger-Abzeichen",
+     "es": "Insignia de guarda",
+     "es-419": "Insignia de guardabosques",
+     "fr": "Insigne de garde",
+     "fr-CA": "Insigne de garde",
+     "id": "Lencana jagawana",
+     "it": "Distintivo da ranger",
+     "ja": "レンジャーバッジ",
+     "ko": "레인저 배지",
+     "nl": "Rangerbadge",
+     "pl": "Odznaka strażnika",
+     "pt-BR": "Distintivo de guarda",
+     "pt-PT": "Crachá de guarda",
+     "th": "เข็มพิทักษ์ป่า",
+     "zh-Hant": "巡守員徽章"
+    }
+   },
+   {
+    "file": "gorilla-day-4.webp",
+    "name": {
+     "en": "Wild figs",
+     "ca": "Figues silvestres",
+     "de": "Wilde Feigen",
+     "es": "Higos silvestres",
+     "es-419": "Higos silvestres",
+     "fr": "Figues sauvages",
+     "fr-CA": "Figues sauvages",
+     "id": "Ara liar",
+     "it": "Fichi selvatici",
+     "ja": "野生のイチジク",
+     "ko": "야생 무화과",
+     "nl": "Wilde vijgen",
+     "pl": "Dzikie figi",
+     "pt-BR": "Figos silvestres",
+     "pt-PT": "Figos selvagens",
+     "th": "มะเดื่อป่า",
+     "zh-Hant": "野生無花果"
+    }
+   },
+   {
+    "file": "gorilla-day-5.webp",
+    "name": {
+     "en": "Trail camera",
+     "ca": "Càmera de fototrampeig",
+     "de": "Wildkamera",
+     "es": "Cámara de fototrampeo",
+     "es-419": "Cámara trampa",
+     "fr": "Piège photo",
+     "fr-CA": "Piège photo",
+     "id": "Kamera jebak",
+     "it": "Fototrappola",
+     "ja": "トレイルカメラ",
+     "ko": "무인 카메라",
+     "nl": "Wildcamera",
+     "pl": "Fotopułapka",
+     "pt-BR": "Câmera trap",
+     "pt-PT": "Câmara de vigilância",
+     "th": "กล้องดักถ่าย",
+     "zh-Hant": "自動相機"
+    }
+   },
+   {
+    "file": "gorilla-day-6.webp",
+    "name": {
+     "en": "Bamboo",
+     "ca": "Bambú",
+     "de": "Bambus",
+     "es": "Bambú",
+     "es-419": "Bambú",
+     "fr": "Bambou",
+     "fr-CA": "Bambou",
+     "id": "Bambu",
+     "it": "Bambù",
+     "ja": "竹",
+     "ko": "대나무",
+     "nl": "Bamboe",
+     "pl": "Bambus",
+     "pt-BR": "Bambu",
+     "pt-PT": "Bambu",
+     "th": "ไผ่",
+     "zh-Hant": "竹子"
+    }
+   }
+  ]
+ },
+ {
+  "id": "san-miguel",
+  "title": {
+   "en": "San Miguel",
+   "ca": "Sant Miquel",
+   "de": "San Miguel",
+   "es": "San Miguel",
+   "es-419": "San Miguel",
+   "fr": "Saint-Michel",
+   "fr-CA": "Saint-Michel",
+   "id": "San Miguel",
+   "it": "San Michele",
+   "ja": "サン・ミゲル",
+   "ko": "산 미겔",
+   "nl": "San Miguel",
+   "pl": "San Miguel",
+   "pt-BR": "São Miguel",
+   "pt-PT": "São Miguel",
+   "th": "ซานมิเกล",
+   "zh-Hant": "聖米格爾"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "san-miguel-1.webp",
+    "name": {
+     "en": "Apple",
+     "ca": "Poma",
+     "de": "Apfel",
+     "es": "Manzana",
+     "es-419": "Manzana",
+     "fr": "Pomme",
+     "fr-CA": "Pomme",
+     "id": "Apel",
+     "it": "Mela",
+     "ja": "リンゴ",
+     "ko": "사과",
+     "nl": "Appel",
+     "pl": "Jabłko",
+     "pt-BR": "Maçã",
+     "pt-PT": "Maçã",
+     "th": "แอปเปิล",
+     "zh-Hant": "蘋果"
+    }
+   },
+   {
+    "file": "san-miguel-2.webp",
+    "name": {
+     "en": "Wheat sheaf",
+     "ca": "Garba de blat",
+     "de": "Weizengarbe",
+     "es": "Gavilla de trigo",
+     "es-419": "Gavilla de trigo",
+     "fr": "Gerbe de blé",
+     "fr-CA": "Gerbe de blé",
+     "id": "Ikat gandum",
+     "it": "Covone di grano",
+     "ja": "麦の束",
+     "ko": "밀단",
+     "nl": "Korenschoof",
+     "pl": "Snop pszenicy",
+     "pt-BR": "Feixe de trigo",
+     "pt-PT": "Molho de trigo",
+     "th": "ฟ่อนข้าวสาลี",
+     "zh-Hant": "麥束"
+    }
+   },
+   {
+    "file": "san-miguel-3.webp",
+    "name": {
+     "en": "Well bucket",
+     "ca": "Galleda del pou",
+     "de": "Brunneneimer",
+     "es": "Cubo del pozo",
+     "es-419": "Cubeta del pozo",
+     "fr": "Seau de puits",
+     "fr-CA": "Seau de puits",
+     "id": "Ember sumur",
+     "it": "Secchio del pozzo",
+     "ja": "井戸のつるべ",
+     "ko": "우물 두레박",
+     "nl": "Putemmer",
+     "pl": "Wiadro studzienne",
+     "pt-BR": "Balde do poço",
+     "pt-PT": "Balde do poço",
+     "th": "ถังตักน้ำบ่อ",
+     "zh-Hant": "井水桶"
+    }
+   },
+   {
+    "file": "san-miguel-4.webp",
+    "name": {
+     "en": "Grapes",
+     "ca": "Raïm",
+     "de": "Trauben",
+     "es": "Uvas",
+     "es-419": "Uvas",
+     "fr": "Raisins",
+     "fr-CA": "Raisins",
+     "id": "Anggur",
+     "it": "Uva",
+     "ja": "ブドウ",
+     "ko": "포도",
+     "nl": "Druiven",
+     "pl": "Winogrona",
+     "pt-BR": "Uvas",
+     "pt-PT": "Uvas",
+     "th": "องุ่น",
+     "zh-Hant": "葡萄"
+    }
+   },
+   {
+    "file": "san-miguel-5.webp",
+    "name": {
+     "en": "Dahlia",
+     "ca": "Dàlia",
+     "de": "Dahlie",
+     "es": "Dalia",
+     "es-419": "Dalia",
+     "fr": "Dahlia",
+     "fr-CA": "Dahlia",
+     "id": "Dahlia",
+     "it": "Dalia",
+     "ja": "ダリア",
+     "ko": "달리아",
+     "nl": "Dahlia",
+     "pl": "Dalia",
+     "pt-BR": "Dália",
+     "pt-PT": "Dália",
+     "th": "ดอกรักเร่",
+     "zh-Hant": "大理花"
+    }
+   },
+   {
+    "file": "san-miguel-6.webp",
+    "name": {
+     "en": "Pear",
+     "ca": "Pera",
+     "de": "Birne",
+     "es": "Pera",
+     "es-419": "Pera",
+     "fr": "Poire",
+     "fr-CA": "Poire",
+     "id": "Pir",
+     "it": "Pera",
+     "ja": "洋ナシ",
+     "ko": "배",
+     "nl": "Peer",
+     "pl": "Gruszka",
+     "pt-BR": "Pera",
+     "pt-PT": "Pera",
+     "th": "ลูกแพร์",
+     "zh-Hant": "西洋梨"
+    }
+   }
+  ]
+ },
+ {
+  "id": "coffee-day",
+  "title": {
+   "en": "Coffee Day",
+   "ca": "Dia del Cafè",
+   "de": "Tag des Kaffees",
+   "es": "Día del Café",
+   "es-419": "Día del Café",
+   "fr": "Journée du Café",
+   "fr-CA": "Journée du Café",
+   "id": "Hari Kopi",
+   "it": "Giornata del Caffè",
+   "ja": "コーヒーの日",
+   "ko": "커피의 날",
+   "nl": "Koffiedag",
+   "pl": "Dzień Kawy",
+   "pt-BR": "Dia do Café",
+   "pt-PT": "Dia do Café",
+   "th": "วันกาแฟ",
+   "zh-Hant": "咖啡日"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "coffee-day-1.webp",
+    "name": {
+     "en": "Coffee cherries",
+     "ca": "Cireres de cafè",
+     "de": "Kaffeekirschen",
+     "es": "Cerezas de café",
+     "es-419": "Cerezas de café",
+     "fr": "Cerises de café",
+     "fr-CA": "Cerises de café",
+     "id": "Buah kopi",
+     "it": "Ciliegie di caffè",
+     "ja": "コーヒーチェリー",
+     "ko": "커피 체리",
+     "nl": "Koffiebessen",
+     "pl": "Owoce kawowca",
+     "pt-BR": "Café cereja",
+     "pt-PT": "Cerejas de café",
+     "th": "ผลกาแฟ",
+     "zh-Hant": "咖啡果"
+    }
+   },
+   {
+    "file": "coffee-day-2.webp",
+    "name": {
+     "en": "Gooseneck kettle",
+     "ca": "Bullidor coll de cigne",
+     "de": "Schwanenhalskessel",
+     "es": "Hervidor cuello de cisne",
+     "es-419": "Tetera cuello de cisne",
+     "fr": "Bouilloire col de cygne",
+     "fr-CA": "Bouilloire col de cygne",
+     "id": "Ketel leher angsa",
+     "it": "Bollitore a collo d'oca",
+     "ja": "細口ケトル",
+     "ko": "드립 주전자",
+     "nl": "Zwanenhalsketel",
+     "pl": "Czajnik z gęsią szyjką",
+     "pt-BR": "Chaleira bico de ganso",
+     "pt-PT": "Chaleira de bico",
+     "th": "กาคอห่าน",
+     "zh-Hant": "細口壺"
+    }
+   },
+   {
+    "file": "coffee-day-3.webp",
+    "name": {
+     "en": "Stovetop pot",
+     "ca": "Cafetera italiana",
+     "de": "Espressokocher",
+     "es": "Cafetera italiana",
+     "es-419": "Cafetera italiana",
+     "fr": "Cafetière italienne",
+     "fr-CA": "Cafetière italienne",
+     "id": "Moka pot",
+     "it": "Moka",
+     "ja": "マキネッタ",
+     "ko": "모카포트",
+     "nl": "Percolator",
+     "pl": "Kawiarka",
+     "pt-BR": "Cafeteira italiana",
+     "pt-PT": "Cafeteira italiana",
+     "th": "หม้อต้มโมก้า",
+     "zh-Hant": "摩卡壺"
+    }
+   },
+   {
+    "file": "coffee-day-4.webp",
+    "name": {
+     "en": "Hand grinder",
+     "ca": "Molinet de cafè",
+     "de": "Handmühle",
+     "es": "Molinillo de café",
+     "es-419": "Molino de café",
+     "fr": "Moulin à main",
+     "fr-CA": "Moulin à main",
+     "id": "Penggiling manual",
+     "it": "Macinino",
+     "ja": "手挽きミル",
+     "ko": "핸드 그라인더",
+     "nl": "Handmolen",
+     "pl": "Młynek ręczny",
+     "pt-BR": "Moedor manual",
+     "pt-PT": "Moinho manual",
+     "th": "เครื่องบดมือ",
+     "zh-Hant": "手搖磨豆機"
+    }
+   },
+   {
+    "file": "coffee-day-5.webp",
+    "name": {
+     "en": "Takeaway cup",
+     "ca": "Got per emportar",
+     "de": "Coffee-to-go-Becher",
+     "es": "Vaso para llevar",
+     "es-419": "Vaso para llevar",
+     "fr": "Gobelet à emporter",
+     "fr-CA": "Gobelet à emporter",
+     "id": "Gelas kopi",
+     "it": "Bicchiere da asporto",
+     "ja": "テイクアウトカップ",
+     "ko": "테이크아웃 컵",
+     "nl": "Koffiebeker",
+     "pl": "Kubek na wynos",
+     "pt-BR": "Copo para viagem",
+     "pt-PT": "Copo para levar",
+     "th": "แก้วเทคอะเวย์",
+     "zh-Hant": "外帶杯"
+    }
+   },
+   {
+    "file": "coffee-day-6.webp",
+    "name": {
+     "en": "Bean tin",
+     "ca": "Llauna de cafè",
+     "de": "Bohnendose",
+     "es": "Lata de café",
+     "es-419": "Lata de café",
+     "fr": "Boîte à café",
+     "fr-CA": "Boîte à café",
+     "id": "Kaleng biji kopi",
+     "it": "Barattolo di caffè",
+     "ja": "コーヒー缶",
+     "ko": "원두 캔",
+     "nl": "Bonenblik",
+     "pl": "Puszka ziaren",
+     "pt-BR": "Lata de café",
+     "pt-PT": "Lata de café",
+     "th": "กระป๋องเมล็ดกาแฟ",
+     "zh-Hant": "咖啡豆罐"
+    }
+   }
+  ]
+ },
+ {
+  "id": "balloon-fiesta",
+  "title": {
+   "en": "Balloon Fiesta",
+   "ca": "Festa dels Globus",
+   "de": "Ballonfiesta",
+   "es": "Fiesta de los Globos",
+   "es-419": "Festival del Globo",
+   "fr": "Festival de Montgolfières",
+   "fr-CA": "Festival de Montgolfières",
+   "id": "Fiesta Balon",
+   "it": "Festival delle Mongolfiere",
+   "ja": "バルーンフィエスタ",
+   "ko": "열기구 축제",
+   "nl": "Ballonfiesta",
+   "pl": "Fiesta Balonowa",
+   "pt-BR": "Festival de Balões",
+   "pt-PT": "Festival de Balões",
+   "th": "เทศกาลบอลลูน",
+   "zh-Hant": "熱氣球節"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "balloon-fiesta-1.webp",
+    "name": {
+     "en": "Hot-air balloon",
+     "ca": "Globus aerostàtic",
+     "de": "Heißluftballon",
+     "es": "Globo aerostático",
+     "es-419": "Globo aerostático",
+     "fr": "Montgolfière",
+     "fr-CA": "Montgolfière",
+     "id": "Balon udara",
+     "it": "Mongolfiera",
+     "ja": "熱気球",
+     "ko": "열기구",
+     "nl": "Luchtballon",
+     "pl": "Balon",
+     "pt-BR": "Balão de ar quente",
+     "pt-PT": "Balão de ar quente",
+     "th": "บอลลูน",
+     "zh-Hant": "熱氣球"
+    }
+   },
+   {
+    "file": "balloon-fiesta-2.webp",
+    "name": {
+     "en": "Burner",
+     "ca": "Cremador",
+     "de": "Brenner",
+     "es": "Quemador",
+     "es-419": "Quemador",
+     "fr": "Brûleur",
+     "fr-CA": "Brûleur",
+     "id": "Pembakar",
+     "it": "Bruciatore",
+     "ja": "バーナー",
+     "ko": "버너",
+     "nl": "Brander",
+     "pl": "Palnik",
+     "pt-BR": "Queimador",
+     "pt-PT": "Queimador",
+     "th": "หัวเผา",
+     "zh-Hant": "燃燒器"
+    }
+   },
+   {
+    "file": "balloon-fiesta-3.webp",
+    "name": {
+     "en": "Windsock",
+     "ca": "Mànega de vent",
+     "de": "Windsack",
+     "es": "Manga de viento",
+     "es-419": "Manga de viento",
+     "fr": "Manche à air",
+     "fr-CA": "Manche à air",
+     "id": "Kantong angin",
+     "it": "Manica a vento",
+     "ja": "吹き流し",
+     "ko": "바람자루",
+     "nl": "Windzak",
+     "pl": "Rękaw lotniskowy",
+     "pt-BR": "Biruta",
+     "pt-PT": "Manga de vento",
+     "th": "ถุงลม",
+     "zh-Hant": "風向袋"
+    }
+   },
+   {
+    "file": "balloon-fiesta-4.webp",
+    "name": {
+     "en": "Wicker gondola",
+     "ca": "Cistella de vímet",
+     "de": "Ballonkorb",
+     "es": "Cesta de mimbre",
+     "es-419": "Canasta de mimbre",
+     "fr": "Nacelle en osier",
+     "fr-CA": "Nacelle en osier",
+     "id": "Keranjang balon",
+     "it": "Navicella di vimini",
+     "ja": "籐のゴンドラ",
+     "ko": "등나무 바구니",
+     "nl": "Ballonmand",
+     "pl": "Kosz balonu",
+     "pt-BR": "Cesto de vime",
+     "pt-PT": "Cesto de vime",
+     "th": "กระเช้าหวาย",
+     "zh-Hant": "藤編吊籃"
+    }
+   },
+   {
+    "file": "balloon-fiesta-5.webp",
+    "name": {
+     "en": "Crew radio",
+     "ca": "Ràdio de l'equip",
+     "de": "Funkgerät",
+     "es": "Radio del equipo",
+     "es-419": "Radio del equipo",
+     "fr": "Radio d'équipe",
+     "fr-CA": "Radio d'équipe",
+     "id": "Radio kru",
+     "it": "Radio di squadra",
+     "ja": "無線機",
+     "ko": "무전기",
+     "nl": "Portofoon",
+     "pl": "Krótkofalówka",
+     "pt-BR": "Rádio da equipe",
+     "pt-PT": "Rádio da equipa",
+     "th": "วิทยุสื่อสาร",
+     "zh-Hant": "對講機"
+    }
+   },
+   {
+    "file": "balloon-fiesta-6.webp",
+    "name": {
+     "en": "Propane tank",
+     "ca": "Bombona de propà",
+     "de": "Propangasflasche",
+     "es": "Bombona de propano",
+     "es-419": "Tanque de gas",
+     "fr": "Bouteille de propane",
+     "fr-CA": "Bouteille de propane",
+     "id": "Tabung propana",
+     "it": "Bombola di propano",
+     "ja": "プロパンボンベ",
+     "ko": "프로판 탱크",
+     "nl": "Propaanfles",
+     "pl": "Butla z propanem",
+     "pt-BR": "Botijão de gás",
+     "pt-PT": "Botija de propano",
+     "th": "ถังโพรเพน",
+     "zh-Hant": "丙烷瓶"
+    }
+   }
+  ]
+ },
+ {
+  "id": "day-of-the-dead",
+  "title": {
+   "en": "Day of the Dead",
+   "ca": "Dia de Morts",
+   "de": "Tag der Toten",
+   "es": "Día de Muertos",
+   "es-419": "Día de Muertos",
+   "fr": "Jour des Morts",
+   "fr-CA": "Jour des Morts",
+   "id": "Día de Muertos",
+   "it": "Giorno dei Morti",
+   "ja": "死者の日",
+   "ko": "망자의 날",
+   "nl": "Dag van de Doden",
+   "pl": "Dzień Zmarłych",
+   "pt-BR": "Dia dos Mortos",
+   "pt-PT": "Dia dos Mortos",
+   "th": "วันแห่งความตาย",
+   "zh-Hant": "亡靈節"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "day-of-the-dead-1.webp",
+    "name": {
+     "en": "Candle",
+     "ca": "Espelma",
+     "de": "Kerze",
+     "es": "Vela",
+     "es-419": "Veladora",
+     "fr": "Bougie",
+     "fr-CA": "Bougie",
+     "id": "Lilin",
+     "it": "Candela",
+     "ja": "ろうそく",
+     "ko": "양초",
+     "nl": "Kaars",
+     "pl": "Świeca",
+     "pt-BR": "Vela",
+     "pt-PT": "Vela",
+     "th": "เทียน",
+     "zh-Hant": "蠟燭"
+    }
+   },
+   {
+    "file": "day-of-the-dead-2.webp",
+    "name": {
+     "en": "Marigold",
+     "ca": "Clavell de moro",
+     "de": "Tagetes",
+     "es": "Cempasúchil",
+     "es-419": "Cempasúchil",
+     "fr": "Œillet d'Inde",
+     "fr-CA": "Œillet d'Inde",
+     "id": "Marigold",
+     "it": "Tagete",
+     "ja": "マリーゴールド",
+     "ko": "금잔화",
+     "nl": "Afrikaantje",
+     "pl": "Aksamitka",
+     "pt-BR": "Cravo-de-defunto",
+     "pt-PT": "Cravo-de-defunto",
+     "th": "ดาวเรือง",
+     "zh-Hant": "金盞花"
+    }
+   },
+   {
+    "file": "day-of-the-dead-3.webp",
+    "name": {
+     "en": "Sugar skull",
+     "ca": "Calavera de sucre",
+     "de": "Zuckerschädel",
+     "es": "Calavera de azúcar",
+     "es-419": "Calaverita de azúcar",
+     "fr": "Crâne en sucre",
+     "fr-CA": "Crâne en sucre",
+     "id": "Tengkorak gula",
+     "it": "Teschio di zucchero",
+     "ja": "シュガースカル",
+     "ko": "설탕 해골",
+     "nl": "Suikerschedel",
+     "pl": "Cukrowa czaszka",
+     "pt-BR": "Caveira de açúcar",
+     "pt-PT": "Caveira de açúcar",
+     "th": "หัวกะโหลกน้ำตาล",
+     "zh-Hant": "糖骷髏"
+    }
+   },
+   {
+    "file": "day-of-the-dead-4.webp",
+    "name": {
+     "en": "Incense burner",
+     "ca": "Encenser",
+     "de": "Räuchergefäß",
+     "es": "Sahumerio",
+     "es-419": "Sahumador",
+     "fr": "Brûle-encens",
+     "fr-CA": "Brûle-encens",
+     "id": "Tempat dupa",
+     "it": "Bruciaincenso",
+     "ja": "香炉",
+     "ko": "향로",
+     "nl": "Wierookbrander",
+     "pl": "Kadzielnica",
+     "pt-BR": "Incensário",
+     "pt-PT": "Incensário",
+     "th": "กระถางธูป",
+     "zh-Hant": "香爐"
+    }
+   },
+   {
+    "file": "day-of-the-dead-5.webp",
+    "name": {
+     "en": "Pan de muerto",
+     "ca": "Pan de muerto",
+     "de": "Pan de muerto",
+     "es": "Pan de muerto",
+     "es-419": "Pan de muerto",
+     "fr": "Pan de muerto",
+     "fr-CA": "Pan de muerto",
+     "id": "Pan de muerto",
+     "it": "Pan de muerto",
+     "ja": "パン・デ・ムエルト",
+     "ko": "망자의 빵",
+     "nl": "Pan de muerto",
+     "pl": "Pan de muerto",
+     "pt-BR": "Pan de muerto",
+     "pt-PT": "Pão dos mortos",
+     "th": "ขนมปังเดมูเอร์โต",
+     "zh-Hant": "亡靈麵包"
+    }
+   },
+   {
+    "file": "day-of-the-dead-6.webp",
+    "name": {
+     "en": "Sugarcane",
+     "ca": "Canya de sucre",
+     "de": "Zuckerrohr",
+     "es": "Caña de azúcar",
+     "es-419": "Caña de azúcar",
+     "fr": "Canne à sucre",
+     "fr-CA": "Canne à sucre",
+     "id": "Tebu",
+     "it": "Canna da zucchero",
+     "ja": "サトウキビ",
+     "ko": "사탕수수",
+     "nl": "Suikerriet",
+     "pl": "Trzcina cukrowa",
+     "pt-BR": "Cana-de-açúcar",
+     "pt-PT": "Cana-de-açúcar",
+     "th": "อ้อย",
+     "zh-Hant": "甘蔗"
+    }
+   }
+  ]
+ },
+ {
   "id": "candies",
   "title": {
    "en": "Sweets",
@@ -980,6 +6042,7 @@
    "th": "ขนมหวาน",
    "zh-Hant": "甜點"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -1137,6 +6200,7 @@
    "th": "สวนผลไม้",
    "zh-Hant": "果園"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -1294,6 +6358,7 @@
    "th": "ของเล่น",
    "zh-Hant": "玩具"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -1451,6 +6516,7 @@
    "th": "นกร้องเพลง",
    "zh-Hant": "鳴鳥"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -1608,6 +6674,7 @@
    "th": "ลากูน",
    "zh-Hant": "潟湖"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -1765,6 +6832,7 @@
    "th": "สวนสวย",
    "zh-Hant": "花園"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -1922,6 +6990,7 @@
    "th": "เครื่องประดับ",
    "zh-Hant": "珠寶"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -2079,6 +7148,7 @@
    "th": "ร้านเบเกอรี่",
    "zh-Hant": "烘焙坊"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -2236,6 +7306,7 @@
    "th": "อวกาศ",
    "zh-Hant": "太空"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -2393,6 +7464,7 @@
    "th": "ป่าไม้",
    "zh-Hant": "森林"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -2550,6 +7622,7 @@
    "th": "ตลาดกลางคืน",
    "zh-Hant": "夜市"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -2707,6 +7780,7 @@
    "th": "ดาดฟ้า",
    "zh-Hant": "屋頂"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -2864,6 +7938,7 @@
    "th": "มังกร",
    "zh-Hant": "龍"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -3021,6 +8096,7 @@
    "th": "อาร์เคด",
    "zh-Hant": "電玩中心"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -3178,6 +8254,7 @@
    "th": "สเกตพาร์ก",
    "zh-Hant": "滑板公園"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -3335,6 +8412,7 @@
    "th": "ทางเดินริมหาด",
    "zh-Hant": "海濱步道"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -3492,6 +8570,7 @@
    "th": "โอเอซิส",
    "zh-Hant": "綠洲"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -3649,6 +8728,7 @@
    "th": "บูทีค",
    "zh-Hant": "精品店"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -3806,6 +8886,7 @@
    "th": "อ่าวโจรสลัด",
    "zh-Hant": "海盜灣"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -3963,6 +9044,7 @@
    "th": "ลานแคมป์",
    "zh-Hant": "露營地"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -4120,6 +9202,7 @@
    "th": "สนามกีฬา",
    "zh-Hant": "體育場"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -4277,6 +9360,7 @@
    "th": "วันฝนตก",
    "zh-Hant": "雨天"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -4434,6 +9518,7 @@
    "th": "บ้านพักสกี",
    "zh-Hant": "滑雪小屋"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -4591,6 +9676,7 @@
    "th": "ป่าดงดิบ",
    "zh-Hant": "叢林"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -4748,6 +9834,7 @@
    "th": "โรงหนัง",
    "zh-Hant": "電影院"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -4905,6 +9992,7 @@
    "th": "แข่งรถ",
    "zh-Hant": "賽車"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -5062,6 +10150,7 @@
    "th": "ยานพาหนะ",
    "zh-Hant": "交通工具"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -5219,6 +10308,7 @@
    "th": "งานเย็บผ้า",
    "zh-Hant": "縫紉"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -5376,6 +10466,7 @@
    "th": "บ้านแสนอบอุ่น",
    "zh-Hant": "溫馨小屋"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -5533,6 +10624,7 @@
    "th": "โรงละครใหญ่",
    "zh-Hant": "大劇院"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -5690,6 +10782,7 @@
    "th": "ฟาร์มแสงแดด",
    "zh-Hant": "陽光農場"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -5847,6 +10940,7 @@
    "th": "ของขวัญจากป่า",
    "zh-Hant": "森林饋贈"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
@@ -6004,6 +11098,7 @@
    "th": "ตำนานทะเล",
    "zh-Hant": "海洋傳說"
   },
+  "kind": "regular",
   "season": null,
   "items": [
    {
