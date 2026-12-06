@@ -3,28 +3,26 @@
 <h2 id="journey">El recorregut</h2>
 <p>La pantalla d'Inici mostra el número del teu nivell següent al botó Juga. Supera'l i apareix el número següent. Cada nivell compta una sola vegada: tornar a jugar un nivell ja superat no et fa avançar.</p>
 <p>Cada nivell és nou: el tauler, la forma i els objectius es fan per a aquell número de nivell, i tots els jugadors reben el mateix. El món on jugues només canvia l'aspecte, mai el nivell.</p>
-<p>Els nivells de l'1 al 5 només demanen peces. Les rajoles apareixen a partir del nivell 6, i els obstacles grans, a partir del 15. Els voladors i les formes del tauler hi són des del principi.</p>
-<p>El botó Juga diu «Nivell 7», o «Continua el nivell 7» si aquest nivell està a mitges. Mentre es fa un tauler nou, Juga mostra «Preparant» amb un botó Cancel·la.</p>
+<p>Els nivells de l'1 al 5 només demanen peces. Les rajoles apareixen a partir del nivell 6, i els obstacles grans i els objectius combinats, a partir del 15. Els voladors i les formes del tauler hi són des del principi.</p>
+<p>El botó Juga mostra el número del teu nivell, com ara «Nivell 7», tant si el comences com si el continues. El joc prepara el tauler d'aquest nivell mentre Inici és obert, així que Juga sol obrir-lo de seguida. Si el tauler encara s'està fent, Juga mostra «Preparant» amb un botó Cancel·la.</p>
 </section>
 <section>
-<h2 id="kinds">Nivells normals, difícils i molt difícils</h2>
-<p>Els nivells de l'1 al 10 són normals. A partir d'aquí, cada nivell que acaba en 5 és difícil i cada nivell que acaba en 0 és molt difícil. Les flames del botó Juga t'avisen del que ve:</p>
-<ul>
-<li>[[flame]] una flama: un nivell difícil;</li>
-<li>[[flames2]] dues flames: un nivell molt difícil.</li>
-</ul>
-<p>Els nivells més difícils demanen més i porten més obstacles. A partir del nivell 100 cada nivell té un moviment menys, a partir del 200 dos menys i a partir del 300 tres menys.</p>
+<h2 id="kinds">Nivells difícils i molt difícils</h2>
+<p>Tots els nivells són difícils o molt difícils, des del nivell 1. De cada 20 nivells, 13 són difícils i 7 molt difícils, barrejats en un ordre que és el mateix per a tots els jugadors. Mai no arriben més de dos nivells molt difícils seguits, i cada grup de 20 comença i acaba amb un de difícil.</p>
+<p>[[flame]] Una flama al costat del número del nivell, al botó Juga i a la pantalla de joc, marca un nivell molt difícil. Els nivells difícils no porten cap marca.</p>
+<p>Els nivells molt difícils demanen més i porten més obstacles. A partir del nivell 100 cada nivell té un moviment menys, a partir del 200 dos menys i a partir del 300 tres menys.</p>
 </section>
 <section>
 <h2 id="orders">Què demana un nivell</h2>
-<p>Els objectius de cada nivell són d'un d'aquests tres tipus: recollir peces, treure les rajoles o trencar un obstacle gran. Els tipus s'alternen amb un ritme fix, així que el mateix tipus no surt mai tres vegades seguides. Els obstacles grans només surten en nivells difícils i molt difícils, i aquests nivells sovint hi afegeixen caixes, cadenats o obstacles de capes que cal treure tots. Consulta <a href="play.html#order">Els objectius i els moviments</a> i <a href="board.html">El tauler</a>.</p>
+<p>Els objectius de cada nivell són d'un d'aquests quatre tipus: recollir peces, treure les rajoles, trencar un obstacle gran o un objectiu combinat que demana rajoles, un obstacle gran i peces alhora. De cada 20 nivells, els difícils demanen peces 4 vegades, rajoles 4 vegades, un obstacle gran 3 vegades i un objectiu combinat 2 vegades; els molt difícils demanen peces, rajoles i un obstacle gran 2 vegades cadascun i un objectiu combinat 1 vegada. El mateix tipus no surt mai tres vegades seguides. Molts nivells hi afegeixen caixes, cadenats o obstacles de capes que cal treure tots. Consulta <a href="play.html#order">Els objectius i els moviments</a> i <a href="board.html">El tauler</a>.</p>
 <table>
-<tr><th>Objectius</th><th>Normal</th><th>[[flame]] Difícil</th><th>[[flames2]] Molt difícil</th></tr>
-<tr><td>Recollir peces</td><td>Dos tipus, 10–14 de cadascun, 17–19 moviments</td><td>Dos tipus, 16–20 de cadascun, dos obstacles, 22–24 moviments</td><td>Dos tipus, 22–26 de cadascun, una caixa, un cadenat i dos obstacles de capes, 26–28 moviments</td></tr>
-<tr><td>Treure les rajoles</td><td>10–14 rajoles, 26–28 moviments</td><td>14–18 rajoles i un tipus de peça, 24–26 moviments</td><td>16–20 rajoles, un tipus de peça, una caixa i un obstacle de capes, 25–27 moviments</td></tr>
-<tr><td>Obstacle gran</td><td>–</td><td>6–8 cops i un tipus de peça, 19–21 moviments</td><td>8–10 cops, un tipus de peça i dues caixes, 22–24 moviments</td></tr>
+<tr><th>Objectius</th><th>Difícil</th><th>[[flame]] Molt difícil</th></tr>
+<tr><td>Recollir peces</td><td>Dos tipus, 16–20 de cadascun, dos obstacles, 22–24 moviments</td><td>Dos tipus, 22–26 de cadascun, una caixa, un cadenat i dos obstacles de capes, 26–28 moviments</td></tr>
+<tr><td>Treure les rajoles</td><td>14–18 rajoles i un tipus de peça, 24–26 moviments</td><td>16–20 rajoles, un tipus de peça, una caixa i un obstacle de capes, 25–27 moviments</td></tr>
+<tr><td>Obstacle gran</td><td>6–8 cops i un tipus de peça, 19–21 moviments</td><td>8–10 cops, un tipus de peça i dues caixes, 22–24 moviments</td></tr>
+<tr><td>Combinat</td><td>14–18 rajoles, un obstacle gran amb 6–8 cops i un tipus de peça, 25–27 moviments</td><td>16–20 rajoles, un obstacle gran amb 8–10 cops, un tipus de peça i dues caixes, 26–28 moviments</td></tr>
 </table>
-<p>Les rajoles sempre es col·loquen igual a la meitat esquerra i a la dreta del tauler. Una peça tancada no és mai de les que demanen els objectius.</p>
+<p>Les rajoles sempre es col·loquen igual a la meitat esquerra i a la dreta del tauler. Un nivell amb un obstacle gran té el tauler ple, sense forats. Una peça tancada no és mai de les que demanen els objectius.</p>
 <p>Tots els nivells es poden guanyar des del principi: el joc comprova que cada tauler tingui un camí cap a la victòria abans que el vegis. Tot i així, els teus moviments poden deixar un tauler sense solució.</p>
 </section>
 <section>

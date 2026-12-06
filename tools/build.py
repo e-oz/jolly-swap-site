@@ -17,8 +17,9 @@ language keeps as they are:
                           G                 big blocker (top-left cell of its 2x2; the other three are "g")
                           #  .              hole, empty cell
                           a trailing * marks a cell, a leading _ puts a floor tile under it
-  [[coin]] [[heart]] [[flame]] [[flames2]]  the game's coin, life and level badges
+  [[coin]] [[heart]] [[flame]]  the game's coin and life, and the flame that marks a super hard level
   [[seasons]]             the seasonal worlds with their dates ("date_first" in i18n: the 1st of a month, e.g. "1er {m}")
+  [[events]]              the event worlds with their celebrations ("events" in i18n, one line per world id)
   [[worlds]]              every world with its picture and six pieces
 """
 import html
@@ -59,15 +60,13 @@ SVG = {
 }
 
 
-def flame_badge(count: int, super_hard: bool) -> str:
-    colour = "flame2" if super_hard else "flame1"
-    glyphs = "".join(f'<svg viewBox="0 0 24 24">{SVG["flame-glyph"]}</svg>' for _ in range(count))
-    return f'<span class="badge {colour}" aria-hidden="true">{glyphs}</span>'
+def flame_badge() -> str:
+    return f'<span class="badge flame" aria-hidden="true"><svg viewBox="0 0 24 24">{SVG["flame-glyph"]}</svg></span>'
 
 
 def icon(name: str, prefix: str) -> str:
     if name == "flame":
-        return flame_badge(1, False)
+        return flame_badge()
     if name in SVG:
         return SVG[name]
     return f'<img class="icon" src="{prefix}img/pieces/{name}.webp" alt="" width="24" height="24">'
@@ -114,12 +113,20 @@ def month_day(text: str, words: dict) -> str:
 def seasons(worlds: list, code: str, words: dict, prefix: str) -> str:
     rows = []
     for world in worlds:
-        if not world["season"]:
+        if world["kind"] != "season":
             continue
         start, end = (month_day(part, words) for part in world["season"])
         rows.append(f'<li><img src="{prefix}img/worlds/{world["id"]}.webp" alt="" loading="lazy">'
                     f'<span><strong>{html.escape(world["title"][code])}</strong>'
                     f'<span class="muted">{words["season_range"].format(start=start, end=end)}</span></span></li>')
+    return '<ul class="seasons">' + "".join(rows) + "</ul>"
+
+
+def events(worlds: list, code: str, words: dict, prefix: str) -> str:
+    rows = [f'<li><img src="{prefix}img/worlds/{world["id"]}.webp" alt="" loading="lazy">'
+            f'<span><strong>{html.escape(world["title"][code])}</strong>'
+            f'<span class="muted">{html.escape(words["events"][world["id"]])}</span></span></li>'
+            for world in worlds if world["kind"] == "event"]
     return '<ul class="seasons">' + "".join(rows) + "</ul>"
 
 
@@ -131,10 +138,12 @@ def world_cards(worlds: list, code: str, words: dict, prefix: str) -> str:
                         f'title="{html.escape(item["name"][code])}" width="48" height="48" loading="lazy">'
                         for item in world["items"])
         season = ""
-        if world["season"]:
+        if world["kind"] == "season":
             start, end = (month_day(part, words) for part in world["season"])
             season = (f'<span class="tag">{words["seasonal"]} · '
                       f'{words["season_range"].format(start=start, end=end)}</span>')
+        elif world["kind"] == "event":
+            season = f'<span class="tag">{words["event"]}</span>'
         cards.append(f'<li class="world"><img class="poster" src="{prefix}img/worlds/{world["id"]}.webp" alt="" '
                      f'loading="lazy" width="800" height="450"><span class="name">{title}</span>{season}'
                      f'<span class="items">{items}</span></li>')
@@ -156,11 +165,11 @@ def expand(fragment: str, code: str, words: dict, worlds: list, prefix: str) -> 
         if name in ("coin", "heart"):
             return SVG[name]
         if name == "flame":
-            return flame_badge(1, False)
-        if name == "flames2":
-            return flame_badge(2, True)
+            return flame_badge()
         if name == "seasons":
             return seasons(worlds, code, words, prefix)
+        if name == "events":
+            return events(worlds, code, words, prefix)
         if name == "worlds":
             return world_cards(worlds, code, words, prefix)
         raise ValueError(f"unknown placeholder {match.group(0)!r}")

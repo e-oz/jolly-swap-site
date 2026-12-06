@@ -3,28 +3,26 @@
 <h2 id="journey">Perjalanan</h2>
 <p>Beranda menunjukkan nomor level berikutnya di tombol Main. Menangkan level itu, dan nomor berikutnya muncul. Setiap level dihitung sekali: memainkan ulang level yang sudah dimenangkan tidak membuatmu maju.</p>
 <p>Setiap level itu baru: papan, bentuk, dan targetnya dibuat untuk nomor level itu, dan setiap pemain mendapat level yang sama. Dunia tempat kamu bermain hanya mengubah tampilan, tidak pernah levelnya.</p>
-<p>Level 1 sampai 5 hanya meminta keping. Ubin lantai yang harus dihapus muncul mulai level 6, penghalang besar mulai level 15. Penerbang dan bentuk papan sudah ada sejak awal.</p>
-<p>Tombol Main bertuliskan “Level 7”, atau “Lanjutkan level 7” jika level itu sedang berjalan. Selagi papan baru dibuat, Main menampilkan “Menyiapkan” dengan tombol Batal.</p>
+<p>Level 1 sampai 5 hanya meminta keping. Ubin lantai yang harus dihapus muncul mulai level 6, penghalang besar dan target gabungan mulai level 15. Penerbang dan bentuk papan sudah ada sejak awal.</p>
+<p>Tombol Main menunjukkan nomor levelmu, misalnya “Level 7”, baik saat kamu memulainya maupun melanjutkannya. Game menyiapkan papan level itu selagi Beranda terbuka, jadi Main biasanya langsung membukanya. Jika papannya masih dibuat, Main menampilkan “Menyiapkan” dengan tombol Batal.</p>
 </section>
 <section>
-<h2 id="kinds">Level biasa, sulit, dan super sulit</h2>
-<p>Level 1 sampai 10 adalah level biasa. Setelah itu, setiap level yang nomornya berakhiran 5 adalah level sulit, dan setiap level yang nomornya berakhiran 0 adalah level super sulit. Api di tombol Main memberitahumu level apa yang akan datang:</p>
-<ul>
-<li>[[flame]] satu api: level sulit;</li>
-<li>[[flames2]] dua api: level super sulit.</li>
-</ul>
-<p>Level yang lebih sulit meminta lebih banyak dan membawa lebih banyak penghalang. Mulai level 100, setiap level punya satu langkah lebih sedikit, mulai level 200 dua langkah lebih sedikit, dan mulai level 300 tiga langkah lebih sedikit.</p>
+<h2 id="kinds">Level sulit dan super sulit</h2>
+<p>Setiap level adalah level sulit atau super sulit, mulai level 1. Dari setiap 20 level, 13 sulit dan 7 super sulit, dengan urutan yang sama untuk semua pemain. Tidak pernah ada lebih dari dua level super sulit berturut-turut, dan setiap kelompok 20 level diawali dan diakhiri level sulit.</p>
+<p>[[flame]] Api di samping nomor level, di tombol Main dan di layar game, menandai level super sulit. Level sulit tidak diberi tanda.</p>
+<p>Level super sulit meminta lebih banyak dan membawa lebih banyak penghalang. Mulai level 100, setiap level punya satu langkah lebih sedikit, mulai level 200 dua langkah lebih sedikit, dan mulai level 300 tiga langkah lebih sedikit.</p>
 </section>
 <section>
 <h2 id="orders">Apa yang diminta sebuah level</h2>
-<p>Target setiap level adalah salah satu dari tiga jenis: mengumpulkan keping, menghapus ubin lantai, atau menghancurkan penghalang besar. Jenis-jenis ini bergiliran dengan ritme tetap, jadi jenis yang sama tidak pernah muncul tiga kali berturut-turut. Penghalang besar hanya muncul di level sulit dan super sulit, dan level-level ini sering menambahkan peti, gembok, atau penghalang berlapis yang semuanya harus dihancurkan. Lihat <a href="play.html#order">Target dan langkah</a> dan <a href="board.html">Papan</a>.</p>
+<p>Target setiap level adalah salah satu dari empat jenis: mengumpulkan keping, menghapus ubin lantai, menghancurkan penghalang besar, atau target gabungan yang meminta ubin lantai, penghalang besar, dan keping sekaligus. Dari setiap 20 level, level sulit meminta keping 4 kali, ubin lantai 4 kali, penghalang besar 3 kali, dan target gabungan 2 kali; level super sulit meminta keping, ubin lantai, dan penghalang besar masing-masing 2 kali, dan target gabungan sekali. Jenis yang sama tidak pernah muncul tiga kali berturut-turut. Banyak level menambahkan peti, gembok, atau penghalang berlapis yang semuanya harus dihancurkan. Lihat <a href="play.html#order">Target dan langkah</a> dan <a href="board.html">Papan</a>.</p>
 <table>
-<tr><th>Target</th><th>Biasa</th><th>[[flame]] Sulit</th><th>[[flames2]] Super sulit</th></tr>
-<tr><td>Kumpulkan keping</td><td>Dua jenis, masing-masing 10–14, 17–19 langkah</td><td>Dua jenis, masing-masing 16–20, dua penghalang, 22–24 langkah</td><td>Dua jenis, masing-masing 22–26, satu peti, satu gembok, dan dua penghalang berlapis, 26–28 langkah</td></tr>
-<tr><td>Hapus ubin lantai</td><td>10–14 ubin, 26–28 langkah</td><td>14–18 ubin dan satu jenis keping, 24–26 langkah</td><td>16–20 ubin, satu jenis keping, satu peti, dan satu penghalang berlapis, 25–27 langkah</td></tr>
-<tr><td>Penghalang besar</td><td>–</td><td>6–8 pukulan dan satu jenis keping, 19–21 langkah</td><td>8–10 pukulan, satu jenis keping, dan dua peti, 22–24 langkah</td></tr>
+<tr><th>Target</th><th>Sulit</th><th>[[flame]] Super sulit</th></tr>
+<tr><td>Kumpulkan keping</td><td>Dua jenis, masing-masing 16–20, dua penghalang, 22–24 langkah</td><td>Dua jenis, masing-masing 22–26, satu peti, satu gembok, dan dua penghalang berlapis, 26–28 langkah</td></tr>
+<tr><td>Hapus ubin lantai</td><td>14–18 ubin dan satu jenis keping, 24–26 langkah</td><td>16–20 ubin, satu jenis keping, satu peti, dan satu penghalang berlapis, 25–27 langkah</td></tr>
+<tr><td>Penghalang besar</td><td>6–8 pukulan dan satu jenis keping, 19–21 langkah</td><td>8–10 pukulan, satu jenis keping, dan dua peti, 22–24 langkah</td></tr>
+<tr><td>Gabungan</td><td>14–18 ubin, penghalang besar dengan 6–8 pukulan, dan satu jenis keping, 25–27 langkah</td><td>16–20 ubin, penghalang besar dengan 8–10 pukulan, satu jenis keping, dan dua peti, 26–28 langkah</td></tr>
 </table>
-<p>Ubin lantai selalu disusun sama di bagian kiri dan kanan papan. Keping terkunci tidak pernah termasuk keping yang diminta target.</p>
+<p>Ubin lantai selalu disusun sama di bagian kiri dan kanan papan. Level dengan penghalang besar punya papan penuh, tanpa lubang. Keping terkunci tidak pernah termasuk keping yang diminta target.</p>
 <p>Setiap level bisa dimenangkan sejak awal: game memeriksa setiap papan untuk jalur kemenangan sebelum kamu melihatnya. Langkah-langkah berikutnya tetap bisa membuat papan tidak bisa dimenangkan.</p>
 </section>
 <section>

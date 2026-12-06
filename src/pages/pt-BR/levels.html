@@ -3,28 +3,26 @@
 <h2 id="journey">A jornada</h2>
 <p>A tela Início mostra o número da sua próxima fase no botão Jogar. Vença a fase e o próximo número aparece. Cada fase conta uma vez só: jogar de novo uma fase já vencida não faz você avançar.</p>
 <p>Toda fase é nova: o tabuleiro, o formato e as metas são criados para aquele número de fase, e todo jogador recebe a mesma. O mundo em que você joga muda só a aparência, nunca a fase.</p>
-<p>As fases 1 a 5 pedem só peças. Os ladrilhos aparecem a partir da fase 6, e os obstáculos grandes a partir da fase 15. Voadores e formatos de tabuleiro existem desde o começo.</p>
-<p>O botão Jogar mostra “Fase 7”, ou “Continuar fase 7” quando essa fase está em andamento. Enquanto um tabuleiro novo é criado, o botão Jogar mostra “Preparando” e um botão Cancelar.</p>
+<p>As fases 1 a 5 pedem só peças. Os ladrilhos aparecem a partir da fase 6, e os obstáculos grandes e as metas combinadas a partir da fase 15. Voadores e formatos de tabuleiro existem desde o começo.</p>
+<p>O botão Jogar mostra o número da sua fase, como “Fase 7”, quer você vá começá-la ou continuá-la. O jogo prepara o tabuleiro dessa fase enquanto a tela Início está aberta, então o botão Jogar costuma abri-lo na hora. Se o tabuleiro ainda estiver sendo criado, o botão Jogar mostra “Preparando” e um botão Cancelar.</p>
 </section>
 <section>
-<h2 id="kinds">Fases comuns, difíceis e super difíceis</h2>
-<p>As fases 1 a 10 são comuns. Depois disso, toda fase cujo número termina em 5 é difícil, e toda fase cujo número termina em 0 é super difícil. As chamas no botão Jogar avisam o que vem pela frente:</p>
-<ul>
-<li>[[flame]] uma chama: fase difícil;</li>
-<li>[[flames2]] duas chamas: fase super difícil.</li>
-</ul>
-<p>As fases mais difíceis pedem mais e trazem mais obstáculos. A partir da fase 100, toda fase tem uma jogada a menos; a partir da 200, duas a menos; e a partir da 300, três a menos.</p>
+<h2 id="kinds">Fases difíceis e super difíceis</h2>
+<p>Toda fase é difícil ou super difícil, desde a fase 1. A cada 20 fases, 13 são difíceis e 7 super difíceis, misturadas em uma ordem que é a mesma para todos os jogadores. Nunca vêm mais de duas fases super difíceis seguidas, e cada grupo de 20 começa e termina com uma difícil.</p>
+<p>[[flame]] Uma chama ao lado do número da fase, no botão Jogar e na tela do jogo, marca uma fase super difícil. As fases difíceis não têm marca.</p>
+<p>As fases super difíceis pedem mais e trazem mais obstáculos. A partir da fase 100, toda fase tem uma jogada a menos; a partir da 200, duas a menos; e a partir da 300, três a menos.</p>
 </section>
 <section>
 <h2 id="orders">O que uma fase pede</h2>
-<p>As metas de cada fase são de um destes três tipos: coletar peças, remover os ladrilhos ou quebrar um obstáculo grande. Os tipos se revezam em um ritmo fixo, então o mesmo tipo nunca aparece três vezes seguidas. Os obstáculos grandes só aparecem em fases difíceis e super difíceis, e essas fases muitas vezes trazem também caixas, cadeados ou obstáculos em camadas que precisam ser todos removidos. Veja <a href="play.html#order">As metas e as jogadas</a> e <a href="board.html">O tabuleiro</a>.</p>
+<p>As metas de cada fase são de um destes quatro tipos: coletar peças, remover os ladrilhos, quebrar um obstáculo grande ou metas combinadas, que pedem ladrilhos, um obstáculo grande e peças ao mesmo tempo. A cada 20 fases, as difíceis pedem peças 4 vezes, ladrilhos 4 vezes, um obstáculo grande 3 vezes e metas combinadas 2 vezes; as super difíceis pedem peças, ladrilhos e um obstáculo grande 2 vezes cada, e metas combinadas uma vez. O mesmo tipo nunca aparece três vezes seguidas. Muitas fases trazem também caixas, cadeados ou obstáculos em camadas que precisam ser todos removidos. Veja <a href="play.html#order">As metas e as jogadas</a> e <a href="board.html">O tabuleiro</a>.</p>
 <table>
-<tr><th>Metas</th><th>Comum</th><th>[[flame]] Difícil</th><th>[[flames2]] Super difícil</th></tr>
-<tr><td>Coletar peças</td><td>Dois tipos, 10–14 de cada, 17–19 jogadas</td><td>Dois tipos, 16–20 de cada, dois obstáculos, 22–24 jogadas</td><td>Dois tipos, 22–26 de cada, uma caixa, um cadeado e dois obstáculos em camadas, 26–28 jogadas</td></tr>
-<tr><td>Remover os ladrilhos</td><td>10–14 ladrilhos, 26–28 jogadas</td><td>14–18 ladrilhos e um tipo de peça, 24–26 jogadas</td><td>16–20 ladrilhos, um tipo de peça, uma caixa e um obstáculo em camadas, 25–27 jogadas</td></tr>
-<tr><td>Obstáculo grande</td><td>–</td><td>6–8 golpes e um tipo de peça, 19–21 jogadas</td><td>8–10 golpes, um tipo de peça e duas caixas, 22–24 jogadas</td></tr>
+<tr><th>Metas</th><th>Difícil</th><th>[[flame]] Super difícil</th></tr>
+<tr><td>Coletar peças</td><td>Dois tipos, 16–20 de cada, dois obstáculos, 22–24 jogadas</td><td>Dois tipos, 22–26 de cada, uma caixa, um cadeado e dois obstáculos em camadas, 26–28 jogadas</td></tr>
+<tr><td>Remover os ladrilhos</td><td>14–18 ladrilhos e um tipo de peça, 24–26 jogadas</td><td>16–20 ladrilhos, um tipo de peça, uma caixa e um obstáculo em camadas, 25–27 jogadas</td></tr>
+<tr><td>Obstáculo grande</td><td>6–8 golpes e um tipo de peça, 19–21 jogadas</td><td>8–10 golpes, um tipo de peça e duas caixas, 22–24 jogadas</td></tr>
+<tr><td>Combinadas</td><td>14–18 ladrilhos, um obstáculo grande com 6–8 golpes e um tipo de peça, 25–27 jogadas</td><td>16–20 ladrilhos, um obstáculo grande com 8–10 golpes, um tipo de peça e duas caixas, 26–28 jogadas</td></tr>
 </table>
-<p>Os ladrilhos ficam sempre dispostos do mesmo jeito nas metades esquerda e direita do tabuleiro. Uma peça presa em cadeado nunca é uma das peças que as metas pedem.</p>
+<p>Os ladrilhos ficam sempre dispostos do mesmo jeito nas metades esquerda e direita do tabuleiro. Uma fase com obstáculo grande tem o tabuleiro cheio, sem buracos. Uma peça presa em cadeado nunca é uma das peças que as metas pedem.</p>
 <p>Toda fase pode ser vencida desde o início: o jogo confere se cada tabuleiro tem um caminho para a vitória antes de você vê-lo. Mesmo assim, as jogadas seguintes podem deixar um tabuleiro sem como vencer.</p>
 </section>
 <section>

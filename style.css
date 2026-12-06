@@ -149,8 +149,7 @@ svg.icon { display: inline-block; vertical-align: -5px; }
   border: 2px solid rgba(255, 255, 255, 0.9); vertical-align: -4px;
 }
 .badge svg { width: 15px; height: 15px; }
-.badge.flame1 { background: linear-gradient(#e44a3c, #c22a1e); }
-.badge.flame2 { background: linear-gradient(#9a3ad0, #7420a6); }
+.badge.flame { background: linear-gradient(#e44a3c, #c22a1e); }
 .pages .badge { padding: 3px 5px; }
 
 /* Index cards */

@@ -3,28 +3,26 @@
 <h2 id="journey">El recorrido</h2>
 <p>La pantalla de Inicio muestra el número de tu siguiente nivel en el botón Jugar. Supéralo y aparece el número siguiente. Cada nivel cuenta una sola vez: volver a jugar un nivel ya superado no te hace avanzar.</p>
 <p>Cada nivel es nuevo: su tablero, su forma y sus metas se crean para ese número de nivel, y todos los jugadores reciben el mismo. El mundo en el que juegas solo cambia el aspecto, nunca el nivel.</p>
-<p>Los niveles 1 a 5 solo piden piezas. Las baldosas aparecen a partir del nivel 6 y los obstáculos grandes, a partir del 15. Los voladores y las formas del tablero están desde el principio.</p>
-<p>El botón Jugar dice “Nivel 7”, o “Continuar nivel 7” si ese nivel está a medias. Mientras se crea un tablero nuevo, Jugar muestra “Preparando” con un botón Cancelar.</p>
+<p>Los niveles 1 a 5 solo piden piezas. Las baldosas aparecen a partir del nivel 6, y los obstáculos grandes y las metas combinadas, a partir del 15. Los voladores y las formas del tablero están desde el principio.</p>
+<p>El botón Jugar muestra el número de tu nivel, como “Nivel 7”, tanto si lo empiezas como si lo continúas. El juego prepara el tablero de ese nivel mientras Inicio está abierto, así que Jugar suele abrirlo al instante. Si el tablero aún se está creando, Jugar muestra “Preparando” con un botón Cancelar.</p>
 </section>
 <section>
-<h2 id="kinds">Niveles normales, difíciles y muy difíciles</h2>
-<p>Los niveles 1 a 10 son normales. A partir de ahí, cada nivel cuyo número acaba en 5 es difícil y cada nivel cuyo número acaba en 0 es muy difícil. Las llamas del botón Jugar te avisan de lo que viene:</p>
-<ul>
-<li>[[flame]] una llama: un nivel difícil;</li>
-<li>[[flames2]] dos llamas: un nivel muy difícil.</li>
-</ul>
-<p>Los niveles más difíciles piden más y traen más obstáculos. Desde el nivel 100 cada nivel tiene un movimiento menos, desde el 200 dos menos y desde el 300 tres menos.</p>
+<h2 id="kinds">Niveles difíciles y muy difíciles</h2>
+<p>Todos los niveles son difíciles o muy difíciles, desde el nivel 1. De cada 20 niveles, 13 son difíciles y 7 muy difíciles, mezclados en un orden que es el mismo para todos los jugadores. Nunca llegan más de dos niveles muy difíciles seguidos, y cada grupo de 20 empieza y termina con uno difícil.</p>
+<p>[[flame]] Una llama junto al número del nivel, en el botón Jugar y en la pantalla de juego, marca un nivel muy difícil. Los niveles difíciles no llevan ninguna marca.</p>
+<p>Los niveles muy difíciles piden más y traen más obstáculos. Desde el nivel 100 cada nivel tiene un movimiento menos, desde el 200 dos menos y desde el 300 tres menos.</p>
 </section>
 <section>
 <h2 id="orders">Qué pide un nivel</h2>
-<p>Las metas de cada nivel son de uno de estos tres tipos: recoger piezas, quitar las baldosas o romper un obstáculo grande. Los tipos se turnan con un ritmo fijo, así que el mismo tipo nunca sale tres veces seguidas. Los obstáculos grandes solo aparecen en niveles difíciles y muy difíciles, y estos niveles suelen agregar cajas, candados u obstáculos de capas que hay que quitar todos. Consulta <a href="play.html#order">Las metas y los movimientos</a> y <a href="board.html">El tablero</a>.</p>
+<p>Las metas de cada nivel son de uno de estos cuatro tipos: recoger piezas, quitar las baldosas, romper un obstáculo grande o una meta combinada que pide baldosas, un obstáculo grande y piezas a la vez. De cada 20 niveles, los difíciles piden piezas 4 veces, baldosas 4 veces, un obstáculo grande 3 veces y una meta combinada 2 veces; los muy difíciles piden piezas, baldosas y un obstáculo grande 2 veces cada uno y una meta combinada 1 vez. El mismo tipo nunca sale tres veces seguidas. Muchos niveles agregan cajas, candados u obstáculos de capas que hay que quitar todos. Consulta <a href="play.html#order">Las metas y los movimientos</a> y <a href="board.html">El tablero</a>.</p>
 <table>
-<tr><th>Metas</th><th>Normal</th><th>[[flame]] Difícil</th><th>[[flames2]] Muy difícil</th></tr>
-<tr><td>Recoger piezas</td><td>Dos tipos, 10–14 de cada uno, 17–19 movimientos</td><td>Dos tipos, 16–20 de cada uno, dos obstáculos, 22–24 movimientos</td><td>Dos tipos, 22–26 de cada uno, una caja, un candado y dos obstáculos de capas, 26–28 movimientos</td></tr>
-<tr><td>Quitar las baldosas</td><td>10–14 baldosas, 26–28 movimientos</td><td>14–18 baldosas y un tipo de pieza, 24–26 movimientos</td><td>16–20 baldosas, un tipo de pieza, una caja y un obstáculo de capas, 25–27 movimientos</td></tr>
-<tr><td>Obstáculo grande</td><td>–</td><td>6–8 golpes y un tipo de pieza, 19–21 movimientos</td><td>8–10 golpes, un tipo de pieza y dos cajas, 22–24 movimientos</td></tr>
+<tr><th>Metas</th><th>Difícil</th><th>[[flame]] Muy difícil</th></tr>
+<tr><td>Recoger piezas</td><td>Dos tipos, 16–20 de cada uno, dos obstáculos, 22–24 movimientos</td><td>Dos tipos, 22–26 de cada uno, una caja, un candado y dos obstáculos de capas, 26–28 movimientos</td></tr>
+<tr><td>Quitar las baldosas</td><td>14–18 baldosas y un tipo de pieza, 24–26 movimientos</td><td>16–20 baldosas, un tipo de pieza, una caja y un obstáculo de capas, 25–27 movimientos</td></tr>
+<tr><td>Obstáculo grande</td><td>6–8 golpes y un tipo de pieza, 19–21 movimientos</td><td>8–10 golpes, un tipo de pieza y dos cajas, 22–24 movimientos</td></tr>
+<tr><td>Combinada</td><td>14–18 baldosas, un obstáculo grande con 6–8 golpes y un tipo de pieza, 25–27 movimientos</td><td>16–20 baldosas, un obstáculo grande con 8–10 golpes, un tipo de pieza y dos cajas, 26–28 movimientos</td></tr>
 </table>
-<p>Las baldosas siempre se colocan igual en la mitad izquierda y en la derecha del tablero. Una pieza encerrada nunca es de las que piden las metas.</p>
+<p>Las baldosas siempre se colocan igual en la mitad izquierda y en la derecha del tablero. Un nivel con obstáculo grande tiene el tablero completo, sin huecos. Una pieza encerrada nunca es de las que piden las metas.</p>
 <p>Todos los niveles se pueden ganar desde el principio: el juego verifica que cada tablero tenga un camino a la victoria antes de que lo veas. Aun así, tus movimientos pueden dejar un tablero sin solución.</p>
 </section>
 <section>
