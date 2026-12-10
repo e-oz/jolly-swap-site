@@ -53,14 +53,14 @@
  "date": "{d} de {m}",
  "months": ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"],
  "pages": {
-  "index": {"nav": "Início", "title": "Guia do Jolly Swap", "description": "Como o Jolly Swap funciona: combinações, peças especiais, reforços, obstáculos, fases, vidas, moedas, a loja e os 71 mundos."},
+  "index": {"nav": "Início", "title": "Guia do Jolly Swap", "description": "Como o Jolly Swap funciona: combinações, peças especiais, reforços, obstáculos, fases, vidas, moedas, a loja e os 100 mundos."},
   "play": {"nav": "Como jogar", "title": "Como jogar", "description": "Troque peças vizinhas, combine três ou mais e cumpra as metas da fase antes que as jogadas acabem."},
   "specials": {"nav": "Peças especiais", "title": "Peças especiais", "description": "Especiais de linha, explosões, voadores e especiais de cor: como criar, o que removem e como se combinam."},
   "boosters": {"nav": "Reforços e dicas", "title": "Reforços e dicas", "description": "O Martelo, a Troca livre, jogadas extras, dicas, a Dica Esperta e o Passe Dica Esperta."},
   "board": {"nav": "Tabuleiro e obstáculos", "title": "O tabuleiro e seus obstáculos", "description": "Formatos de tabuleiro, buracos, ladrilhos, caixas, cadeados, obstáculos em camadas e obstáculos grandes."},
   "levels": {"nav": "Fases e vidas", "title": "Fases e vidas", "description": "A jornada numerada, fases difíceis e super difíceis, limite de jogadas, vitórias, derrotas e vidas."},
   "shop": {"nav": "Moedas e loja", "title": "Moedas, loja e progresso salvo", "description": "Moedas, a loja, pacotes, o Passe Dica Esperta, compras, progresso no iCloud, restauração e convites para amigos."},
-  "worlds": {"nav": "Mundos", "title": "Os 71 mundos", "description": "Todos os mundos do Jolly Swap, os mundos sazonais e de evento e quando eles abrem, e o Desafio Luzes de Inverno."},
+  "worlds": {"nav": "Mundos", "title": "Os 100 mundos", "description": "Todos os mundos do Jolly Swap, os mundos sazonais e de evento e quando eles abrem, e o Desafio Luzes de Inverno."},
   "help": {"nav": "Ajustes e ajuda", "title": "Ajustes e ajuda", "description": "Ajustes, acessibilidade, dispositivos, dúvidas comuns e como falar com a gente."},
   "privacy": {"nav": "Privacidade", "title": "Política de Privacidade", "description": "O Jolly Swap não coleta nenhum dado pessoal: sem contas, anúncios, análises ou rastreamento."}
  }

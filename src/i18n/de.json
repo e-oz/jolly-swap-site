@@ -53,14 +53,14 @@
  "date": "{d}. {m}",
  "months": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"],
  "pages": {
-  "index": {"nav": "Start", "title": "Jolly Swap – Spielanleitung", "description": "So funktioniert Jolly Swap: Reihen bilden, Spezialsteine, Booster, Blocker, Level, Leben, Münzen, der Shop und alle 71 Welten."},
+  "index": {"nav": "Start", "title": "Jolly Swap – Spielanleitung", "description": "So funktioniert Jolly Swap: Reihen bilden, Spezialsteine, Booster, Blocker, Level, Leben, Münzen, der Shop und alle 100 Welten."},
   "play": {"nav": "So wird gespielt", "title": "So wird gespielt", "description": "Tausche benachbarte Steine, bilde Reihen aus drei oder mehr und erfülle den Auftrag, bevor die Züge ausgehen."},
   "specials": {"nav": "Spezialsteine", "title": "Spezialsteine", "description": "Linien-Spezialsteine, Explosionssteine, Flieger und Farb-Spezialsteine: wie du sie bekommst, was sie räumen und wie sie sich kombinieren."},
   "boosters": {"nav": "Booster & Tipps", "title": "Booster und Tipps", "description": "Der Hammer, der Freie Tausch, Extrazüge, Tipps, Smart-Tipp und der Smart-Tipp-Pass."},
   "board": {"nav": "Spielfeld & Blocker", "title": "Das Spielfeld und seine Blocker", "description": "Spielfeldformen, Löcher, Bodenfliesen, Kisten, Schlösser, Schichtblocker und große Blocker."},
   "levels": {"nav": "Level & Leben", "title": "Level und Leben", "description": "Die nummerierte Reise, schwere und superschwere Level, Züge, Gewinnen, Verlieren und Leben."},
   "shop": {"nav": "Münzen & Shop", "title": "Münzen, Shop und Speichern", "description": "Münzen, der Shop, Pakete, der Smart-Tipp-Pass, Kaufen, Speichern in iCloud, Wiederherstellen und Freunde einladen."},
-  "worlds": {"nav": "Welten", "title": "Die 71 Welten", "description": "Alle Welten von Jolly Swap, die saisonalen und Event-Welten und wann sie offen sind, und die Winterlichter-Challenge."},
+  "worlds": {"nav": "Welten", "title": "Die 100 Welten", "description": "Alle Welten von Jolly Swap, die saisonalen und Event-Welten und wann sie offen sind, und die Winterlichter-Challenge."},
   "help": {"nav": "Einstellungen & Hilfe", "title": "Einstellungen und Hilfe", "description": "Einstellungen, Bedienungshilfen, Geräte, häufige Fragen und wie du uns erreichst."},
   "privacy": {"nav": "Datenschutz", "title": "Datenschutzerklärung", "description": "Jolly Swap erfasst keine personenbezogenen Daten: keine Accounts, keine Werbung, keine Analyse, kein Tracking."}
  }

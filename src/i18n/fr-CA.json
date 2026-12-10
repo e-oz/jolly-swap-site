@@ -54,14 +54,14 @@
  "date_first": "1er {m}",
  "months": ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
  "pages": {
-  "index": {"nav": "Accueil", "title": "Guide de Jolly Swap", "description": "Comment marche Jolly Swap : alignements, éléments spéciaux, bonus, obstacles, niveaux, vies, pièces, boutique et les 71 mondes."},
+  "index": {"nav": "Accueil", "title": "Guide de Jolly Swap", "description": "Comment marche Jolly Swap : alignements, éléments spéciaux, bonus, obstacles, niveaux, vies, pièces, boutique et les 100 mondes."},
   "play": {"nav": "Comment jouer", "title": "Comment jouer", "description": "Échangez deux éléments voisins, alignez-en trois ou plus et remplissez les objectifs du niveau avant la fin des coups."},
   "specials": {"nav": "Éléments spéciaux", "title": "Éléments spéciaux", "description": "Spéciaux ligne, bombes, planeurs et spéciaux couleur : comment les créer, ce qu’ils effacent et comment les combiner."},
   "boosters": {"nav": "Bonus et indices", "title": "Bonus et indices", "description": "Le Maillet, l’Échange libre, les coups en plus, les indices, l’Indice Malin et la Passe Indice Malin."},
   "board": {"nav": "Plateau et obstacles", "title": "Le plateau et ses obstacles", "description": "Formes de plateau, trous, dalles, caisses, cadenas, obstacles à couches et gros obstacles."},
   "levels": {"nav": "Niveaux et vies", "title": "Niveaux et vies", "description": "Le parcours numéroté, les niveaux difficiles et très difficiles, les coups, la victoire, la défaite et les vies."},
   "shop": {"nav": "Pièces et boutique", "title": "Pièces, boutique et sauvegarde", "description": "Les pièces, la boutique, les lots, la Passe Indice Malin, les achats, la sauvegarde iCloud, la restauration et les invitations."},
-  "worlds": {"nav": "Mondes", "title": "Les 71 mondes", "description": "Tous les mondes de Jolly Swap, les mondes de saison et d’événement et leurs dates d’ouverture, et le Défi Lumières d’Hiver."},
+  "worlds": {"nav": "Mondes", "title": "Les 100 mondes", "description": "Tous les mondes de Jolly Swap, les mondes de saison et d’événement et leurs dates d’ouverture, et le Défi Lumières d’Hiver."},
   "help": {"nav": "Réglages et aide", "title": "Réglages et aide", "description": "Réglages, accessibilité, appareils, questions fréquentes et comment nous contacter."},
   "privacy": {"nav": "Confidentialité", "title": "Politique de confidentialité", "description": "Jolly Swap ne collecte aucune donnée personnelle : ni compte, ni publicité, ni statistiques, ni pistage."}
  }
