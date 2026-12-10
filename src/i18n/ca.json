@@ -53,14 +53,14 @@
  "date": "{d} {m}",
  "months": ["de gener", "de febrer", "de març", "d'abril", "de maig", "de juny", "de juliol", "d'agost", "de setembre", "d'octubre", "de novembre", "de desembre"],
  "pages": {
-  "index": {"nav": "Inici", "title": "Guia de Jolly Swap", "description": "Com funciona Jolly Swap: combinacions, peces especials, potenciadors, obstacles, nivells, vides, monedes, la botiga i els 71 mons."},
+  "index": {"nav": "Inici", "title": "Guia de Jolly Swap", "description": "Com funciona Jolly Swap: combinacions, peces especials, potenciadors, obstacles, nivells, vides, monedes, la botiga i els 100 mons."},
   "play": {"nav": "Com es juga", "title": "Com es juga", "description": "Intercanvia peces veïnes, ajunta'n tres o més i completa els objectius del nivell abans que s'acabin els moviments."},
   "specials": {"nav": "Peces especials", "title": "Peces especials", "description": "Peces de línia, esclats, voladors i peces de color: com es fan, què eliminen i com es combinen."},
   "boosters": {"nav": "Potenciadors i pistes", "title": "Potenciadors i pistes", "description": "El Mall, el Canvi lliure, els moviments extra, les pistes, la Pista Intel·ligent i el Passi de Pista Intel·ligent."},
   "board": {"nav": "Tauler i obstacles", "title": "El tauler i els obstacles", "description": "Formes del tauler, forats, rajoles, caixes, cadenats, obstacles de capes i obstacles grans."},
   "levels": {"nav": "Nivells i vides", "title": "Nivells i vides", "description": "El recorregut numerat, els nivells difícils i molt difícils, els moviments, guanyar, perdre i les vides."},
   "shop": {"nav": "Monedes i botiga", "title": "Monedes, botiga i desament", "description": "Les monedes, la botiga, els paquets, el Passi de Pista Intel·ligent, les compres, el desament a l'iCloud, la restauració i les invitacions."},
-  "worlds": {"nav": "Mons", "title": "Els 71 mons", "description": "Tots els mons de Jolly Swap, els mons de temporada i d'esdeveniment i quan s'obren, i el Repte Llums d'Hivern."},
+  "worlds": {"nav": "Mons", "title": "Els 100 mons", "description": "Tots els mons de Jolly Swap, els mons de temporada i d'esdeveniment i quan s'obren, i el Repte Llums d'Hivern."},
   "help": {"nav": "Configuració i ajuda", "title": "Configuració i ajuda", "description": "Configuració, accessibilitat, dispositius, preguntes freqüents i com contactar amb nosaltres."},
   "privacy": {"nav": "Privadesa", "title": "Política de privadesa", "description": "Jolly Swap no recull cap dada personal: sense comptes, anuncis, analítiques ni seguiment."}
  }

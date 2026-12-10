@@ -54,14 +54,14 @@
  "date_first": "1º {m}",
  "months": ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"],
  "pages": {
-  "index": {"nav": "Home", "title": "Guida di Jolly Swap", "description": "Come funziona Jolly Swap: abbinamenti, tessere speciali, potenziamenti, ostacoli, livelli, vite, monete, il negozio e tutti i 71 mondi."},
+  "index": {"nav": "Home", "title": "Guida di Jolly Swap", "description": "Come funziona Jolly Swap: abbinamenti, tessere speciali, potenziamenti, ostacoli, livelli, vite, monete, il negozio e tutti i 100 mondi."},
   "play": {"nav": "Come si gioca", "title": "Come si gioca", "description": "Scambia tessere vicine, abbinane tre o più e completa gli obiettivi del livello prima di finire le mosse."},
   "specials": {"nav": "Tessere speciali", "title": "Tessere speciali", "description": "Speciali a linea, bombe, alianti e speciali a colore: come crearle, cosa eliminano e come combinarle."},
   "boosters": {"nav": "Potenziamenti e suggerimenti", "title": "Potenziamenti e suggerimenti", "description": "Il Martello, lo Scambio libero, le mosse extra, i suggerimenti, il Suggerimento Smart e il Pass Suggerimento Smart."},
   "board": {"nav": "Tabellone e ostacoli", "title": "Il tabellone e i suoi ostacoli", "description": "Forme del tabellone, buchi, piastrelle, casse, lucchetti, ostacoli a strati e grandi ostacoli."},
   "levels": {"nav": "Livelli e vite", "title": "Livelli e vite", "description": "Il percorso numerato, i livelli difficili e difficilissimi, le mosse, vittorie, sconfitte e vite."},
   "shop": {"nav": "Monete e negozio", "title": "Monete, negozio e salvataggio", "description": "Le monete, il negozio, i pacchetti, il Pass Suggerimento Smart, gli acquisti, il salvataggio su iCloud, il ripristino e gli inviti."},
-  "worlds": {"nav": "Mondi", "title": "I 71 mondi", "description": "Tutti i mondi di Jolly Swap, i mondi stagionali ed evento e quando si aprono, e la Sfida Luci d’Inverno."},
+  "worlds": {"nav": "Mondi", "title": "I 100 mondi", "description": "Tutti i mondi di Jolly Swap, i mondi stagionali ed evento e quando si aprono, e la Sfida Luci d’Inverno."},
   "help": {"nav": "Impostazioni e aiuto", "title": "Impostazioni e aiuto", "description": "Impostazioni, accessibilità, dispositivi, domande frequenti e come contattarci."},
   "privacy": {"nav": "Privacy", "title": "Informativa sulla privacy", "description": "Jolly Swap non raccoglie dati personali: niente account, pubblicità, statistiche o tracciamento."}
  }

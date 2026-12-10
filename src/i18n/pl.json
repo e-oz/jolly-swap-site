@@ -53,14 +53,14 @@
  "date": "{d} {m}",
  "months": ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września", "października", "listopada", "grudnia"],
  "pages": {
-  "index": {"nav": "Start", "title": "Poradnik Jolly Swap", "description": "Jak działa Jolly Swap: dopasowania, elementy specjalne, wzmacniacze, przeszkody, poziomy, życia, monety, sklep i wszystkie 71 światów."},
+  "index": {"nav": "Start", "title": "Poradnik Jolly Swap", "description": "Jak działa Jolly Swap: dopasowania, elementy specjalne, wzmacniacze, przeszkody, poziomy, życia, monety, sklep i wszystkie 100 światów."},
   "play": {"nav": "Jak grać", "title": "Jak grać", "description": "Zamieniaj sąsiednie elementy, układaj trzy lub więcej takich samych i wykonaj zadanie, zanim skończą się ruchy."},
   "specials": {"nav": "Elementy specjalne", "title": "Elementy specjalne", "description": "Elementy liniowe, wybuchowe, lotniki i elementy kolorowe: jak je zrobić, co usuwają i jak je łączyć."},
   "boosters": {"nav": "Wzmacniacze i podpowiedzi", "title": "Wzmacniacze i podpowiedzi", "description": "Młotek, Wolna zamiana, dodatkowe ruchy, podpowiedzi, Sprytna Podpowiedź i Karnet Sprytnych Podpowiedzi."},
   "board": {"nav": "Plansza i przeszkody", "title": "Plansza i przeszkody", "description": "Kształty planszy, dziury, płytki, skrzynki, kłódki, przeszkody warstwowe i duże przeszkody."},
   "levels": {"nav": "Poziomy i życia", "title": "Poziomy i życia", "description": "Ponumerowana droga, poziomy trudne i bardzo trudne, liczba ruchów, wygrane, przegrane i życia."},
   "shop": {"nav": "Monety i sklep", "title": "Monety, sklep i zapisywanie", "description": "Monety, sklep, pakiety, Karnet Sprytnych Podpowiedzi, zakupy, zapis w iCloud, przywracanie i zaproszenia znajomych."},
-  "worlds": {"nav": "Światy", "title": "71 światów", "description": "Wszystkie światy Jolly Swap, światy sezonowe i okolicznościowe z terminami otwarcia oraz Wyzwanie Zimowe Światła."},
+  "worlds": {"nav": "Światy", "title": "100 światów", "description": "Wszystkie światy Jolly Swap, światy sezonowe i okolicznościowe z terminami otwarcia oraz Wyzwanie Zimowe Światła."},
   "help": {"nav": "Ustawienia i pomoc", "title": "Ustawienia i pomoc", "description": "Ustawienia, dostępność, urządzenia, częste pytania i kontakt z nami."},
   "privacy": {"nav": "Prywatność", "title": "Polityka prywatności", "description": "Jolly Swap nie zbiera żadnych danych osobowych: bez kont, reklam, analityki i śledzenia."}
  }

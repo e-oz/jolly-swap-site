@@ -53,14 +53,14 @@
  "date": "{m}{d}日",
  "months": ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"],
  "pages": {
-  "index": {"nav": "首頁", "title": "Jolly Swap 指南", "description": "Jolly Swap 怎麼玩：消除、特殊元素、道具、障礙、關卡、生命、金幣、商店，以及全部 71 個世界。"},
+  "index": {"nav": "首頁", "title": "Jolly Swap 指南", "description": "Jolly Swap 怎麼玩：消除、特殊元素、道具、障礙、關卡、生命、金幣、商店，以及全部 100 個世界。"},
   "play": {"nav": "玩法", "title": "玩法", "description": "交換相鄰的元素，連成三個以上，在步數用完前完成關卡目標。"},
   "specials": {"nav": "特殊元素", "title": "特殊元素", "description": "直線特殊元素、爆炸元素、飛行元素和顏色特殊元素：怎麼做出來、能清除什麼、怎麼組合。"},
   "boosters": {"nav": "道具與提示", "title": "道具與提示", "description": "錘子、自由交換、額外步數、提示、智慧提示和智慧提示通行證。"},
   "board": {"nav": "棋盤與障礙", "title": "棋盤與障礙", "description": "棋盤形狀、空洞、地磚、箱子、鎖、多層障礙和大型障礙。"},
   "levels": {"nav": "關卡與生命", "title": "關卡與生命", "description": "依編號前進的關卡、困難與超困難關卡、步數、過關、失敗和生命。"},
   "shop": {"nav": "金幣與商店", "title": "金幣、商店與儲存", "description": "金幣、商店、禮包、智慧提示通行證、購買、iCloud 儲存與回復，以及邀請好友。"},
-  "worlds": {"nav": "世界", "title": "71 個世界", "description": "Jolly Swap 的所有世界、季節世界與活動世界的開放時間，以及冬日之光挑戰。"},
+  "worlds": {"nav": "世界", "title": "100 個世界", "description": "Jolly Swap 的所有世界、季節世界與活動世界的開放時間，以及冬日之光挑戰。"},
   "help": {"nav": "設定與說明", "title": "設定與說明", "description": "設定、輔助使用、支援裝置、常見問題和聯絡方式。"},
   "privacy": {"nav": "隱私權", "title": "隱私權政策", "description": "Jolly Swap 不收集任何個人資料：沒有帳號、廣告、分析或追蹤。"}
  }

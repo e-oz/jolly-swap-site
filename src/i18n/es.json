@@ -53,14 +53,14 @@
  "date": "{d} de {m}",
  "months": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
  "pages": {
-  "index": {"nav": "Inicio", "title": "Guía de Jolly Swap", "description": "Cómo funciona Jolly Swap: combinaciones, piezas especiales, potenciadores, obstáculos, niveles, vidas, monedas, la tienda y los 71 mundos."},
+  "index": {"nav": "Inicio", "title": "Guía de Jolly Swap", "description": "Cómo funciona Jolly Swap: combinaciones, piezas especiales, potenciadores, obstáculos, niveles, vidas, monedas, la tienda y los 100 mundos."},
   "play": {"nav": "Cómo jugar", "title": "Cómo jugar", "description": "Intercambia piezas vecinas, junta tres o más y cumple las metas del nivel antes de quedarte sin movimientos."},
   "specials": {"nav": "Piezas especiales", "title": "Piezas especiales", "description": "Especiales de línea, explosiones, voladores y especiales de color: cómo se crean, qué despejan y cómo se combinan."},
   "boosters": {"nav": "Potenciadores y pistas", "title": "Potenciadores y pistas", "description": "El Mazo, el Cambio libre, los movimientos extra, las pistas, la Pista Inteligente y el Pase Pista Inteligente."},
   "board": {"nav": "Tablero y obstáculos", "title": "El tablero y sus obstáculos", "description": "Formas del tablero, huecos, baldosas, cajas, candados, obstáculos de capas y obstáculos grandes."},
   "levels": {"nav": "Niveles y vidas", "title": "Niveles y vidas", "description": "El recorrido numerado, los niveles difíciles y muy difíciles, los movimientos, ganar, perder y las vidas."},
   "shop": {"nav": "Monedas y tienda", "title": "Monedas, tienda y guardado", "description": "Las monedas, la tienda, los packs, el Pase Pista Inteligente, las compras, el guardado en iCloud, la restauración y las invitaciones."},
-  "worlds": {"nav": "Mundos", "title": "Los 71 mundos", "description": "Todos los mundos de Jolly Swap, los mundos de temporada y de evento y cuándo se abren, y el Reto Luces de Invierno."},
+  "worlds": {"nav": "Mundos", "title": "Los 100 mundos", "description": "Todos los mundos de Jolly Swap, los mundos de temporada y de evento y cuándo se abren, y el Reto Luces de Invierno."},
   "help": {"nav": "Ajustes y ayuda", "title": "Ajustes y ayuda", "description": "Ajustes, accesibilidad, dispositivos, preguntas frecuentes y cómo contactar con nosotros."},
   "privacy": {"nav": "Privacidad", "title": "Política de privacidad", "description": "Jolly Swap no recopila datos personales: sin cuentas, anuncios, analíticas ni seguimiento."}
  }
