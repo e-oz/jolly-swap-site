@@ -123,10 +123,14 @@ def seasons(worlds: list, code: str, words: dict, prefix: str) -> str:
 
 
 def events(worlds: list, code: str, words: dict, prefix: str) -> str:
-    rows = [f'<li><img src="{prefix}img/worlds/{world["id"]}.webp" alt="" loading="lazy">'
-            f'<span><strong>{html.escape(world["title"][code])}</strong>'
-            f'<span class="muted">{html.escape(words["events"][world["id"]])}</span></span></li>'
-            for world in worlds if world["kind"] == "event"]
+    by_id = {world["id"]: world for world in worlds if world["kind"] == "event"}
+    if set(words["events"]) != set(by_id):
+        raise ValueError(f"{code}: events mismatch: extra={sorted(set(words['events']) - set(by_id))}, "
+                         f"missing={sorted(set(by_id) - set(words['events']))}")
+    rows = [f'<li><img src="{prefix}img/worlds/{world_id}.webp" alt="" loading="lazy">'
+            f'<span><strong>{html.escape(by_id[world_id]["title"][code])}</strong>'
+            f'<span class="muted">{html.escape(text)}</span></span></li>'
+            for world_id, text in words["events"].items()]
     return '<ul class="seasons">' + "".join(rows) + "</ul>"
 
 
