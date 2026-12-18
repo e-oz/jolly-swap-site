@@ -161,6 +161,167 @@
   ]
  },
  {
+  "id": "yeti-summer",
+  "title": {
+   "en": "Yeti Summer Vacation",
+   "ca": "Vacances d'Estiu del Ieti",
+   "de": "Yeti-Sommerurlaub",
+   "es": "Vacaciones de Verano del Yeti",
+   "es-419": "Vacaciones de Verano del Yeti",
+   "fr": "Vacances d'Été du Yéti",
+   "fr-CA": "Vacances d'Été du Yéti",
+   "id": "Liburan Musim Panas Yeti",
+   "it": "Vacanze Estive dello Yeti",
+   "ja": "イエティの夏休み",
+   "ko": "예티의 여름휴가",
+   "nl": "Yeti-zomervakantie",
+   "pl": "Letnie Wakacje Yeti",
+   "pt-BR": "Férias de Verão do Yeti",
+   "pt-PT": "Férias de Verão do Yeti",
+   "th": "พักร้อนฤดูร้อนของเยติ",
+   "zh-Hant": "雪人夏日假期"
+  },
+  "kind": "season",
+  "season": [
+   "06-01",
+   "08-31"
+  ],
+  "items": [
+   {
+    "file": "yeti-summer-1.webp",
+    "name": {
+     "en": "Hawaiian yeti",
+     "ca": "Ieti hawaià",
+     "de": "Hawaii-Yeti",
+     "es": "Yeti hawaiano",
+     "es-419": "Yeti hawaiano",
+     "fr": "Yéti hawaïen",
+     "fr-CA": "Yéti hawaïen",
+     "id": "Yeti Hawaii",
+     "it": "Yeti hawaiano",
+     "ja": "ハワイアンイエティ",
+     "ko": "하와이안 예티",
+     "nl": "Hawaï-yeti",
+     "pl": "Hawajski yeti",
+     "pt-BR": "Yeti havaiano",
+     "pt-PT": "Yeti havaiano",
+     "th": "เยติฮาวาย",
+     "zh-Hant": "夏威夷雪人"
+    }
+   },
+   {
+    "file": "yeti-summer-2.webp",
+    "name": {
+     "en": "Iceberg surfboard",
+     "ca": "Taula de surf iceberg",
+     "de": "Eisberg-Surfbrett",
+     "es": "Tabla de surf iceberg",
+     "es-419": "Tabla de surf de iceberg",
+     "fr": "Planche de surf iceberg",
+     "fr-CA": "Planche de surf iceberg",
+     "id": "Papan selancar gunung es",
+     "it": "Tavola da surf iceberg",
+     "ja": "氷山サーフボード",
+     "ko": "빙산 서핑보드",
+     "nl": "IJsbergsurfplank",
+     "pl": "Deska surfingowa z góry lodowej",
+     "pt-BR": "Prancha de surfe iceberg",
+     "pt-PT": "Prancha de surf icebergue",
+     "th": "กระดานโต้คลื่นภูเขาน้ำแข็ง",
+     "zh-Hant": "冰山衝浪板"
+    }
+   },
+   {
+    "file": "yeti-summer-3.webp",
+    "name": {
+     "en": "Turbo mist-fan",
+     "ca": "Ventilador turbo de boira",
+     "de": "Turbo-Nebelventilator",
+     "es": "Ventilador turbo de bruma",
+     "es-419": "Ventilador turbo con rocío",
+     "fr": "Ventilateur turbo brumisateur",
+     "fr-CA": "Ventilateur turbo brumisateur",
+     "id": "Kipas kabut turbo",
+     "it": "Ventilatore turbo nebulizzatore",
+     "ja": "ターボミスト扇風機",
+     "ko": "터보 미스트 선풍기",
+     "nl": "Turbonevelventilator",
+     "pl": "Turbowentylator z mgiełką",
+     "pt-BR": "Ventilador turbo com névoa",
+     "pt-PT": "Ventoinha turbo de névoa",
+     "th": "พัดลมไอน้ำเทอร์โบ",
+     "zh-Hant": "渦輪噴霧風扇"
+    }
+   },
+   {
+    "file": "yeti-summer-4.webp",
+    "name": {
+     "en": "Flamingo jet-ski",
+     "ca": "Moto aquàtica flamenc",
+     "de": "Flamingo-Jetski",
+     "es": "Moto de agua flamenco",
+     "es-419": "Moto acuática flamenco",
+     "fr": "Jet-ski flamant rose",
+     "fr-CA": "Motomarine flamant rose",
+     "id": "Jet ski flamingo",
+     "it": "Moto d'acqua fenicottero",
+     "ja": "フラミンゴ・ジェットスキー",
+     "ko": "플라밍고 제트스키",
+     "nl": "Flamingojetski",
+     "pl": "Skuter wodny flaming",
+     "pt-BR": "Jet ski flamingo",
+     "pt-PT": "Mota de água flamingo",
+     "th": "เจ็ตสกีฟลามิงโก",
+     "zh-Hant": "紅鶴水上摩托車"
+    }
+   },
+   {
+    "file": "yeti-summer-5.webp",
+    "name": {
+     "en": "Portable snow-cannon",
+     "ca": "Canó de neu portàtil",
+     "de": "Tragbare Schneekanone",
+     "es": "Cañón de nieve portátil",
+     "es-419": "Cañón de nieve portátil",
+     "fr": "Canon à neige portable",
+     "fr-CA": "Canon à neige portatif",
+     "id": "Meriam salju portabel",
+     "it": "Cannone da neve portatile",
+     "ja": "携帯スノーキャノン",
+     "ko": "휴대용 눈 대포",
+     "nl": "Draagbaar sneeuwkanon",
+     "pl": "Przenośna armatka śnieżna",
+     "pt-BR": "Canhão de neve portátil",
+     "pt-PT": "Canhão de neve portátil",
+     "th": "ปืนใหญ่หิมะพกพา",
+     "zh-Hant": "便攜造雪砲"
+    }
+   },
+   {
+    "file": "yeti-summer-6.webp",
+    "name": {
+     "en": "Giant yeti sandals",
+     "ca": "Sandàlies gegants de ieti",
+     "de": "Riesen-Yeti-Sandalen",
+     "es": "Sandalias gigantes de yeti",
+     "es-419": "Sandalias gigantes de yeti",
+     "fr": "Sandales géantes de yéti",
+     "fr-CA": "Sandales géantes de yéti",
+     "id": "Sandal yeti raksasa",
+     "it": "Sandali giganti da yeti",
+     "ja": "巨大イエティサンダル",
+     "ko": "거대 예티 샌들",
+     "nl": "Reuzen-yetisandalen",
+     "pl": "Wielkie sandały yeti",
+     "pt-BR": "Sandálias gigantes de yeti",
+     "pt-PT": "Sandálias gigantes de yeti",
+     "th": "รองเท้าแตะเยติยักษ์",
+     "zh-Hant": "巨型雪人涼鞋"
+    }
+   }
+  ]
+ },
+ {
   "id": "spring",
   "title": {
    "en": "Spring Egg Hunt",
@@ -3486,6 +3647,322 @@
      "pt-PT": "Flauta de Pã",
      "th": "ขลุ่ยแพน",
      "zh-Hant": "排笛"
+    }
+   }
+  ]
+ },
+ {
+  "id": "watermelon-derby",
+  "title": {
+   "en": "Watermelon Boat Derby",
+   "ca": "Regata de Barques de Síndria",
+   "de": "Melonenboot-Derby",
+   "es": "Regata de Barcas de Sandía",
+   "es-419": "Regata de Botes de Sandía",
+   "fr": "Régate des Bateaux-Pastèques",
+   "fr-CA": "Régate de Bateaux-Melons",
+   "id": "Lomba Perahu Semangka",
+   "it": "Regata delle Barche Anguria",
+   "ja": "スイカボート・ダービー",
+   "ko": "수박 보트 더비",
+   "nl": "Watermeloenboot-derby",
+   "pl": "Wyścig Łodzi z Arbuza",
+   "pt-BR": "Corrida de Barcos de Melancia",
+   "pt-PT": "Regata de Barcos de Melancia",
+   "th": "แข่งเรือแตงโม",
+   "zh-Hant": "西瓜船大賽"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "watermelon-derby-1.webp",
+    "name": {
+     "en": "Watermelon wedge",
+     "ca": "Tall de síndria",
+     "de": "Melonenspalte",
+     "es": "Tajada de sandía",
+     "es-419": "Rebanada de sandía",
+     "fr": "Tranche de pastèque",
+     "fr-CA": "Tranche de melon d'eau",
+     "id": "Potongan semangka",
+     "it": "Fetta d'anguria",
+     "ja": "カットスイカ",
+     "ko": "수박 조각",
+     "nl": "Watermeloenpart",
+     "pl": "Kawałek arbuza",
+     "pt-BR": "Fatia de melancia",
+     "pt-PT": "Fatia de melancia",
+     "th": "แตงโมหั่นเสี้ยว",
+     "zh-Hant": "西瓜片"
+    }
+   },
+   {
+    "file": "watermelon-derby-2.webp",
+    "name": {
+     "en": "Carved melon helmet",
+     "ca": "Casc de síndria tallada",
+     "de": "Geschnitzter Melonenhelm",
+     "es": "Casco de sandía tallada",
+     "es-419": "Casco de sandía tallada",
+     "fr": "Casque pastèque sculpté",
+     "fr-CA": "Casque melon d'eau sculpté",
+     "id": "Helm semangka ukir",
+     "it": "Casco d'anguria intagliata",
+     "ja": "くり抜きスイカヘルメット",
+     "ko": "조각 수박 헬멧",
+     "nl": "Uitgesneden meloenhelm",
+     "pl": "Rzeźbiony kask z arbuza",
+     "pt-BR": "Capacete de melancia esculpida",
+     "pt-PT": "Capacete de melancia esculpida",
+     "th": "หมวกแกะสลักแตงโม",
+     "zh-Hant": "雕花西瓜頭盔"
+    }
+   },
+   {
+    "file": "watermelon-derby-3.webp",
+    "name": {
+     "en": "Sunny swim visor",
+     "ca": "Visera solar de bany",
+     "de": "Sonniges Schwimmvisier",
+     "es": "Visera solar de río",
+     "es-419": "Visera solar de río",
+     "fr": "Visière solaire de bain",
+     "fr-CA": "Visière de baignade soleil",
+     "id": "Visor renang cerah",
+     "it": "Visiera estiva da nuoto",
+     "ja": "サニー・スイムバイザー",
+     "ko": "햇살 수영 바이저",
+     "nl": "Zonnige zwemzonneklep",
+     "pl": "Słoneczny daszek plażowy",
+     "pt-BR": "Viseira solar de verão",
+     "pt-PT": "Viseira solar de praia",
+     "th": "หมวกแก๊ปกันแดดสีสด",
+     "zh-Hant": "陽光泳用遮陽帽"
+    }
+   },
+   {
+    "file": "watermelon-derby-4.webp",
+    "name": {
+     "en": "Turquoise goggles",
+     "ca": "Ulleres turquesa",
+     "de": "Türkise Schwimmbrille",
+     "es": "Gafas turquesa",
+     "es-419": "Goggles turquesa",
+     "fr": "Lunettes turquoise",
+     "fr-CA": "Lunettes de nage turquoise",
+     "id": "Kacamata renang pirus",
+     "it": "Occhialini turchesi",
+     "ja": "ターコイズゴーグル",
+     "ko": "청록 물안경",
+     "nl": "Turquoise zwembril",
+     "pl": "Turkusowe gogle",
+     "pt-BR": "Óculos turquesa",
+     "pt-PT": "Óculos turquesa",
+     "th": "แว่นว่ายน้ำสีเทอร์ควอยซ์",
+     "zh-Hant": "松石藍蛙鏡"
+    }
+   },
+   {
+    "file": "watermelon-derby-5.webp",
+    "name": {
+     "en": "Berry slushie",
+     "ca": "Granissat de baies",
+     "de": "Beeren-Slush",
+     "es": "Granizado de bayas",
+     "es-419": "Raspado de moras",
+     "fr": "Granité aux baies",
+     "fr-CA": "Barbotine aux baies",
+     "id": "Es serut beri",
+     "it": "Granita ai frutti di bosco",
+     "ja": "ベリースラッシュ",
+     "ko": "베리 슬러시",
+     "nl": "Bessen-slush",
+     "pl": "Granita jagodowa",
+     "pt-BR": "Raspadinha de frutas vermelhas",
+     "pt-PT": "Granizado de bagas",
+     "th": "สเลอปี้เบอร์รี",
+     "zh-Hant": "莓果冰沙"
+    }
+   },
+   {
+    "file": "watermelon-derby-6.webp",
+    "name": {
+     "en": "River buoy",
+     "ca": "Boia fluvial",
+     "de": "Flussboje",
+     "es": "Boya de río",
+     "es-419": "Boya de río",
+     "fr": "Bouée fluviale",
+     "fr-CA": "Bouée de rivière",
+     "id": "Pelampung sungai",
+     "it": "Boa fluviale",
+     "ja": "リバーブイ",
+     "ko": "강 부표",
+     "nl": "Rivierboei",
+     "pl": "Boja rzeczna",
+     "pt-BR": "Boia de rio",
+     "pt-PT": "Boia fluvial",
+     "th": "ทุ่นลอยน้ำ",
+     "zh-Hant": "河道浮標"
+    }
+   }
+  ]
+ },
+ {
+  "id": "street-fringe",
+  "title": {
+   "en": "Street Theatre Fringe",
+   "ca": "Festival de Teatre al Carrer",
+   "de": "Straßentheater-Fringe",
+   "es": "Festival de Teatro Callejero",
+   "es-419": "Festival de Teatro Callejero",
+   "fr": "Festival de Théâtre de Rue",
+   "fr-CA": "Festival de Théâtre de Rue",
+   "id": "Festival Teater Jalanan",
+   "it": "Festival di Teatro di Strada",
+   "ja": "大道芸フリンジ祭",
+   "ko": "거리극 프린지 축제",
+   "nl": "Straattheater-Fringe",
+   "pl": "Festiwal Teatru Ulicznego",
+   "pt-BR": "Festival de Teatro de Rua",
+   "pt-PT": "Festival de Teatro de Rua",
+   "th": "เทศกาลละครริมถนน",
+   "zh-Hant": "街頭劇場藝穗節"
+  },
+  "kind": "event",
+  "season": null,
+  "items": [
+   {
+    "file": "street-fringe-1.webp",
+    "name": {
+     "en": "Brass trumpet",
+     "ca": "Trompeta de llautó",
+     "de": "Messingtrompete",
+     "es": "Trompeta de latón",
+     "es-419": "Trompeta de latón",
+     "fr": "Trompette en laiton",
+     "fr-CA": "Trompette en laiton",
+     "id": "Terompet kuningan",
+     "it": "Tromba d'ottone",
+     "ja": "真鍮トランペット",
+     "ko": "황동 트럼펫",
+     "nl": "Koperen trompet",
+     "pl": "Mosiężna trąbka",
+     "pt-BR": "Trompete de latão",
+     "pt-PT": "Trompete de latão",
+     "th": "ทรัมเป็ตทองเหลือง",
+     "zh-Hant": "黃銅小號"
+    }
+   },
+   {
+    "file": "street-fringe-2.webp",
+    "name": {
+     "en": "Juggling clubs",
+     "ca": "Maces de malabars",
+     "de": "Jonglierkeulen",
+     "es": "Mazas de malabares",
+     "es-419": "Clavas de malabares",
+     "fr": "Massues de jonglage",
+     "fr-CA": "Quilles de jonglerie",
+     "id": "Tongkat juggling",
+     "it": "Clave da giocoliere",
+     "ja": "ジャグリングクラブ",
+     "ko": "저글링 곤봉",
+     "nl": "Jongleerkegels",
+     "pl": "Maczugi żonglerskie",
+     "pt-BR": "Claves de malabares",
+     "pt-PT": "Maças de malabarismo",
+     "th": "ไม้โยนจั๊กกลิ้ง",
+     "zh-Hant": "雜耍棒"
+    }
+   },
+   {
+    "file": "street-fringe-3.webp",
+    "name": {
+     "en": "Harlequin hat",
+     "ca": "Barret d'arlequí",
+     "de": "Harlekinhut",
+     "es": "Sombrero de arlequín",
+     "es-419": "Sombrero de arlequín",
+     "fr": "Chapeau d'arlequin",
+     "fr-CA": "Chapeau d'arlequin",
+     "id": "Topi harlequin",
+     "it": "Cappello da arlecchino",
+     "ja": "道化の帽子",
+     "ko": "광대 모자",
+     "nl": "Harlekijnhoed",
+     "pl": "Czapka arlekina",
+     "pt-BR": "Chapéu de arlequim",
+     "pt-PT": "Chapéu de arlequim",
+     "th": "หมวกฮาร์เลควิน",
+     "zh-Hant": "小丑帽"
+    }
+   },
+   {
+    "file": "street-fringe-4.webp",
+    "name": {
+     "en": "Carnival mask",
+     "ca": "Màscara de carnaval",
+     "de": "Karnevalsmaske",
+     "es": "Máscara de carnaval",
+     "es-419": "Máscara de carnaval",
+     "fr": "Masque de carnaval",
+     "fr-CA": "Masque de carnaval",
+     "id": "Topeng karnaval",
+     "it": "Maschera di carnevale",
+     "ja": "カーニバル仮面",
+     "ko": "카니발 가면",
+     "nl": "Carnavalsmasker",
+     "pl": "Maska karnawałowa",
+     "pt-BR": "Máscara de carnaval",
+     "pt-PT": "Máscara de carnaval",
+     "th": "หน้ากากคาร์นิวัล",
+     "zh-Hant": "嘉年華面具"
+    }
+   },
+   {
+    "file": "street-fringe-5.webp",
+    "name": {
+     "en": "Street accordion",
+     "ca": "Acordió de carrer",
+     "de": "Straßenakkordeon",
+     "es": "Acordeón callejero",
+     "es-419": "Acordeón callejero",
+     "fr": "Accordéon de rue",
+     "fr-CA": "Accordéon de rue",
+     "id": "Akordeon jalanan",
+     "it": "Fisarmonica di strada",
+     "ja": "街角のアコーディオン",
+     "ko": "거리 아코디언",
+     "nl": "Straataccordeon",
+     "pl": "Uliczny akordeon",
+     "pt-BR": "Acordeão de rua",
+     "pt-PT": "Acordeão de rua",
+     "th": "แอคคอร์เดียนริมถนน",
+     "zh-Hant": "街頭手風琴"
+    }
+   },
+   {
+    "file": "street-fringe-6.webp",
+    "name": {
+     "en": "Tangerine tambourine",
+     "ca": "Pandereta mandarina",
+     "de": "Mandarinen-Tamburin",
+     "es": "Pandereta mandarina",
+     "es-419": "Pandereta mandarina",
+     "fr": "Tambourin mandarine",
+     "fr-CA": "Tambourin mandarine",
+     "id": "Tamborin jeruk",
+     "it": "Tamburello mandarino",
+     "ja": "みかん色タンバリン",
+     "ko": "귤빛 탬버린",
+     "nl": "Mandarijn-tamboerijn",
+     "pl": "Mandarynkowy tamburyn",
+     "pt-BR": "Pandeiro tangerina",
+     "pt-PT": "Pandeireta tangerina",
+     "th": "แทมบูรีนสีส้ม",
+     "zh-Hant": "橘色鈴鼓"
     }
    }
   ]
@@ -14704,6 +15181,322 @@
      "pt-PT": "Folha com orvalho",
      "th": "ใบไม้ที่มีหยดน้ำค้าง",
      "zh-Hant": "沾滿露水的葉子"
+    }
+   }
+  ]
+ },
+ {
+  "id": "storybook-meadow",
+  "title": {
+   "en": "Pop-Up Storybook Meadow",
+   "ca": "Prat del Llibre Desplegable",
+   "de": "Pop-up-Märchenwiese",
+   "es": "Pradera de Cuento Desplegable",
+   "es-419": "Pradera de Cuento Desplegable",
+   "fr": "Prairie du Livre Pop-Up",
+   "fr-CA": "Prairie du Livre Pop-Up",
+   "id": "Padang Buku Dongeng Pop-Up",
+   "it": "Prato del Libro Pop-Up",
+   "ja": "飛び出す絵本の草原",
+   "ko": "팝업 동화책 초원",
+   "nl": "Pop-up Sprookjesweide",
+   "pl": "Łąka Baśniowej Księgi Pop-Up",
+   "pt-BR": "Prado do Livro Pop-Up",
+   "pt-PT": "Prado do Livro Pop-Up",
+   "th": "ทุ่งหนังสือนิทานป๊อปอัป",
+   "zh-Hant": "立體故事書草地"
+  },
+  "kind": "regular",
+  "season": null,
+  "items": [
+   {
+    "file": "storybook-meadow-1.webp",
+    "name": {
+     "en": "Pop-up fairy castle",
+     "ca": "Castell desplegable de fades",
+     "de": "Pop-up-Märchenschloss",
+     "es": "Castillo desplegable de hadas",
+     "es-419": "Castillo desplegable de hadas",
+     "fr": "Château de fées pop-up",
+     "fr-CA": "Château de fées pop-up",
+     "id": "Kastel peri pop-up",
+     "it": "Castello fatato pop-up",
+     "ja": "飛び出す妖精の城",
+     "ko": "팝업 요정 성",
+     "nl": "Pop-up sprookjeskasteel",
+     "pl": "Rozkładany zamek wróżek",
+     "pt-BR": "Castelo de fadas pop-up",
+     "pt-PT": "Castelo de fadas pop-up",
+     "th": "ปราสาทนางฟ้าป๊อปอัป",
+     "zh-Hant": "立體仙境城堡"
+    }
+   },
+   {
+    "file": "storybook-meadow-2.webp",
+    "name": {
+     "en": "Golden quill bookmark",
+     "ca": "Punt de llibre de ploma daurada",
+     "de": "Goldenes Feder-Lesezeichen",
+     "es": "Marcapáginas de pluma dorada",
+     "es-419": "Separador de pluma dorada",
+     "fr": "Marque-page plume d'or",
+     "fr-CA": "Signet plume d'or",
+     "id": "Pembatas buku pena emas",
+     "it": "Segnalibro piuma dorata",
+     "ja": "金の羽ペンしおり",
+     "ko": "황금 깃펜 책갈피",
+     "nl": "Gouden ganzenveer-boekenlegger",
+     "pl": "Złota zakładka z pióra",
+     "pt-BR": "Marcador de pena dourada",
+     "pt-PT": "Marcador de pena dourada",
+     "th": "ที่คั่นหนังสือปากกาขนนกทอง",
+     "zh-Hant": "金色羽毛筆書籤"
+    }
+   },
+   {
+    "file": "storybook-meadow-3.webp",
+    "name": {
+     "en": "Emerald storybook dragon",
+     "ca": "Drac maragda de conte",
+     "de": "Smaragdgrüner Märchendrache",
+     "es": "Dragón esmeralda de cuento",
+     "es-419": "Dragón esmeralda de cuento",
+     "fr": "Dragon émeraude de conte",
+     "fr-CA": "Dragon émeraude de conte",
+     "id": "Naga zamrud dongeng",
+     "it": "Drago smeraldo delle fiabe",
+     "ja": "エメラルドの絵本ドラゴン",
+     "ko": "에메랄드 동화 드래곤",
+     "nl": "Smaragden sprookjesdraak",
+     "pl": "Szmaragdowy smok z baśni",
+     "pt-BR": "Dragão esmeralda de conto",
+     "pt-PT": "Dragão esmeralda de conto",
+     "th": "มังกรมรกตในนิทาน",
+     "zh-Hant": "翡翠童話龍"
+    }
+   },
+   {
+    "file": "storybook-meadow-4.webp",
+    "name": {
+     "en": "Starry wizard hat",
+     "ca": "Barret de mag estrellat",
+     "de": "Sternen-Zaubererhut",
+     "es": "Sombrero de mago estrellado",
+     "es-419": "Sombrero de mago estrellado",
+     "fr": "Chapeau de sorcier étoilé",
+     "fr-CA": "Chapeau de sorcier étoilé",
+     "id": "Topi penyihir berbintang",
+     "it": "Cappello da mago stellato",
+     "ja": "星柄の魔法使い帽子",
+     "ko": "별무늬 마법사 모자",
+     "nl": "Sterren-tovenaarshoed",
+     "pl": "Gwiezdny kapelusz czarodzieja",
+     "pt-BR": "Chapéu de mago estrelado",
+     "pt-PT": "Chapéu de feiticeiro estrelado",
+     "th": "หมวกพ่อมดประดับดาว",
+     "zh-Hant": "星空巫師帽"
+    }
+   },
+   {
+    "file": "storybook-meadow-5.webp",
+    "name": {
+     "en": "Brass story-key",
+     "ca": "Clau de conte de llautó",
+     "de": "Messing-Märchenschlüssel",
+     "es": "Llave de cuento de latón",
+     "es-419": "Llave de cuento de latón",
+     "fr": "Clé de conte en laiton",
+     "fr-CA": "Clé de conte en laiton",
+     "id": "Kunci dongeng kuningan",
+     "it": "Chiave fiabesca in ottone",
+     "ja": "真ちゅうの物語の鍵",
+     "ko": "황동 이야기 열쇠",
+     "nl": "Koperen sprookjessleutel",
+     "pl": "Mosiężny klucz do baśni",
+     "pt-BR": "Chave de conto em latão",
+     "pt-PT": "Chave de conto em latão",
+     "th": "กุญแจนิทานทองเหลือง",
+     "zh-Hant": "黃銅故事鑰匙"
+    }
+   },
+   {
+    "file": "storybook-meadow-6.webp",
+    "name": {
+     "en": "Glass-bottle fairy lantern",
+     "ca": "Fanalet de fades en ampolla",
+     "de": "Glasflaschen-Feenlaterne",
+     "es": "Farol de hadas en frasco",
+     "es-419": "Farol de hadas en frasco",
+     "fr": "Lanterne de fée en flacon",
+     "fr-CA": "Lanterne de fée en flacon",
+     "id": "Lentera peri botol kaca",
+     "it": "Lanterna fatata in bottiglia",
+     "ja": "ガラス瓶の妖精ランタン",
+     "ko": "유리병 요정 랜턴",
+     "nl": "Glazen elfenlantaarn",
+     "pl": "Szklana latarenka wróżek",
+     "pt-BR": "Lanterna de fadas em frasco",
+     "pt-PT": "Lanterna de fadas em frasco",
+     "th": "โคมนางฟ้าในขวดแก้ว",
+     "zh-Hant": "玻璃瓶精靈提燈"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cuckoo-village",
+  "title": {
+   "en": "Cuckoo Clock Village",
+   "ca": "Poble dels Rellotges de Cucut",
+   "de": "Kuckucksuhren-Dorf",
+   "es": "Pueblo de Relojes de Cuco",
+   "es-419": "Pueblo de Relojes de Cuco",
+   "fr": "Village des Coucous",
+   "fr-CA": "Village des Coucous",
+   "id": "Desa Jam Kukuk",
+   "it": "Villaggio degli Orologi a Cucù",
+   "ja": "鳩時計の村",
+   "ko": "뻐꾸기시계 마을",
+   "nl": "Koekoeksklokdorp",
+   "pl": "Wioska Zegarów z Kukułką",
+   "pt-BR": "Vila dos Relógios Cuco",
+   "pt-PT": "Aldeia dos Relógios de Cuco",
+   "th": "หมู่บ้านนาฬิกานกกุ๊กกู",
+   "zh-Hant": "布穀鳥鐘村"
+  },
+  "kind": "regular",
+  "season": null,
+  "items": [
+   {
+    "file": "cuckoo-village-1.webp",
+    "name": {
+     "en": "Painted cuckoo clock",
+     "ca": "Rellotge de cucut pintat",
+     "de": "Bemalte Kuckucksuhr",
+     "es": "Reloj de cuco pintado",
+     "es-419": "Reloj de cuco pintado",
+     "fr": "Horloge à coucou peinte",
+     "fr-CA": "Horloge à coucou peinte",
+     "id": "Jam kukuk lukis",
+     "it": "Orologio a cucù dipinto",
+     "ja": "彩色の鳩時計",
+     "ko": "채색 뻐꾸기시계",
+     "nl": "Beschilderde koekoeksklok",
+     "pl": "Malowany zegar z kukułką",
+     "pt-BR": "Relógio cuco pintado",
+     "pt-PT": "Relógio de cuco pintado",
+     "th": "นาฬิกานกกุ๊กกูเพนต์ลาย",
+     "zh-Hant": "彩繪布穀鳥鐘"
+    }
+   },
+   {
+    "file": "cuckoo-village-2.webp",
+    "name": {
+     "en": "Singing wooden bird",
+     "ca": "Ocell de fusta cantor",
+     "de": "Singender Holzvogel",
+     "es": "Pájaro cantor de madera",
+     "es-419": "Pájaro cantor de madera",
+     "fr": "Oiseau chanteur en bois",
+     "fr-CA": "Oiseau chanteur en bois",
+     "id": "Burung kayu bernyanyi",
+     "it": "Uccellino canoro in legno",
+     "ja": "歌う木彫りの小鳥",
+     "ko": "노래하는 나무 새",
+     "nl": "Zingende houten vogel",
+     "pl": "Śpiewający drewniany ptaszek",
+     "pt-BR": "Pássaro cantor de madeira",
+     "pt-PT": "Pássaro cantor de madeira",
+     "th": "นกไม้ร้องเพลง",
+     "zh-Hant": "鳴唱木頭小鳥"
+    }
+   },
+   {
+    "file": "cuckoo-village-3.webp",
+    "name": {
+     "en": "Brass pinecone weight",
+     "ca": "Pes de pinya de llautó",
+     "de": "Messing-Tannenzapfengewicht",
+     "es": "Pesa de piña de latón",
+     "es-419": "Pesa de piña de latón",
+     "fr": "Poids pomme de pin en laiton",
+     "fr-CA": "Poids pomme de pin en laiton",
+     "id": "Bandul pinus kuningan",
+     "it": "Peso pigna in ottone",
+     "ja": "真ちゅうの松ぼっくり分銅",
+     "ko": "황동 솔방울 추",
+     "nl": "Koperen dennenappelgewicht",
+     "pl": "Mosiężna szyszka odważnik",
+     "pt-BR": "Peso de pinha em latão",
+     "pt-PT": "Peso de pinha em latão",
+     "th": "ลูกตุ้มลูกสนทองเหลือง",
+     "zh-Hant": "黃銅松果重錘"
+    }
+   },
+   {
+    "file": "cuckoo-village-4.webp",
+    "name": {
+     "en": "Carved gear-wheel",
+     "ca": "Roda dentada tallada",
+     "de": "Geschnitztes Zahnrad",
+     "es": "Rueda dentada tallada",
+     "es-419": "Engranaje tallado",
+     "fr": "Roue dentée sculptée",
+     "fr-CA": "Roue dentée sculptée",
+     "id": "Roda gigi ukir",
+     "it": "Ingranaggio intagliato",
+     "ja": "彫り細工の歯車",
+     "ko": "조각 톱니바퀴",
+     "nl": "Gesneden tandwiel",
+     "pl": "Rzeźbione koło zębate",
+     "pt-BR": "Engrenagem entalhada",
+     "pt-PT": "Roda dentada entalhada",
+     "th": "เฟืองแกะสลัก",
+     "zh-Hant": "雕花齒輪"
+    }
+   },
+   {
+    "file": "cuckoo-village-5.webp",
+    "name": {
+     "en": "Alpine flower chime",
+     "ca": "Campaneta de flor alpina",
+     "de": "Alpenblumen-Glockenspiel",
+     "es": "Campanilla de flor alpina",
+     "es-419": "Campanilla de flor alpina",
+     "fr": "Carillon fleur alpine",
+     "fr-CA": "Carillon fleur alpine",
+     "id": "Lonceng bunga Alpen",
+     "it": "Campanella fiore alpino",
+     "ja": "高山花のチャイム",
+     "ko": "알프스 꽃 차임",
+     "nl": "Alpenbloem-klokje",
+     "pl": "Dzwoneczek alpejskiego kwiatu",
+     "pt-BR": "Sino de flor alpina",
+     "pt-PT": "Sino de flor alpina",
+     "th": "กระดิ่งดอกไม้แอลป์",
+     "zh-Hant": "高山花朵鐘鈴"
+    }
+   },
+   {
+    "file": "cuckoo-village-6.webp",
+    "name": {
+     "en": "Swinging leaf pendulum",
+     "ca": "Pèndol de fulla oscil·lant",
+     "de": "Schwingendes Blattpendel",
+     "es": "Péndulo de hoja oscilante",
+     "es-419": "Péndulo de hoja oscilante",
+     "fr": "Balancier feuille oscillant",
+     "fr-CA": "Balancier feuille oscillant",
+     "id": "Pendulum daun berayun",
+     "it": "Pendolo a foglia oscillante",
+     "ja": "揺れる葉の振り子",
+     "ko": "흔들리는 나뭇잎 시계추",
+     "nl": "Slingerende bladslinger",
+     "pl": "Wahadło w kształcie liścia",
+     "pt-BR": "Pêndulo de folha oscilante",
+     "pt-PT": "Pêndulo de folha oscilante",
+     "th": "ลูกตุ้มใบไม้แกว่ง",
+     "zh-Hant": "擺動葉片鐘擺"
     }
    }
   ]
